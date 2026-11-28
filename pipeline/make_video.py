@@ -35,8 +35,9 @@ def duration(path):
 
 def main(story_path, out_mp4):
     story = json.load(open(story_path, encoding="utf-8"))
-    voice = story.get("voice", "fr-FR-HenriNeural")
+    voice = story.get("voice", "fr-FR-VivienneMultilingualNeural")
     rate = story.get("rate", "+8%")
+    village_style = any("decor" in s for s in story["segments"])
     tmp = tempfile.mkdtemp()
     scenes, words, wavs = [], [], []
     t = 0.0
@@ -48,10 +49,18 @@ def main(story_path, out_mp4):
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", f"apad=pad_dur={PAUSE}",
                         "-ar", "44100", "-ac", "1", wav], check=True)
         d = duration(wav)
+        if not seg_words:  # voix sans repères de mots : on répartit les mots sur la durée
+            toks = seg["text"].replace("...", " ").split()
+            span = max(0.1, d - PAUSE)
+            seg_words = [dict(text=w.strip(".,!?;:«»\"…"), start=k * span / len(toks),
+                              end=(k + 1) * span / len(toks)) for k, w in enumerate(toks)]
         for w in seg_words:
-            words.append(dict(text=w["text"].upper(), start=round(t + w["start"], 3),
-                              end=round(t + w["end"], 3)))
-        scenes.append(dict(scene=seg["scene"], start=round(t, 3), end=round(t + d, 3)))
+            txt = w["text"] if village_style else w["text"].upper()
+            if txt:
+                words.append(dict(text=txt, start=round(t + w["start"], 3), end=round(t + w["end"], 3)))
+        sc = {k: v for k, v in seg.items() if k != "text"}
+        sc.update(start=round(t, 3), end=round(t + d, 3))
+        scenes.append(sc)
         wavs.append(wav)
         t += d
     # chaque mot reste affiché jusqu'au suivant (dans le même segment)
@@ -67,7 +76,10 @@ def main(story_path, out_mp4):
                     "-c", "copy", voice_wav], check=True)
 
     plan = os.path.join(tmp, "plan.json")
-    json.dump(dict(scenes=scenes, words=words), open(plan, "w"), ensure_ascii=False)
+    hero = story.get("heros", "Léo")
+    meta = dict(classement=story.get("classement"), hero_key=story.get("heros_look", "leo"),
+                hero_names=sorted({hero.lower(), render.village.norm(hero)}))
+    json.dump(dict(scenes=scenes, words=words, meta=meta), open(plan, "w", encoding="utf-8"), ensure_ascii=False)
     silent = os.path.join(tmp, "silent.mp4")
     render.render(plan, silent)
 

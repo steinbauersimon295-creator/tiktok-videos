@@ -1,6 +1,9 @@
 import json, math, subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import village  # noqa: E402  moteur des histoires « village » (segments avec "decor")
+
 W, H, FPS = 1080, 1920, 30
 FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Poppins-Bold.ttf")
 
@@ -216,25 +219,26 @@ SCENES = dict(intro=scene_intro, prof_arrives=scene_prof_arrives, prof_talk=scen
 
 # ---------- captions ----------
 CAP_FONT = ImageFont.truetype(FONT, 110)
-def caption(img, word, age):
+def caption(img, word, age, y_center=1180):
     if not word: return img
     d = ImageDraw.Draw(img)
     s = 1.0 + 0.25 * max(0, 1 - age / 0.12)  # pop-in
     f = ImageFont.truetype(FONT, int(110 * s)) if s > 1.001 else CAP_FONT
     bb = d.textbbox((0, 0), word, font=f, stroke_width=12)
     x = (W - (bb[2] - bb[0])) // 2 - bb[0]
-    y = 1180 - (bb[3] - bb[1]) // 2
+    y = y_center - (bb[3] - bb[1]) // 2
     d.text((x, y), word, font=f, fill=(255, 225, 40), stroke_width=12, stroke_fill=(0, 0, 0))
     return img
 
 def render(plan_path, out_path, only_frames=None):
-    plan = json.load(open(plan_path))
+    plan = json.load(open(plan_path, encoding="utf-8"))
     segs, words = plan["scenes"], plan["words"]
+    meta = plan.get("meta", {})
     total = segs[-1]["end"]
     nframes = int(round(total * FPS))
     if only_frames:
         for t in only_frames:
-            img = frame(segs, words, t)
+            img = frame(segs, words, t, meta)
             img.save(f"{out_path}_{t:.2f}.jpg", quality=90)
         return
     tmp = out_path.replace(".mp4", ".tmp.mp4")
@@ -242,17 +246,24 @@ def render(plan_path, out_path, only_frames=None):
                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
                           "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     for i in range(nframes):
-        p.stdin.write(frame(segs, words, i / FPS).tobytes())
+        p.stdin.write(frame(segs, words, i / FPS, meta).tobytes())
     p.stdin.close()
     if p.wait() == 0:
         os.replace(tmp, out_path)
 
-def frame(segs, words, t):
+def frame(segs, words, t, meta=None):
+    meta = meta or {}
     seg = next((s for s in segs if s["start"] <= t < s["end"]), segs[-1])
-    img = SCENES[seg["scene"]](t - seg["start"], seg["end"] - seg["start"], t)
+    lt, dur = t - seg["start"], seg["end"] - seg["start"]
+    if "decor" in seg:
+        img = village.frame(seg, lt, dur, t, meta)
+        y_cap = 1310
+    else:
+        img = SCENES[seg["scene"]](lt, dur, t)
+        y_cap = 1180
     w = next((w for w in words if w["start"] <= t < w["end"]), None)
-    if w:
-        img = caption(img, w["text"], t - w["start"])
+    if w and seg.get("fin") is None:
+        img = caption(img, w["text"], t - w["start"], y_cap)
     return img
 
 if __name__ == "__main__":
