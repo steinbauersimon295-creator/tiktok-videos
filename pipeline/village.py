@@ -1301,8 +1301,6 @@ def frame(seg, lt, dur, t, meta):
         d = ImageDraw.Draw(img)
     effets = seg.get("effets", [])
     head_effects(d, effets, heads, lt, t)
-    for hx, hy, spec in bubbles:
-        draw_bubble(d, hx, hy, spec["bulle"], lt)
     # caméra
     cammode = seg.get("camera", "zoom")
     fx, fy = (heads[0][0], heads[0][1] + 250 * heads[0][2]) if heads else (W / 2, H * 0.45)
@@ -1319,6 +1317,13 @@ def frame(seg, lt, dur, t, meta):
         fy += math.cos(t * 33) * 18
         z = max(z, 1.06)
     img = zoom_at(img, z, fx, fy)
+    if bubbles:  # bulles dessinées après le zoom pour rester entières à l'écran
+        cw, ch = W / z, H / z
+        x0 = max(0, min(W - cw, fx - cw / 2)) if z > 1.001 else 0
+        y0 = max(0, min(H - ch, fy - ch / 2)) if z > 1.001 else 0
+        dz = ImageDraw.Draw(img)
+        for hx, hy, spec in bubbles:
+            draw_bubble(dz, (hx - x0) * z, (hy - y0) * z, spec["bulle"], lt)
     img = screen_effects(img, effets, t, lt, dur, night)
     # interface
     title_y = 140
