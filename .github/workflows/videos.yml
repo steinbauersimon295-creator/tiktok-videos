@@ -1,5 +1,10 @@
 name: Fabriquer les vidéos
 
+# Pour chaque histoire stories/NNN.json sans vidéo : voix off + animation + montage,
+# puis envoi du MP4 dans la release GitHub « videos » (gratuit, ne grossit pas le dépôt).
+# Un petit fichier videos/NNN.json (lien public, durée, taille) signale que la vidéo est prête ;
+# en cas d'échec, videos/NNN.error.txt contient l'erreur.
+
 on:
   push:
     branches: [main]
@@ -16,6 +21,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,13 +31,28 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q edge-tts pillow
-      - name: Fabriquer les vidéos manquantes
+      - name: Fabriquer et publier les vidéos manquantes
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p videos
+          gh release view videos >/dev/null 2>&1 || \
+            gh release create videos --title "Vidéos TikTok" --notes "Vidéos fabriquées automatiquement, une par histoire."
           for s in stories/*.json; do
             id=$(basename "$s" .json)
-            if [ ! -f "videos/$id.mp4" ]; then
-              python pipeline/make_video.py "$s" "videos/$id.mp4"
+            if [ -f "videos/$id.json" ] || [ -f "videos/$id.mp4" ] || [ -f "videos/$id.error.txt" ]; then
+              continue
+            fi
+            if python pipeline/make_video.py "$s" "/tmp/$id.mp4" > "/tmp/$id.log" 2>&1 && \
+               gh release upload videos "/tmp/$id.mp4" --clobber >> "/tmp/$id.log" 2>&1; then
+              dur=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "/tmp/$id.mp4")
+              size=$(stat -c %s "/tmp/$id.mp4")
+              url="https://github.com/${GITHUB_REPOSITORY}/releases/download/videos/$id.mp4"
+              printf '{"id": "%s", "url": "%s", "duree_s": %s, "octets": %s}\n' "$id" "$url" "$dur" "$size" > "videos/$id.json"
+              echo "OK $id ($dur s)"
+            else
+              tail -n 40 "/tmp/$id.log" > "videos/$id.error.txt"
+              echo "ECHEC $id"; cat "videos/$id.error.txt"
             fi
           done
       - name: Enregistrer dans le dépôt
@@ -39,4 +60,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add videos
-          git diff --cached --quiet || (git commit -m "Nouvelles vidéos [skip ci]" && git push)
+          if ! git diff --cached --quiet; then
+            git commit -m "Nouvelles vidéos [skip ci]"
+            git pull -q --rebase origin main
+            git push
+          fi

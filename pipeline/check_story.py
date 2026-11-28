@@ -27,8 +27,8 @@ def check(path):
     errs = []
     st = json.load(open(path, encoding="utf-8"))
     segs = st.get("segments") or []
-    if not 6 <= len(segs) <= 14:
-        errs.append(f"{len(segs)} segments (attendu 8 à 12)")
+    if not 22 <= len(segs) <= 40:
+        errs.append(f"{len(segs)} segments (attendu 24 à 36)")
     if not st.get("legende"):
         errs.append("légende TikTok manquante")
     if st.get("heros", "Léo") != "Léo":
@@ -50,6 +50,8 @@ def check(path):
         if len(persos) > 3:
             errs.append(f"{tag} : plus de 3 personnages")
         for p in persos:
+            if p.get("bulle") and len(str(p["bulle"]).split()) > 6:
+                errs.append(f"{tag} : bulle trop longue (6 mots max)")
             if p.get("qui", "leo") not in QUI:
                 errs.append(f"{tag} : personnage inconnu {p.get('qui')!r}")
             if p.get("plan", "milieu") not in PLANS:
@@ -64,8 +66,20 @@ def check(path):
         errs.append("Léo n'apparaît dans aucun segment")
     if segs and segs[-1].get("fin") is None:
         errs.append("le dernier segment doit avoir \"fin\" (carte abonne-toi)")
-    if not 60 <= words <= 140:
-        errs.append(f"{words} mots au total (attendu 60 à 140, soit ~25-45 s)")
+    if not 250 <= words <= 370:
+        errs.append(f"{words} mots au total (attendu 260 à 360, soit ~1 min 30 à 2 min)")
+    if not any(s.get("classement") for s in segs[:4]):
+        errs.append("le tableau CLASSEMENT doit apparaître dans les 4 premiers segments")
+    if not segs or not segs[0].get("text", "").lower().startswith(("dans ce village", "dans cette ville")):
+        errs.append("la 1re phrase doit commencer par « Dans ce village » ou « Dans cette ville »")
+    decors = {s.get("decor") for s in segs}
+    if len(decors) < 3:
+        errs.append(f"seulement {len(decors)} décor(s) différents (au moins 3)")
+    for i, s in enumerate(segs):
+        if len(s.get("text", "").split()) > 26:
+            errs.append(f"segment {i + 1} : phrase trop longue (max 26 mots)")
+        if s.get("bulle") is not None:
+            errs.append(f"segment {i + 1} : 'bulle' se met sur un personnage, pas sur le segment")
     return st, errs
 
 

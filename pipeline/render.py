@@ -244,7 +244,7 @@ def render(plan_path, out_path, only_frames=None):
     tmp = out_path.replace(".mp4", ".tmp.mp4")
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                           "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "veryfast",
-                          "-crf", "20", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
+                          "-crf", "23", "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     for i in range(nframes):
         p.stdin.write(frame(segs, words, i / FPS, meta).tobytes())
     p.stdin.close()

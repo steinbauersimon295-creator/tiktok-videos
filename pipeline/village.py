@@ -60,6 +60,8 @@ class Builder:
         self.img = Image.new("RGB", (W * self.SS, H * self.SS))
         self.d = ImageDraw.Draw(self.img)
         self.fog = fog_night if night else fog_day
+        self.mode = "nuit" if night else "jour"
+        self.lit = night
         self.fog_start, self.fog_end, self.fog_max = fog_start, fog_end, fog_max
         self.glows = []  # (x, y, rayon, couleur) en coordonnées 1x
         self.items = []  # (profondeur, fonction)
@@ -70,6 +72,8 @@ class Builder:
             return tuple(col[:3])
         if self.night:
             col = (int(col[0] * 0.36), int(col[1] * 0.42), int(col[2] * 0.70))
+        elif self.mode == "coucher":
+            col = (int(col[0] * 1.0), int(col[1] * 0.78), int(col[2] * 0.64))
         k = (Z - self.fog_start) / max(1e-3, self.fog_end - self.fog_start)
         return mix(col, self.fog, max(0.0, min(1.0, k)) * self.fog_max)
 
@@ -148,10 +152,25 @@ def apply_vignette(img, strength, col=(0, 0, 0)):
     return Image.composite(Image.new("RGB", (W, H), col), img, vignette_mask(round(strength, 2)))
 
 
+def set_sunset(b):
+    b.mode, b.lit, b.fog = "coucher", True, (235, 150, 120)
+
+
 def sky(b, night, hy_px):
     d = b.d
     top, bot = ((12, 16, 48), (45, 62, 125)) if night else ((80, 150, 225), (200, 228, 250))
-    for y in range(0, int(hy_px * b.SS) + 4):
+    if b.mode == "coucher":
+        top, bot = (60, 55, 125), (255, 160, 95)
+        for y in range(0, int(hy_px * b.SS) + 300):
+            d.line([(0, y), (W * b.SS, y)], fill=mix(top, bot, min(1.0, y / (hy_px * b.SS)) ** 1.4))
+        sx, sy = 300, hy_px - 70
+        d.ellipse([(sx - 90) * 2, (sy - 90) * 2, (sx + 90) * 2, (sy + 90) * 2], fill=(255, 220, 140))
+        b.glows.append((sx, sy, 260, (255, 170, 90)))
+        for cx, cy, w in [(700, 180, 260), (180, 300, 200), (820, 380, 180)]:
+            d.rectangle([cx * 2, cy * 2, (cx + w) * 2, (cy + 28) * 2], fill=(250, 150, 150))
+            d.rectangle([(cx + 40) * 2, (cy - 22) * 2, (cx + w - 60) * 2, cy * 2], fill=(245, 165, 160))
+        return
+    for y in range(0, int(hy_px * b.SS) + 300):
         d.line([(0, y), (W * b.SS, y)], fill=mix(top, bot, y / (hy_px * b.SS)))
     rnd = random.Random(7)
     if night:
@@ -189,8 +208,8 @@ def house(b, side, z0, depth, width, height, wall, roof, door=(120, 70, 45)):
     def draw():
         b.box(x0, x1, 0, height, z0, z1, wall)
         # fenêtres sur la façade avant et sur le côté qui donne sur la rue
-        wc = (255, 205, 115) if (b.night and lit) else (150, 195, 235)
-        em = b.night and lit
+        wc = (255, 205, 115) if (b.lit and lit) else (150, 195, 235)
+        em = b.lit and lit
         for wx in (x0 + width * 0.18, x1 - width * 0.18 - 1.0):
             b.rect_on_front(wx - 0.08, wx + 1.08, height * 0.42 - 0.08, height * 0.42 + 1.18, z0 - 0.01, (240, 240, 235))
             b.rect_on_front(wx, wx + 1.0, height * 0.42, height * 0.42 + 1.1, z0 - 0.02, wc, em)
@@ -231,9 +250,9 @@ def lamp(b, X, Z):
         b.box(X - 0.08, X + 0.08, 0, 3.6, Z, Z + 0.16, (35, 38, 45))
         hx = X - 0.5 if X > 0 else X + 0.1
         b.box(min(X, hx), max(X, hx) + 0.4, 3.55, 3.7, Z - 0.1, Z + 0.26, (35, 38, 45))
-        b.box(hx + 0.05, hx + 0.35, 3.3, 3.55, Z - 0.05, Z + 0.2, (255, 230, 160) if b.night else (200, 200, 190),
-              top=(255, 235, 170) if b.night else None)
-        if b.night:
+        b.box(hx + 0.05, hx + 0.35, 3.3, 3.55, Z - 0.05, Z + 0.2, (255, 230, 160) if b.lit else (200, 200, 190),
+              top=(255, 235, 170) if b.lit else None)
+        if b.lit:
             b.glow(hx + 0.2, 3.4, Z, 0.9, (255, 220, 140))
             b.glow(hx + 0.2, 0.0, Z, 1.0, (255, 200, 110))
     b.add(Z, draw)
@@ -267,10 +286,12 @@ def ground_strip(b, x0, x1, z0, z1, col, step=4.0):
 
 
 # ---------------------------------------------------------------- décors
-def build_village(night):
+def build_village(night, sunset=False):
     cam = Cam(f=900, hy=700, h=2.6)
     cam.plans = {"proche": 2.7, "milieu": 3.7, "loin": 6.5}
     b = Builder(cam, night, fog_start=10, fog_end=60, fog_max=0.55)
+    if sunset:
+        set_sunset(b)
     b.rnd = random.Random(3)
     b.house_x = 5.6
     sky(b, night, cam.hy)
@@ -316,8 +337,8 @@ def build_village(night):
                 x = k * 2.4
                 b.rect_on_front(x - 0.9, x - 0.5, y, y + 2.0, z0 - 0.02, (70, 130, 80))
                 b.rect_on_front(x + 0.5, x + 0.9, y, y + 2.0, z0 - 0.02, (70, 130, 80))
-                b.rect_on_front(x - 0.5, x + 0.5, y, y + 2.0, z0 - 0.02, lit if night else (150, 195, 235), night)
-                if night:
+                b.rect_on_front(x - 0.5, x + 0.5, y, y + 2.0, z0 - 0.02, lit if b.lit else (150, 195, 235), b.lit)
+                if b.lit:
                     b.glow(x, y + 1.0, z0, 1.2, (255, 190, 90))
         b.rect_on_front(-0.9, 0.9, 0, 2.8, z0 - 0.03, (110, 65, 40))
         for s in (-1, 1):  # drapeaux
@@ -413,9 +434,11 @@ def build_room(night):
 def build_forest(night=True):
     cam = Cam(f=1000, hy=700, h=2.5)
     cam.plans = {"proche": 3.2, "milieu": 4.6, "loin": 7.5}
-    b = Builder(cam, night, fog_start=6, fog_end=45, fog_max=0.8, fog_night=(35, 45, 75))
+    b = Builder(cam, night, fog_start=6, fog_end=45, fog_max=0.8 if night else 0.55, fog_night=(35, 45, 75),
+                fog_day=(190, 215, 200))
     b.rnd = random.Random(11)
     sky(b, night, cam.hy)
+    ground_quad(b, -400, 400, 60, 400, (55, 95, 55))
     ground_strip(b, -80, 80, 1, 60, (55, 95, 55))
     # chemin qui serpente
     for i in range(30):
@@ -449,6 +472,7 @@ def build_cemetery(night=True):
         b.glow(0, 11, z0, 1.6, (255, 190, 100))
         b.rect_on_front(-1.0, 1.0, 0, 3, z0 - 0.02, (70, 45, 30))
     b.add(42, church)
+    ground_quad(b, -400, 400, 60, 400, (60, 85, 60))
     ground_strip(b, -60, 60, 1, 60, (60, 85, 60))
     ground_strip(b, -1.3, 1.3, 1, 42, (120, 115, 105))
     for row in range(9):
@@ -484,15 +508,100 @@ def build_cemetery(night=True):
     return b.finish(blur=1.3, vignette=0.75), cam
 
 
+def build_place(night, sunset=False):
+    """Place du village : la mairie en grand, fontaine, bancs, arbres, lampadaires."""
+    cam = Cam(f=900, hy=760, h=2.3)
+    cam.plans = {"proche": 2.7, "milieu": 3.7, "loin": 6.0}
+    b = Builder(cam, night, fog_start=14, fog_end=60, fog_max=0.4)
+    if sunset:
+        set_sunset(b)
+    b.rnd = random.Random(8)
+    b.house_x = 9.5
+    sky(b, night, cam.hy)
+    for i in range(12):
+        tree(b, -30 + i * 5.5, 26 + b.rnd.uniform(0, 3), h=b.rnd.uniform(5, 7))
+    b.flush()
+    ground_strip(b, -40, 40, 1, 30, (185, 178, 165), step=2.0)
+    for z in range(1, 22):  # pavés
+        b.poly([(-40, 0, z), (40, 0, z), (40, 0, z + 0.03), (-40, 0, z + 0.03)], (165, 158, 146), z)
+    for x in range(-14, 15, 2):
+        b.poly([(x - 0.02, 0, 1), (x + 0.02, 0, 1), (x + 0.02, 0, 21), (x - 0.02, 0, 21)], (170, 163, 150), 10)
+
+    def mairie():
+        z0 = 20
+        b.box(-10, 10, 0, 8, z0, z0 + 6, (232, 228, 215))
+        b.box(-11, 11, 7.8, 8.6, z0 - 0.3, z0 + 6.3, (120, 125, 140))
+        b.box(-2.4, 2.4, 8, 12, z0 + 0.3, z0 + 3, (232, 228, 215))
+        b.poly([(-2.9, 11.9, z0 + 0.2), (2.9, 11.9, z0 + 0.2), (0, 13.6, z0 + 0.2)], (120, 125, 140), z0)
+        cx, cy = b.P(0, 10.0, z0 + 0.25)
+        r = 1.1 * cam.f / (z0 + 0.25) * b.SS
+        b.d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=b.c((245, 245, 240), z0), outline=b.c((60, 60, 60), z0), width=5)
+        b.d.line([cx, cy, cx, cy - r * 0.7], fill=b.c((40, 40, 40), z0), width=6)
+        b.d.line([cx, cy, cx + r * 0.5, cy], fill=b.c((40, 40, 40), z0), width=6)
+        b.rect_on_front(-6, 6, 6.6, 7.4, z0 - 0.03, (200, 190, 160))
+        for row, y in enumerate((1.3, 4.5)):
+            for k in range(-3, 4):
+                if row == 0 and k == 0:
+                    continue
+                x = k * 2.6
+                b.rect_on_front(x - 1.0, x - 0.55, y, y + 2.1, z0 - 0.02, (70, 130, 80))
+                b.rect_on_front(x + 0.55, x + 1.0, y, y + 2.1, z0 - 0.02, (70, 130, 80))
+                b.rect_on_front(x - 0.55, x + 0.55, y, y + 2.1, z0 - 0.02, (255, 210, 120) if b.lit else (150, 195, 235), b.lit)
+                if b.lit:
+                    b.glow(x, y + 1.0, z0, 1.1, (255, 190, 90))
+        b.rect_on_front(-1.0, 1.0, 0, 3.0, z0 - 0.03, (110, 65, 40))
+        for st in range(3):
+            b.box(-3 + st * 0.3, 3 - st * 0.3, 0, 0.18 * (st + 1), z0 - 1.2 + st * 0.4, z0, (200, 195, 185))
+        for sgn in (-1, 1):
+            fx = sgn * 3.4
+            b.box(fx - 0.05, fx + 0.05, 8.4, 11.2, z0 - 0.5, z0 - 0.4, (60, 60, 60))
+            for i, colr in enumerate([(40, 70, 170), (245, 245, 245), (210, 40, 50)]):
+                x0 = fx + 0.05 + i * 0.45
+                b.rect_on_front(x0, x0 + 0.45, 10.1, 11.1, z0 - 0.52, colr)
+    b.add(20, mairie)
+    for sgn in (-1, 1):  # maisons sur les côtés de la place
+        house(b, sgn, 4, 9, 6.5, 4.6, (238, 230, 212), (220, 100, 55))
+        house(b, sgn, 14, 5, 6, 4.2, (230, 222, 205), (210, 92, 50))
+
+    def fountain():
+        b.box(-1.8, 1.8, 0, 0.7, 9, 12, (175, 175, 180))
+        b.poly([(-1.6, 0.71, 9.2), (1.6, 0.71, 9.2), (1.6, 0.71, 11.8), (-1.6, 0.71, 11.8)],
+               (110, 170, 220) if not b.night else (60, 90, 140), 10)
+        b.box(-0.25, 0.25, 0.7, 2.0, 10.3, 10.8, (175, 175, 180))
+        b.box(-0.8, 0.8, 2.0, 2.3, 9.9, 11.2, (175, 175, 180))
+        b.box(-0.12, 0.12, 2.3, 2.8, 10.45, 10.65, (175, 175, 180))
+    b.add(9, fountain)
+    for sgn in (-1, 1):
+        def bench(sgn=sgn):
+            x = sgn * 4.2
+            b.box(x - 1.0, x + 1.0, 0.45, 0.55, 7.0, 7.5, (140, 95, 55))
+            b.box(x - 1.0, x + 1.0, 0.55, 1.0, 7.45, 7.55, (140, 95, 55))
+            for lx in (x - 0.9, x + 0.8):
+                b.box(lx, lx + 0.1, 0, 0.45, 7.05, 7.45, (50, 50, 55))
+        b.add(7, bench)
+        tree(b, sgn * 6.5, 6, h=4.5)
+        tree(b, sgn * 6.5, 13, h=4.8)
+        lamp(b, sgn * 3.2, 5)
+        lamp(b, sgn * 3.2, 14)
+    b.flush()
+    return b.finish(), cam
+
+
 DECORS = {
     "village_nuit": lambda: build_village(True),
     "village_jour": lambda: build_village(False),
+    "village_coucher": lambda: build_village(False, sunset=True),
+    "place_jour": lambda: build_place(False),
+    "place_nuit": lambda: build_place(True),
+    "place_coucher": lambda: build_place(False, sunset=True),
+    "foret_jour": lambda: build_forest(False),
     "maison_nuit": lambda: build_room(True),
     "maison_jour": lambda: build_room(False),
     "foret_nuit": lambda: build_forest(True),
     "cimetiere_nuit": lambda: build_cemetery(True),
 }
-NIGHT = {"village_nuit", "maison_nuit", "foret_nuit", "cimetiere_nuit"}
+NIGHT = {"village_nuit", "maison_nuit", "foret_nuit", "cimetiere_nuit", "place_nuit"}
+SUNSET = {"village_coucher", "place_coucher"}
 INDOOR = {"maison_nuit", "maison_jour"}
 _decor_cache = {}
 
@@ -526,8 +635,14 @@ LOOKS = {
                   hair_style="chauve", glasses=True),
     "policier": dict(skin=(230, 190, 150), shirt=(45, 75, 160), pants=(30, 40, 90), hair=(50, 35, 25),
                      hair_style="casquette", hat=(30, 40, 90)),
-    "mamie": dict(skin=(240, 205, 175), shirt=(170, 120, 190), pants=(90, 70, 110), hair=(225, 225, 225),
-                  hair_style="chignon", glasses=True),
+    "mamie": dict(skin=(240, 205, 175), shirt=(215, 45, 55), motif="fleurs", pants=(130, 50, 150),
+                  hair=(225, 225, 225), hair_style="chignon", curls=True),
+    "enfant": dict(skin=(245, 215, 180), shirt=(240, 150, 40), stripes_v=(250, 250, 250), pants=(60, 80, 160),
+                   hair=(215, 105, 40), hair_style="boucles"),
+    "boulanger": dict(skin=(235, 195, 155), shirt=(250, 250, 250), pants=(70, 70, 80), hair=(250, 250, 250),
+                      hair_style="toque"),
+    "baron": dict(skin=(235, 200, 165), shirt=(30, 30, 35), tie=(200, 160, 40), pants=(25, 25, 30),
+                  hair=(30, 30, 35), hair_style="haut_de_forme", hat=(25, 25, 30)),
     "papi": dict(skin=(235, 200, 165), shirt=(150, 115, 80), pants=(80, 70, 60), hair=(215, 215, 215),
                  hair_style="chauve"),
     "maman": dict(skin=(240, 200, 165), shirt=(230, 120, 150), pants=(60, 70, 120), hair=(120, 65, 35),
@@ -577,6 +692,20 @@ def character(d, cx, base, s, look, emo, t, walk=0.0, arms=0.0, tint=None, prop=
                   fill=shirt)
     ty = base - R(220) - R(250) + bob
     cube(d, cx - R(110), ty, R(220), R(250), R(30), shirt)
+    if look.get("motif") == "fleurs":
+        rr = random.Random(int(look["shirt"][0]))
+        for k in range(14):
+            fx = cx - R(95) + rr.random() * R(190)
+            fy = ty + R(15) + rr.random() * R(220)
+            fc = T(rr.choice([(255, 220, 120), (255, 240, 220), (255, 170, 150)]))
+            for a in range(5):
+                px = fx + math.cos(a * 1.257) * R(11)
+                py = fy + math.sin(a * 1.257) * R(11)
+                d.ellipse([px - R(8), py - R(8), px + R(8), py + R(8)], fill=fc)
+            d.ellipse([fx - R(6), fy - R(6), fx + R(6), fy + R(6)], fill=T((240, 140, 40)))
+    if look.get("stripes_v"):
+        for k in (-1, 1):
+            d.rectangle([cx + k * R(45) - R(10), ty, cx + k * R(45) + R(10), ty + R(250)], fill=T(look["stripes_v"]))
     if look.get("stripes"):
         for k in range(1, 6):
             y = ty + k * R(42)
@@ -614,6 +743,26 @@ def character(d, cx, base, s, look, emo, t, walk=0.0, arms=0.0, tint=None, prop=
     elif style == "chignon":
         cube(d, hx - R(8), hy - R(36), hs + R(16), R(66), R(34), hair)
         cube(d, cx - R(40), hy - R(100), R(80), R(66), R(24), hair)
+    elif style == "boucles":
+        rr = random.Random(4)
+        for k in range(26):
+            a = rr.uniform(math.pi * 0.95, math.pi * 2.05)
+            rad = hs * rr.uniform(0.55, 0.68)
+            px, py = cx + math.cos(a) * rad, hy + hs * 0.42 + math.sin(a) * rad * 0.95
+            rc = R(rr.uniform(26, 38))
+            d.ellipse([px - rc, py - rc, px + rc, py + rc], fill=shade(hair, rr.uniform(0.85, 1.1)))
+        for k in range(6):
+            px = hx - R(10) + (k % 2) * (hs + R(20))
+            py = hy + R(40) + (k // 2) * R(38)
+            d.ellipse([px - R(24), py - R(24), px + R(24), py + R(24)], fill=hair)
+    elif style == "toque":
+        cube(d, hx - R(8), hy - R(30), hs + R(16), R(50), R(34), hair)
+        cube(d, hx + R(10), hy - R(150), hs - R(20), R(125), R(30), (250, 250, 250))
+    elif style == "haut_de_forme":
+        cube(d, hx - R(8), hy - R(30), hs + R(16), R(50), R(34), hair)
+        cube(d, hx - R(40), hy - R(48), hs + R(80), R(26), R(36), T(look.get("hat", (25, 25, 30))))
+        cube(d, hx + R(20), hy - R(200), hs - R(40), R(155), R(30), T(look.get("hat", (25, 25, 30))))
+        d.rectangle([hx + R(20), hy - R(75), hx + hs - R(20), hy - R(55)], fill=T((200, 160, 40)))
     elif style == "casquette":
         cube(d, hx - R(10), hy - R(46), hs + R(20), R(76), R(34), T(look.get("hat", (30, 40, 90))))
         d.rectangle([hx - R(10), hy + R(22), hx + hs + R(40), hy + R(40)], fill=shade(T(look.get("hat", (30, 40, 90))), 0.8))
@@ -621,6 +770,10 @@ def character(d, cx, base, s, look, emo, t, walk=0.0, arms=0.0, tint=None, prop=
     else:  # court
         cube(d, hx - R(8), hy - R(40), hs + R(16), R(70), R(34), hair)
         d.rectangle([hx - R(8), hy + R(30), hx + R(22), hy + R(110)], fill=hair)
+    if look.get("curls"):
+        for k in range(7):
+            px = hx + k * hs / 6
+            d.ellipse([px - R(24), hy - R(30), px + R(24), hy + R(18)], fill=shade(hair, 0.95 + 0.05 * (k % 2)))
     # visage
     ey = hy + R(85)
     eyes = look.get("eyes") or emo.get("eyes", "normal")
@@ -789,7 +942,9 @@ PLANS_INDOOR = {"proche": 3.6, "milieu": 5.2, "loin": 7.2}
 HEIGHT_UNITS = 732.0
 
 
-def char_tint(night, indoor):
+def char_tint(night, indoor, sunset=False):
+    if sunset:
+        return lambda c: (int(c[0] * 1.0), int(c[1] * 0.85), int(c[2] * 0.74))
     if indoor and night:
         return lambda c: (int(c[0] * 0.78), int(c[1] * 0.7), int(c[2] * 0.62))
     if night:
@@ -845,38 +1000,73 @@ def place(spec, i, n, cam, indoor, p, lt):
     return cx, base, s, walk, Z
 
 
+BOARD_ROW = 96
+
+
+def board_height(board):
+    return 40 + 110 + len(board.get("lignes", [])) * BOARD_ROW + 30
+
+
 def draw_board(img, board, hero_names, t):
+    """Tableau « CLASSEMENT » : 1re place en or, ligne du héros qui pulse."""
     rows = board.get("lignes", [])
     if not rows:
         return img
-    title = board.get("titre")
+    title = (board.get("titre") or "CLASSEMENT").upper()
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
-    rh, top = 92, 40
-    h = len(rows) * rh + 40 + (80 if title else 0)
-    d.rounded_rectangle([50, top, W - 50, top + h], radius=26, fill=(18, 28, 85, 225), outline=(120, 190, 255, 255),
-                        width=7)
-    y = top + 24
-    if title:
-        f = font(48)
-        bb = d.textbbox((0, 0), title, font=f)
-        d.text(((W - bb[2]) // 2, y), title, font=f, fill=(255, 225, 60))
-        y += 80
-    f = font(58)
-    for r in rows:
+    top, x0, x1 = 40, 55, W - 55
+    h = 110 + len(rows) * BOARD_ROW + 30
+    d.rounded_rectangle([x0 + 8, top + 12, x1 + 8, top + h + 12], radius=24, fill=(0, 0, 20, 90))
+    d.rounded_rectangle([x0, top, x1, top + h], radius=24, fill=(22, 38, 105, 238), outline=(110, 175, 255, 255),
+                        width=9)
+    f = font(62)
+    bb = d.textbbox((0, 0), title, font=f)
+    d.text(((W - (bb[2] - bb[0])) // 2 - bb[0], top + 22), title, font=f, fill=(245, 248, 255))
+    d.line([x0 + 30, top + 108, x1 - 30, top + 108], fill=(90, 140, 220, 255), width=4)
+    y = top + 122
+    f = font(54)
+    for k, r in enumerate(rows):
         r = list(r) + ["", "", ""]
-        rank, name, val = str(r[0]), str(r[1]), str(r[2])
+        rank, name, val = str(r[0]), str(r[1]).upper(), str(r[2])
+        gold = rank.strip() == "1"
         is_hero = norm(name) in hero_names
-        if is_hero:
-            a = int(60 + 50 * (0.5 + 0.5 * math.sin(t * 6)))
-            d.rounded_rectangle([70, y - 6, W - 70, y + rh - 18], radius=16, fill=(255, 225, 60, a))
-        d.text((100, y), rank, font=f, fill=(255, 255, 255))
-        d.text((300, y), name.upper(), font=f, fill=(255, 255, 255))
+        if gold:
+            d.rectangle([x0 + 22, y - 8, x1 - 22, y + BOARD_ROW - 22], fill=(95, 85, 25, 235))
+        elif is_hero:
+            a = int(70 + 60 * (0.5 + 0.5 * math.sin(t * 5)))
+            base = mix((30, 50, 125), (90, 110, 190), a / 130)
+            d.rectangle([x0 + 22, y - 8, x1 - 22, y + BOARD_ROW - 22], fill=base + (240,),
+                        outline=(255, 255, 255, 255), width=3)
+        elif k % 2 == 0:
+            d.rectangle([x0 + 22, y - 8, x1 - 22, y + BOARD_ROW - 22], fill=(30, 50, 125, 200))
+        col = (255, 215, 40) if gold else (255, 255, 255)
+        d.text((95, y), rank, font=f, fill=col)
+        d.text((250, y), name, font=f, fill=col)
         if val:
             bb = d.textbbox((0, 0), val, font=f)
-            d.text((W - 100 - bb[2], y), val, font=f, fill=(70, 230, 110))
-        y += rh
+            d.text((x1 - 45 - bb[2], y), val, font=f, fill=(95, 235, 120))
+        y += BOARD_ROW
     return Image.alpha_composite(img.convert("RGBA"), layer).convert("RGB")
+
+
+def draw_bubble(d, hx, hy, text, lt):
+    """Bulle de dialogue blanche au-dessus de la tête (texte en majuscules)."""
+    if lt < 0.05:
+        return
+    f = font(66)
+    lines = wrap(d, text.upper(), f, 760)
+    lw = max(d.textbbox((0, 0), ln, font=f)[2] for ln in lines)
+    bw, bh = lw + 90, len(lines) * 84 + 56
+    bx = max(30, min(W - 30 - bw, hx - bw / 2))
+    by = max(40, hy - 70 - bh)
+    tail_x = max(bx + 60, min(bx + bw - 60, hx))
+    d.rounded_rectangle([bx + 6, by + 8, bx + bw + 6, by + bh + 8], radius=46, fill=(0, 0, 0))
+    d.rounded_rectangle([bx, by, bx + bw, by + bh], radius=46, fill=(250, 250, 250), outline=(215, 215, 220), width=4)
+    d.polygon([(tail_x - 34, by + bh - 4), (tail_x + 34, by + bh - 4), (tail_x, by + bh + 50)], fill=(250, 250, 250))
+    for i, ln in enumerate(lines):
+        bb = d.textbbox((0, 0), ln, font=f)
+        d.text((bx + (bw - bb[2]) / 2, by + 26 + i * 84), ln, font=f, fill=(75, 75, 82))
 
 
 def draw_title(img, text, y):
@@ -1051,12 +1241,12 @@ def frame(seg, lt, dur, t, meta):
     p = lt / max(dur, 1e-3)
     persos = seg.get("persos", [])
     hero_key = meta.get("hero_key", HERO)
-    tint = char_tint(night, indoor)
+    tint = char_tint(night, indoor, decor in SUNSET)
     placed = []
     for i, spec in enumerate(persos):
         cx, base, s, walk, Z = place(spec, i, len(persos), cam, indoor, p, lt)
         placed.append((Z, i, spec, cx, base, s, walk))
-    heads, glows, cones = [], [], []
+    heads, glows, cones, bubbles = [], [], [], []
     for Z, i, spec, cx, base, s, walk in sorted(placed, key=lambda q: -q[0]):
         qui = spec.get("qui", hero_key)
         emo = dict(EMOTIONS.get(spec.get("emotion", "neutre"), EMOTIONS["neutre"]))
@@ -1089,6 +1279,8 @@ def frame(seg, lt, dur, t, meta):
                 head = character(d, cx, base, s, look, emo, lt_i, walk=walk, arms=arms, tint=tint,
                                  prop=spec.get("objet"), glow_out=target_list)
         heads.append((head[0], head[1], s, i, spec.get("qui", hero_key) == hero_key))
+        if spec.get("bulle"):
+            bubbles.append((head[0], head[1], spec))
     # le héros d'abord (cadrage et effets au-dessus de sa tête), sinon le premier de la liste
     heads = [h[:3] for h in sorted(heads, key=lambda h: (not h[4], h[3]))]
     # lumières (lampe torche, téléphone, yeux, fantôme)
@@ -1109,6 +1301,8 @@ def frame(seg, lt, dur, t, meta):
         d = ImageDraw.Draw(img)
     effets = seg.get("effets", [])
     head_effects(d, effets, heads, lt, t)
+    for hx, hy, spec in bubbles:
+        draw_bubble(d, hx, hy, spec["bulle"], lt)
     # caméra
     cammode = seg.get("camera", "zoom")
     fx, fy = (heads[0][0], heads[0][1] + 250 * heads[0][2]) if heads else (W / 2, H * 0.45)
@@ -1133,8 +1327,7 @@ def frame(seg, lt, dur, t, meta):
         if board is True:
             board = meta.get("classement") or {}
         img = draw_board(img, board, meta.get("hero_names", {"leo", "léo"}), t)
-        rows = len(board.get("lignes", []))
-        title_y = 40 + rows * 92 + 40 + (80 if board.get("titre") else 0) + 40
+        title_y = 40 + board_height(board) + 40
     if seg.get("titre"):
         img = draw_title(img, seg["titre"], title_y)
     if seg.get("fin") is not None:
