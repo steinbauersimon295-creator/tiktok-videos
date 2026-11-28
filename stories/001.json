@@ -1,0 +1,15 @@
+{
+  "title": "Léo et le devoir de maths",
+  "voice": "fr-FR-HenriNeural",
+  "rate": "+8%",
+  "segments": [
+    {"scene": "intro", "text": "Ce matin, Léo a oublié son devoir de maths."},
+    {"scene": "prof_arrives", "text": "Le prof s'approche lentement."},
+    {"scene": "prof_talk", "text": "Léo, ton devoir ?"},
+    {"scene": "leo_panic", "text": "Léo panique... et répond : mon chien l'a mangé !"},
+    {"scene": "prof_smile", "text": "Le prof sourit. Léo... tu n'as pas de chien."},
+    {"scene": "silence", "text": "Silence total."},
+    {"scene": "leo_idea", "text": "Léo réfléchit... Justement ! Il s'est enfui après l'avoir mangé !"},
+    {"scene": "outro", "text": "Abonne-toi pour la suite !"}
+  ]
+}

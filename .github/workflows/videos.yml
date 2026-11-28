@@ -1,0 +1,42 @@
+name: Fabriquer les vidéos
+
+on:
+  push:
+    branches: [main]
+    paths: ["stories/**", "pipeline/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: videos
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer les outils
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts pillow
+      - name: Fabriquer les vidéos manquantes
+        run: |
+          mkdir -p videos
+          for s in stories/*.json; do
+            id=$(basename "$s" .json)
+            if [ ! -f "videos/$id.mp4" ]; then
+              python pipeline/make_video.py "$s" "videos/$id.mp4"
+            fi
+          done
+      - name: Enregistrer dans le dépôt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add videos
+          git diff --cached --quiet || (git commit -m "Nouvelles vidéos [skip ci]" && git push)
