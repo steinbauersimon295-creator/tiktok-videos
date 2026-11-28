@@ -29,7 +29,7 @@ ou un fait intrigant propre au village**, et toute l'histoire en découle. Exemp
 - « Dans ce village, le plus pauvre doit servir le plus riche pendant un an. »
 - « Dans ce village, les lettres arrivent toujours un jour avant d'avoir été écrites. »
 
-**Structure obligatoire** (24 à 36 segments, 260 à 360 mots, une phrase courte par segment) :
+**Structure obligatoire** (24 à 34 segments, 265 à 340 mots (≈ 0,34 s par mot avec Vivienne), une phrase courte par segment) :
 1. *Accroche* (segments 1-3) : la règle du village + le tableau **CLASSEMENT** (`"classement": true`)
    avec le plus riche en or tout en haut et Léo tout en bas. Le spectateur doit vouloir rester.
 2. *Mise en place* : la situation de Léo, ce qu'il risque ou ce qu'il désire.

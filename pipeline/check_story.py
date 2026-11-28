@@ -66,8 +66,8 @@ def check(path):
         errs.append("Léo n'apparaît dans aucun segment")
     if segs and segs[-1].get("fin") is None:
         errs.append("le dernier segment doit avoir \"fin\" (carte abonne-toi)")
-    if not 250 <= words <= 370:
-        errs.append(f"{words} mots au total (attendu 260 à 360, soit ~1 min 30 à 2 min)")
+    if not 265 <= words <= 340:
+        errs.append(f"{words} mots au total (attendu 265 à 340, soit ~1 min 30 à 1 min 57)")
     if not any(s.get("classement") for s in segs[:4]):
         errs.append("le tableau CLASSEMENT doit apparaître dans les 4 premiers segments")
     if not segs or not segs[0].get("text", "").lower().startswith(("dans ce village", "dans cette ville")):
