@@ -27,6 +27,23 @@ async def tts(text, voice, rate, out_mp3):
     return words
 
 
+def tts_retry(text, voice, rate, out_mp3, tries=6):
+    """Le service de voix renvoie parfois « No audio received » : on réessaie avec une pause croissante,
+    puis sans les repères de mots (sous-titres alors répartis automatiquement)."""
+    import time
+    last = None
+    for k in range(tries):
+        try:
+            words = asyncio.run(tts(text, voice, rate, out_mp3))
+            if os.path.getsize(out_mp3) > 0:
+                return words
+        except Exception as e:  # noqa: BLE001
+            last = e
+            print(f"voix : tentative {k + 1} échouée ({e}), nouvel essai...", flush=True)
+        time.sleep(3 * (k + 1))
+    raise RuntimeError(f"voix off impossible pour : {text!r}") from last
+
+
 def duration(path):
     out = subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                    "-of", "csv=p=0", path])
@@ -43,7 +60,7 @@ def main(story_path, out_mp4):
     t = 0.0
     for i, seg in enumerate(story["segments"]):
         mp3 = os.path.join(tmp, f"seg{i}.mp3")
-        seg_words = asyncio.run(tts(seg["text"], voice, rate, mp3))
+        seg_words = tts_retry(seg["text"], voice, rate, mp3)
         wav = os.path.join(tmp, f"seg{i}.wav")
         # audio du segment + court silence, au même format pour la concaténation
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-af", f"apad=pad_dur={PAUSE}",
