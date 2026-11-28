@@ -1,0 +1,32 @@
+name: Extraits de voix
+
+on:
+  push:
+    branches: [main]
+    paths: ["pipeline/voice_samples.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: videos
+  cancel-in-progress: false
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q edge-tts
+      - run: python pipeline/voice_samples.py
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase origin main
+          git add samples
+          git diff --cached --quiet || (git commit -m "Extraits de voix [skip ci]" && git push)
