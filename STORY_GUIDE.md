@@ -64,7 +64,10 @@ les bulles pour les répliques clés (6 mots max, en MAJUSCULES automatiquement)
   "rate": "+8%",
   "heros": "Léo",
   "emotion": "positivité",
-  "legende": "Description TikTok accrocheuse + 3 à 5 hashtags dont #fiction",
+  "format": "long",
+  "musique": "joyeuse",
+  "titre_ecran": "Dans ce village, l'horloge entend les mensonges",
+  "legende": "Légende TikTok (voir « Référencement ») + 5 ou 6 hashtags, #fiction en dernier",
   "classement": {
     "lignes": [["1", "LE BARON", "999 M€"], ["2", "LE NOTAIRE", "14 M€"], ["3", "MADAME ROSE", "8 M€"],
                ["...", "", ""], ["247", "LÉO", "0 €"]]
@@ -104,3 +107,72 @@ les bulles pour les répliques clés (6 mots max, en MAJUSCULES automatiquement)
 | `anim` | `immobile`, `marche`, `entre_gauche`, `entre_droite`, `sort_gauche`, `sort_droite`, `court`, `avance`, `recule`, `tremble`, `saute`, `bras_leves` |
 | `objet` | `sac` (argent), `telephone`, `lettre`, `lampe` (torche), `fleurs`, `cadeau` |
 | `couleur` | `[r, g, b]` pour changer le haut d'un personnage secondaire |
+
+### Clés générales de l'histoire (en plus de `title`, `voice`, `rate`, `heros`, `emotion`, `legende`, `classement`)
+
+| Clé | Valeurs |
+|---|---|
+| `format` | `"long"` (défaut, 1 min 30 à 2 min) ou `"court"` (moins de 30 s, voir « Format court ») |
+| `musique` | `"mystere"`, `"triste"`, `"joyeuse"` (ou `"aucune"`). Si absent : déduit de `emotion` (peur/mystère → mystere, triste/touchant → triste, positif/drôle → joyeuse), sinon `mystere` |
+| `titre_ecran` | 3 à 8 mots, ex. « Dans cette ville, rire coûte cher ». Affiché en gros en haut de l'image pendant les 2,8 premières secondes (le tableau CLASSEMENT et le `titre` du segment apparaissent juste après). Pas de bulle dans le 1er segment. |
+
+## Musique de fond
+
+Toutes les vidéos (longues et courtes) ont une petite musique douce en boucle derrière la voix off.
+Elle est **générée par le code** (`pipeline/music.py` : nappe, arpège, basse, synthèse numpy) :
+rien n'est téléchargé, donc aucun problème de droits et 100 % gratuit. Niveau : environ 20 dB
+sous la voix, baissée automatiquement pendant la parole, fondu au début et à la fin, durée calée
+sur la vidéo. Test seul : `python3 pipeline/music.py mystere 30 /tmp/musique.wav`.
+En cas d'erreur de la musique, la vidéo est fabriquée avec la voix seule (message dans le log) ;
+`SANS_MUSIQUE=1` la désactive complètement.
+
+## Référencement (prioritaire)
+
+TikTok classe surtout selon la **rétention** (vidéo regardée jusqu'au bout, revue), les
+**commentaires** et **partages**, puis selon les **mots-clés** qu'il comprend dans la voix off, le
+texte à l'écran, la légende et les hashtags.
+
+- **Mot-clé principal** : la règle elle-même (« Dans cette ville, … ») + le genre (« histoire
+  triste », « histoire qui fait peur », « histoire drôle », « histoire touchante », « histoire
+  mystère »). Il apparaît dans la **1re phrase** de la voix off, dans le `titre_ecran` (visible dès
+  la 1re seconde) et au **début de la légende**.
+- **Légende** (`legende`) : 120 à 220 caractères hors hashtags. (1) la règle, avec les mots qu'on
+  taperait dans la recherche TikTok ; (2) une promesse de suspense sans révéler la fin (« regarde
+  jusqu'à la fin ») ; (3) une question simple qui pousse à commenter ; (4) 1 ou 2 emojis maximum.
+  Naturel, sans bourrage de mots-clés.
+- **Hashtags** : 5 ou 6, en français, sans accents, en fin de légende, dans cet ordre : 1 large
+  (`#histoire` ou `#storytime`), 1 de genre (`#histoiretriste`, `#histoirequifaitpeur`,
+  `#histoiredrole`, `#histoiretouchante`, `#histoiremystere`, `#histoirecourte`…), 1 de format
+  (`#danscetteville` ou `#danscevillage`, selon la 1re phrase), 1 ou 2 de sujet propres à l'histoire
+  (`#grandmere`, `#ecole`, `#argent`, `#amitie`, `#justice`…), et toujours **`#fiction` en dernier**.
+  Interdits : `#fyp`, `#pourtoi`, `#foryou`, `#viral`, `#roblox`, hashtags sans rapport ou en double.
+  Varier les hashtags de sujet d'une vidéo à l'autre.
+- **Rétention** : la règle absurde tombe dans les 2 premières secondes, sans introduction ; chaque
+  segment relance la curiosité ; la chute arrive tout à la fin. Pour les courtes, la dernière phrase
+  se relie si possible à la première pour que la vidéo tourne en boucle.
+- **Commentaires** : la dernière image ou réplique laisse une petite question ouverte ou un choix.
+- **Texte affiché** : uniquement des caractères latins courants (pas de ♥ ni de symboles) ;
+  `check_story.py` le vérifie. Les emojis ne vont que dans la légende.
+
+## Format court (`"format": "court"`, moins de 30 secondes)
+
+Modèle : les mini-histoires virales « Dans cette ville… ».
+
+- **1re phrase = la règle absurde**, posée immédiatement : « Dans cette ville, [règle absurde et
+  visuelle]. » (esprit, à NE PAS réutiliser : toucher le sol coûte 10 euros ; plus tu es petit, plus
+  tu es riche ; si tu passes un an sans amoureux tu deviens une statue ; quand une chanson passe tout
+  le monde doit danser).
+- **2 ou 3 conséquences** concrètes et drôles de la règle, en phrases très courtes et rythmées (les
+  voisins, la grand-mère, le maire…).
+- **Léo présente son problème à la 1re personne** (« Moi, c'est Léo… ») et tente une astuce inattendue.
+- **Un retournement** : il découvre le secret derrière la règle (souvent quelqu'un de puissant qui en
+  profite) ou son astuce se retourne contre lui.
+- **Une chute** ironique ou émouvante en une phrase, qui donne envie de commenter et, si possible,
+  relance la boucle vers la 1re phrase.
+
+Contraintes vérifiées par `check_story.py` : 7 à 12 segments, 55 à 80 mots, au moins 2 décors,
+1re phrase « Dans cette ville / Dans ce village », dernier segment avec `"fin"`. Le tableau
+CLASSEMENT est facultatif. Voix `fr-FR-VivienneMultilingualNeural`, `rate` de `"+12%"` à `"+15%"`,
+pauses plus courtes entre segments : la vidéo finale doit durer **strictement moins de 30 s**
+(viser 60 à 72 mots). Mêmes règles que les longues pour Léo, les bulles, les caractères et la
+sécurité. Ajouter `musique` et `titre_ecran`. Une histoire courte n'est jamais le résumé d'une longue.

@@ -1080,6 +1080,52 @@ def draw_title(img, text, y):
     return img
 
 
+TITRE_ECRAN_DUREE = 2.8  # secondes
+
+
+def draw_titre_ecran(img, text, t):
+    """Gros titre (mot-clé de la vidéo) en haut de l'image pendant les premières secondes.
+    Reste hors des zones masquées par l'interface TikTok : 12 % en haut, 15 % à droite (et à gauche
+    par symétrie), bien au-dessus des 20 % du bas."""
+    top, side = int(H * 0.12) + 10, int(W * 0.15)
+    maxw = W - 2 * side
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    size = 92
+    while True:
+        f = font(size)
+        lines = wrap(d, text.upper(), f, maxw - 50)
+        if (len(lines) <= 3 and max(d.textbbox((0, 0), ln, font=f, stroke_width=7)[2] for ln in lines) <= maxw - 50) \
+                or size <= 56:
+            break
+        size -= 6
+    lh = int(size * 1.18)
+    bh = len(lines) * lh + 46
+    # apparition (petit rebond) puis fondu de sortie
+    pop = min(1.0, t / 0.18)
+    alpha = max(0.0, min(1.0, (TITRE_ECRAN_DUREE - t) / 0.3))
+    sc = 0.85 + 0.15 * ease(pop)
+    bw = maxw
+    x0, y0 = (W - bw) / 2, top
+    d.rounded_rectangle([x0 + 7, y0 + 9, x0 + bw + 7, y0 + bh + 9], radius=34, fill=(0, 0, 0, 120))
+    d.rounded_rectangle([x0, y0, x0 + bw, y0 + bh], radius=34, fill=(240, 60, 90, 235), outline=(255, 255, 255, 255),
+                        width=6)
+    for i, ln in enumerate(lines):
+        bb = d.textbbox((0, 0), ln, font=f, stroke_width=7)
+        col = (255, 225, 40) if i == 0 else (255, 255, 255)
+        d.text(((W - (bb[2] - bb[0])) // 2 - bb[0], y0 + 20 + i * lh), ln, font=f, fill=col, stroke_width=7,
+               stroke_fill=(0, 0, 0))
+    if sc < 0.999:
+        layer = layer.resize((int(W * sc), int(H * sc)), Image.BILINEAR)
+        big = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        cx, cy = W / 2, y0 + bh / 2
+        big.paste(layer, (int(cx - cx * sc), int(cy - cy * sc)))
+        layer = big
+    if alpha < 0.999:
+        layer.putalpha(layer.getchannel("A").point(lambda a: int(a * alpha)))
+    return Image.alpha_composite(img.convert("RGBA"), layer).convert("RGB")
+
+
 def wrap(d, text, f, maxw):
     words, lines, cur = text.split(), [], ""
     for w in words:
@@ -1328,6 +1374,10 @@ def frame(seg, lt, dur, t, meta):
     # interface
     title_y = 140
     board = seg.get("classement")
+    ecran = meta.get("titre_ecran")
+    if ecran and t < TITRE_ECRAN_DUREE:
+        # titre de référencement des premières secondes : il remplace le tableau et le titre du segment
+        return draw_titre_ecran(img, ecran, t)
     if board:
         if board is True:
             board = meta.get("classement") or {}
