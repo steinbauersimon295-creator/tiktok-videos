@@ -1,0 +1,173 @@
+{
+ "title": "Léo et la porte en trop",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+12%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, les portes poussent la nuit",
+ "legende": "Dans cette ville, chaque nuit, une nouvelle porte apparaît dans ta maison… et ce matin, celle de Léo porte son prénom. Histoire qui fait peur 😨 Toi, tu l'aurais ouverte ? #histoire #histoirequifaitpeur #danscetteville #histoirecourte #porte #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, chaque nuit, une nouvelle porte apparaît chez toi. Histoire qui fait peur.",
+   "decor": "maison_nuit",
+   "effets": [
+    "tension"
+   ],
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Les voisins ont des couloirs sans fin.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Le maire a muré les siennes.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Règle : on n'ouvre jamais la nouvelle.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "On n'ouvre jamais !"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Ce matin, la mienne portait mon prénom.",
+   "decor": "maison_jour",
+   "titre": "Léo",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit, je l'ai ouverte.",
+   "decor": "maison_nuit",
+   "effets": [
+    "sombre",
+    "tension"
+   ],
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe",
+     "anim": "avance"
+    }
+   ]
+  },
+  {
+   "text": "Derrière : ma chambre. Et moi, endormi dans mon lit.",
+   "decor": "maison_nuit",
+   "effets": [],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": 0.9,
+     "emotion": "endormi"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": -0.9,
+     "emotion": "choque",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "L'autre Léo a ouvert les yeux.",
+   "decor": "maison_nuit",
+   "effets": [
+    "eclair"
+   ],
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Enfin. C'est toi, la porte en trop.",
+   "decor": "foret_nuit",
+   "effets": [
+    "brouillard",
+    "tension"
+   ],
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "C'est toi la porte en trop."
+    }
+   ]
+  },
+  {
+   "text": "Tu l'aurais ouverte ?",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu l'aurais",
+    "ouverte ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ]
+  }
+ ]
+}

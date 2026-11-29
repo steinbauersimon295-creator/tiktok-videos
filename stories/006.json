@@ -1,0 +1,564 @@
+{
+ "title": "Léo et les mercis volés",
+ "format": "long",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans ce village, un merci rapporte de l'or",
+ "legende": "Dans ce village, chaque merci fait tomber une pièce d'or… mais le Baron vole tous les mercis de Léo. Une histoire touchante, regarde jusqu'à la fin 🥹 Et toi, à qui tu dois un vrai merci ? #histoire #histoiretouchante #danscevillage #gratitude #entraide #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, chaque fois qu'on te dit merci, une pièce d'or tombe dans ta poche. Histoire touchante.",
+   "decor": "place_jour",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Alors tout le monde rend service. Le boulanger porte les courses. Le facteur répare les vélos.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "x": -1.0,
+     "emotion": "content",
+     "objet": "sac"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "x": 1.0,
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Tout en haut du classement, le Baron. Il n'a jamais aidé personne.",
+   "decor": "village_coucher",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Et tout en bas, Léo. Zéro pièce.",
+   "decor": "village_nuit",
+   "classement": true,
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le secret du Baron ? Une loi qu'il a écrite lui-même.",
+   "decor": "place_jour",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Après chaque service, on doit dire : merci, Monsieur le Baron.",
+   "decor": "place_jour",
+   "titre": "La loi du Baron",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Merci, Monsieur le Baron."
+    }
+   ]
+  },
+  {
+   "text": "Alors toutes les pièces du village tombent dans sa poche à lui.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "sac",
+     "anim": "saute"
+    }
+   ]
+  },
+  {
+   "text": "Léo, lui, aide quand même. Il porte le bois de la voisine, il retrouve le chien du boulanger.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": -0.9,
+     "emotion": "content",
+     "anim": "marche"
+    },
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "x": 0.9,
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Et à chaque fois, il entend la même phrase.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "neutre",
+     "parle": true,
+     "bulle": "Merci, Monsieur le Baron."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le soir, la boîte à pièces de sa grand-mère est toujours vide.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "objet": "cadeau"
+    }
+   ]
+  },
+  {
+   "text": "Et cet hiver, sans pièces, plus de bois pour se chauffer.",
+   "decor": "maison_nuit",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "x": 0.9,
+     "emotion": "triste"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": -0.9,
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Une nuit de tempête, Léo entend un cri près de la fontaine gelée.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige",
+    "tension"
+   ],
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Quelqu'un a glissé sur la glace. C'est le Baron.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige",
+    "exclamation"
+   ],
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "peur",
+     "anim": "tremble",
+     "bulle": "Au secours !"
+    }
+   ]
+  },
+  {
+   "text": "Aux fenêtres, les voisins regardent. Personne ne bouge.",
+   "decor": "village_nuit",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "x": -1.0,
+     "emotion": "neutre"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "x": 1.0,
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Léo court, s'allonge sur la glace et lui tend la main.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "colere",
+     "anim": "court"
+    }
+   ]
+  },
+  {
+   "text": "Il tire, encore et encore, jusqu'à ce qu'ils roulent dans la neige.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige"
+   ],
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.8,
+     "emotion": "peur",
+     "anim": "recule"
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "x": 0.9,
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron grelotte. Tout le village attend.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige"
+   ],
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Car la loi, c'est la loi : merci, Monsieur le Baron.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige",
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Mais le Baron regarde Léo, et il murmure : merci... Léo.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige"
+   ],
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Merci... Léo."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Une pièce d'or tombe dans la poche de Léo. La première de sa vie.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige",
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Alors la voisine crie : merci, Léo, pour le bois !",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Merci, Léo !"
+    }
+   ]
+  },
+  {
+   "text": "Puis le boulanger : merci, Léo, pour mon chien !",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "x": -0.8,
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Merci pour mon chien !"
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "x": 0.9,
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Puis tout le village. Des années de mercis, rendus en une nuit.",
+   "decor": "place_nuit",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "x": -1.3,
+     "emotion": "content",
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "saute"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "x": 1.3,
+     "emotion": "content",
+     "anim": "bras_leves"
+    }
+   ]
+  },
+  {
+   "text": "Les pièces tombent autour de lui comme une neige dorée.",
+   "decor": "place_nuit",
+   "effets": [
+    "confettis"
+   ],
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "bras_leves"
+    }
+   ]
+  },
+  {
+   "text": "Le lendemain, un nouveau tableau apparaît sur la place.",
+   "decor": "place_jour",
+   "titre": "Le lendemain",
+   "classement": {
+    "titre": "CLASSEMENT DES VRAIS MERCIS",
+    "lignes": [
+     [
+      "1",
+      "LÉO",
+      "3 412"
+     ],
+     [
+      "2",
+      "LE BOULANGER",
+      "870"
+     ],
+     [
+      "3",
+      "MADAME ROSE",
+      "455"
+     ],
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "247",
+      "LE BARON",
+      "1"
+     ]
+    ]
+   },
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron a déchiré sa loi. Maintenant, il porte lui-même le bois de la grand-mère.",
+   "decor": "maison_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "x": 0.9,
+     "emotion": "content",
+     "objet": "sac"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "x": -0.9,
+     "emotion": "content",
+     "bulle": "Merci, Baron !"
+    }
+   ]
+  },
+  {
+   "text": "Mais ce soir-là, Léo trouve dans sa poche une pièce noire.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Dessus, un mot gravé : pardon. Personne ne lui a dit ce mot.",
+   "decor": "maison_nuit",
+   "titre": "Pardon",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui lui a demandé pardon ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "village_coucher",
+   "fin": [
+    "ABONNE-TOI !",
+    "Qui lui a demandé",
+    "pardon ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  }
+ ]
+}

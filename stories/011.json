@@ -1,0 +1,162 @@
+{
+ "title": "Léo et les trois derniers mots",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+12%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, on a mille mots",
+ "legende": "Dans cette ville, chacun n'a que mille mots pour toute sa vie… et la grand-mère de Léo n'en a plus que trois. Histoire touchante, écoute jusqu'au bout 🥹 Et toi, quels mots tu garderais ? #histoire #histoiretouchante #danscetteville #histoirecourte #famille #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, chacun n'a que mille mots pour toute sa vie. Histoire touchante.",
+   "decor": "place_jour",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron achète les mots des pauvres.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Les autres parlent avec les mains.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "x": -1.0,
+     "emotion": "content",
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "x": 1.0,
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Mamie a usé ses mots à me raconter des histoires.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "content",
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Il lui en reste trois.",
+   "decor": "maison_nuit",
+   "titre": "3 mots",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "J'ai peur de les entendre.",
+   "decor": "village_nuit",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir, elle m'a pris la main : raconte-moi, toi.",
+   "decor": "maison_nuit",
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Raconte-moi, toi."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Alors maintenant, c'est moi qui raconte. Comme cette histoire.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "content",
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Et toi, quels mots tu garderais ?",
+   "decor": "village_coucher",
+   "fin": [
+    "ABONNE-TOI !",
+    "Quels mots",
+    "tu garderais ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,489 @@
+{
+ "title": "Léo et l'hiver qui ne finit pas",
+ "format": "long",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, l'hiver attend un sourire",
+ "legende": "Dans cette ville, l'hiver ne s'arrête que quand la personne la plus triste sourit… et cette année, la neige ne part plus. Une histoire triste, reste jusqu'au bout 💔 Toi, tu aurais choisi quoi ? #histoire #histoiretriste #danscetteville #grandmere #hiver #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, l'hiver ne s'arrête que lorsque la personne la plus triste se met à sourire. Une histoire triste.",
+   "decor": "village_jour",
+   "effets": [
+    "neige"
+   ],
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Et cette année, la neige tombe depuis sept mois.",
+   "decor": "place_jour",
+   "effets": [
+    "neige"
+   ],
+   "titre": "Mois 7",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron, tout en haut du classement, accuse le plus pauvre.",
+   "decor": "place_coucher",
+   "classement": true,
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "colere",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Le plus pauvre, c'est Léo. Alors tout le village vient le faire rire.",
+   "decor": "village_coucher",
+   "classement": true,
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Des grimaces, des blagues, un clown. Léo éclate de rire.",
+   "decor": "village_jour",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "x": -1.0,
+     "emotion": "content",
+     "anim": "saute"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": 0.9,
+     "emotion": "content",
+     "anim": "bras_leves"
+    }
+   ]
+  },
+  {
+   "text": "Mais la neige continue de tomber.",
+   "decor": "village_jour",
+   "effets": [
+    "neige",
+    "interrogation"
+   ],
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Ce n'est pas lui. Quelqu'un, dans cette ville, est encore plus triste.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige",
+    "tension"
+   ],
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "À la maison, sa grand-mère sourit tout le temps. Elle chante en faisant la soupe.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Mais une nuit, Léo l'entend pleurer, toute seule, près de la fenêtre.",
+   "decor": "maison_nuit",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Sur la table, il y a une lettre du Baron.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Votre maison sera à moi au premier jour du printemps.",
+   "decor": "maison_nuit",
+   "titre": "Lettre du Baron",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Léo comprend tout. Sa grand-mère ne veut pas que le printemps arrive.",
+   "decor": "maison_nuit",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Tant qu'elle est triste, l'hiver reste. Et tant que l'hiver reste, ils gardent leur maison.",
+   "decor": "maison_nuit",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "x": 0.9,
+     "emotion": "triste"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": -0.9,
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Mais dehors, les enfants toussent. Les réserves de bois sont vides.",
+   "decor": "village_nuit",
+   "effets": [
+    "neige",
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Léo a un choix terrible à faire. Sa maison, ou toute la ville.",
+   "decor": "place_nuit",
+   "effets": [
+    "neige",
+    "tension"
+   ],
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Il s'assoit près de sa grand-mère, et lui prend la main.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "triste"
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Mamie, une maison, ce n'est pas des murs. C'est là où tu es.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Ma maison, c'est toi."
+    }
+   ]
+  },
+  {
+   "text": "Sa grand-mère le regarde longtemps. Puis, pour la première fois depuis sept mois, elle sourit.",
+   "decor": "maison_nuit",
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Le matin, la neige fond. Les oiseaux reviennent. Toute la ville sort danser au soleil.",
+   "decor": "village_jour",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "x": -1.3,
+     "emotion": "content",
+     "anim": "saute"
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "x": 0.0,
+     "emotion": "content",
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "x": 1.3,
+     "emotion": "content",
+     "anim": "saute"
+    }
+   ]
+  },
+  {
+   "text": "Et personne ne voit Léo et sa grand-mère quitter leur maison, avec une seule valise.",
+   "decor": "village_coucher",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "x": 0.4,
+     "emotion": "triste",
+     "anim": "marche",
+     "objet": "sac"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": -0.4,
+     "emotion": "triste",
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron prend la clé sans un mot.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Ils dorment maintenant dans la petite pièce au-dessus de la boulangerie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "x": 1.2,
+     "emotion": "content"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "x": 0.0,
+     "emotion": "content"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": -1.2,
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "C'est froid, c'est petit. Mais chaque soir, sa grand-mère sourit pour de vrai.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "content"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Et dans leur ancienne maison, le Baron est assis tout seul, devant la fenêtre.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Dehors, il recommence à neiger. Mais seulement sur cette maison.",
+   "decor": "village_nuit",
+   "effets": [
+    "neige",
+    "tension"
+   ],
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "loin",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Pourquoi le Baron est-il devenu le plus triste de la ville ?",
+   "decor": "village_nuit",
+   "effets": [
+    "neige",
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Et toi, à la place de Léo, tu aurais choisi quoi ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "village_coucher",
+   "fin": [
+    "ABONNE-TOI !",
+    "Ta maison",
+    "ou toute la ville ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  }
+ ]
+}

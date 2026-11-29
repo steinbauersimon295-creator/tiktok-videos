@@ -1,0 +1,184 @@
+{
+ "title": "Léo et la ville où dormir rend riche",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, dormir rend riche",
+ "legende": "Dans cette ville, plus tu dors, plus tu deviens riche… sauf Léo, qui n'arrive jamais à dormir. Histoire drôle, attends la fin 😂 Tu dormirais pour de l'argent, toi ? #histoire #histoiredrole #danscetteville #histoirecourte #sommeil #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, plus tu dors, plus tu es riche. Histoire drôle.",
+   "decor": "village_jour",
+   "effets": [],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "x": -0.9,
+     "emotion": "surpris"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "x": 0.9,
+     "emotion": "endormi",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Le maire ronfle pendant ses discours.",
+   "decor": "place_jour",
+   "effets": [
+    "zzz"
+   ],
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Mamie fait des siestes de quatre heures. Millionnaire.",
+   "decor": "maison_jour",
+   "effets": [
+    "zzz"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Je ne dors jamais.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "classement": {
+    "lignes": [
+     [
+      "1",
+      "LE BARON",
+      "999 M€"
+     ],
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "247",
+      "LÉO",
+      "0 €"
+     ]
+    ]
+   },
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "colere"
+    }
+   ]
+  },
+  {
+   "text": "Alors j'écoute le discours du Baron. Hyper ennuyeux.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "neutre",
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "endormi"
+    }
+   ],
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Trois secondes, je dors.",
+   "decor": "place_jour",
+   "effets": [
+    "zzz"
+   ],
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Je me réveille riche !",
+   "decor": "place_coucher",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "saute",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Mais le Baron me tend la facture. Le discours était payant.",
+   "decor": "place_coucher",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "x": 0.8,
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Ça fera tout, merci !"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "x": -0.9,
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Celui qui ne dort jamais, c'est lui. Tu dormirais pour de l'argent ?",
+   "decor": "village_nuit",
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu dormirais",
+    "pour de l'argent ?"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "objet": "sac"
+    }
+   ]
+  }
+ ]
+}
