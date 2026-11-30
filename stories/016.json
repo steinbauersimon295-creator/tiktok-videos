@@ -1,0 +1,158 @@
+{
+ "title": "Léo et la pluie de mamie",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+12%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, il pleut sur les tristes",
+ "legende": "Dans cette ville, il pleut seulement sur ceux qui ont du chagrin… et sur la grand-mère de Léo, il pleut depuis toujours. Histoire touchante, regarde jusqu'au bout 🥹 Tu tiendrais le parapluie pour qui ? #storytime #histoiretouchante #danscetteville #histoirecourte #pluie #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, il pleut seulement sur ceux qui ont du chagrin. Histoire touchante.",
+   "decor": "village_jour",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Le notaire ? Trempé depuis l'hiver.",
+   "decor": "village_jour",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Sur mamie, il pleut depuis toujours.",
+   "decor": "maison_jour",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Alors je tiens un parapluie au-dessus d'elle.",
+   "decor": "village_coucher",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.6
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Un soir, elle l'a tenu au-dessus de moi.",
+   "decor": "maison_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Et toi, mon grand ?",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Il pleuvait sur moi aussi. Je ne le savais pas.",
+   "decor": "maison_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "J'ai pleuré dans ses bras. Et la pluie s'est arrêtée.",
+   "decor": "maison_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.6
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Tu tiendrais le parapluie pour qui ?",
+   "decor": "village_jour",
+   "fin": [
+    "ABONNE-TOI !",
+    "Le parapluie,",
+    "pour qui ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "title": "Léo et la minute de minuit",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, à minuit, fermez les yeux",
+ "legende": "Dans cette ville, à minuit, tout le monde doit fermer les yeux pendant une minute… Léo en a gardé un ouvert. Histoire mystère, regarde jusqu'à la fin 🌙 Et toi, tu les fermerais ? #histoire #histoiremystere #danscetteville #histoirecourte #minuit #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, à minuit, tout le monde ferme les yeux pendant une minute. Histoire mystère.",
+   "decor": "village_nuit",
+   "effets": [
+    "tension"
+   ],
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Le boulanger se fige devant son four.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Mamie règle son réveil sur minuit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Hier soir, j'ai gardé un œil ouvert.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Toute la ville était dans la rue. Immobile.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": -1.3
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "endormi"
+    },
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Et chacun gardait un œil ouvert. Sur moi.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -1.3
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 1.3
+    }
+   ]
+  },
+  {
+   "text": "La vraie règle, c'est de trouver celui qui triche.",
+   "decor": "place_nuit",
+   "effets": [
+    "eclair"
+   ],
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "On t'a vu, Léo."
+    }
+   ]
+  },
+  {
+   "text": "Il est presque minuit. Ferme les yeux.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu les fermes",
+    "ou pas ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ]
+  }
+ ]
+}

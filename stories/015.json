@@ -1,0 +1,134 @@
+{
+ "title": "Léo et l'argent des chaussettes",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, on paie en chaussettes",
+ "legende": "Dans cette ville, on paie tout avec des chaussettes… et Léo découvre enfin où disparaissent celles de ta machine à laver. Histoire drôle, regarde jusqu'à la fin 😂 Il t'en a pris combien ? #histoire #histoiredrole #danscetteville #histoirecourte #chaussettes #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, on paie tout avec des chaussettes. Histoire drôle.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Une baguette ? Deux chaussettes.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Deux chaussettes !"
+    }
+   ]
+  },
+  {
+   "text": "Les voleurs volent le linge, plus les sacs.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "voleur",
+     "plan": "milieu",
+     "emotion": "malin",
+     "anim": "court"
+    }
+   ]
+  },
+  {
+   "text": "Et mamie tricote en cachette.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Une seule chaussette : à moitié pauvre.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Alors j'ai suivi le tuyau de la machine à laver.",
+   "decor": "village_nuit",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "objet": "lampe",
+     "anim": "avance"
+    }
+   ]
+  },
+  {
+   "text": "Il menait tout droit chez le Baron.",
+   "decor": "village_nuit",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron dormait sur une montagne de chaussettes. Toutes seules.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "zzz"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Voilà où partent les tiennes. Il t'en a pris combien ?",
+   "decor": "place_jour",
+   "fin": [
+    "ABONNE-TOI !",
+    "Il t'en a pris",
+    "combien ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin"
+    }
+   ]
+  }
+ ]
+}

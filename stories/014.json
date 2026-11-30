@@ -1,0 +1,512 @@
+{
+ "title": "Léo et le manteau bleu",
+ "format": "long",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "musique": "triste",
+ "titre_ecran": "Dans ce village, Noël est pour les riches",
+ "legende": "Dans ce village, le père Noël ne passe que chez les dix plus riches… alors qui laisse un cadeau devant la porte de Léo ? Une histoire triste de Noël, reste jusqu'au bout 💔 Qui a déposé le manteau ? #storytime #histoiretriste #danscevillage #noel #cadeau #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, le père Noël ne passe que chez les dix plus riches. Une histoire triste.",
+   "decor": "village_nuit",
+   "camera": "recul",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le classement est affiché sur la place. Et il décide de tout.",
+   "decor": "place_jour",
+   "classement": true,
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Léo, lui, est tout en bas. Deux cent quarante-septième.",
+   "decor": "place_jour",
+   "classement": true,
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "À Noël, les enfants riches défilent avec leurs cadeaux. Léo regarde de loin.",
+   "decor": "village_jour",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "cadeau",
+     "x": -1.2
+    },
+    {
+     "qui": "fille",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "cadeau",
+     "x": 1.2
+    },
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Mais chaque année, devant sa porte, il trouve un petit paquet.",
+   "decor": "maison_jour",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "objet": "cadeau"
+    }
+   ]
+  },
+  {
+   "text": "Un bonnet, des gants, une écharpe. Toujours tricotés à la main.",
+   "decor": "maison_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Mamie sourit : le père Noël a dû se tromper de maison.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Il s'est trompé de maison."
+    }
+   ]
+  },
+  {
+   "text": "Cet hiver-là, Léo remarque quelque chose.",
+   "decor": "village_coucher",
+   "effets": [
+    "neige",
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Mamie n'a plus son vieux manteau bleu. Elle tremble en allant au marché.",
+   "decor": "village_coucher",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Je l'ai prêté, dit-elle. Mais elle ne dit pas à qui.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "parle": true,
+     "bulle": "Je l'ai prêté.",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Alors Léo veut lui offrir un manteau neuf. Il lui faut cinquante euros.",
+   "decor": "maison_nuit",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Trois semaines durant, il déblaie la neige chez le Baron, avant l'école.",
+   "decor": "village_jour",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Le dernier jour, le Baron lui tend deux euros.",
+   "decor": "village_jour",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Joyeux Noël, le pauvre.",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo rentre, deux pièces serrées dans la main. Il pleure sans bruit.",
+   "decor": "village_coucher",
+   "effets": [
+    "neige"
+   ],
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "La nuit de Noël, il veille. Il veut demander un manteau pour mamie.",
+   "decor": "maison_nuit",
+   "titre": "LA NUIT DE NOËL",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Minuit. La porte grince.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre",
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Ce n'est pas le père Noël. C'est mamie, en chemise de nuit, dans le froid.",
+   "decor": "village_nuit",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "objet": "cadeau",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "surpris",
+     "x": -1.4
+    }
+   ]
+  },
+  {
+   "text": "Elle dépose un paquet devant la porte, et rentre en frissonnant.",
+   "decor": "village_nuit",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Léo l'ouvre. Une écharpe bleue. Exactement le bleu du vieux manteau.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Mamie a défait son manteau, rang après rang, pour lui tricoter un cadeau.",
+   "decor": "maison_nuit",
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Chaque bonnet, chaque gant, depuis des années, c'étaient ses propres habits.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le père Noël ne s'était jamais trompé de maison. Il n'était jamais venu.",
+   "decor": "village_nuit",
+   "effets": [
+    "neige",
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Léo pose l'écharpe sur les épaules de mamie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "C'est toi, mon père Noël. Et cette année, c'est toi qui as froid.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "C'est toi, mon père Noël.",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Ils s'endorment serrés l'un contre l'autre, sous la même écharpe.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs",
+    "zzz"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": -0.6
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Au matin, un autre paquet attend devant la porte. Un manteau bleu, tout neuf.",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "objet": "cadeau",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Pas de carte. Pas de nom. Juste des traces de pas dans la neige, qui mènent vers le château.",
+   "decor": "village_jour",
+   "effets": [
+    "neige",
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Alors, à ton avis, qui a déposé ce manteau ? Dis-le en commentaire.",
+   "decor": "village_coucher",
+   "effets": [
+    "neige"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Qui a déposé",
+    "le manteau ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.6
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.6
+    }
+   ]
+  }
+ ]
+}

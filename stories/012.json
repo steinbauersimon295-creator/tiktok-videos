@@ -1,0 +1,526 @@
+{
+ "title": "Léo et la plus grande ombre",
+ "format": "long",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, la plus grande ombre gagne",
+ "legende": "Dans cette ville, celui qui a la plus grande ombre à midi devient maire… et Léo, le plus petit de tous, s'inscrit au concours. Histoire touchante, regarde jusqu'à la fin ☀️ Ta première loi si tu étais maire ? #histoire #histoiretouchante #danscetteville #soleil #justice #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, celui qui a la plus grande ombre à midi devient maire pendant un an. Histoire touchante.",
+   "decor": "place_jour",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Depuis vingt ans, c'est toujours le même qui gagne : le Baron.",
+   "decor": "place_jour",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Le dernier du classement, c'est Léo. Il est petit, et il n'a rien.",
+   "decor": "village_jour",
+   "classement": true,
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Son astuce : des échasses et un chapeau immense.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Personne ne me bat !"
+    }
+   ]
+  },
+  {
+   "text": "Une fois maire, il a créé une loi : le soleil est payant.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Le soleil, ça se paie."
+    }
+   ]
+  },
+  {
+   "text": "Les riches se dorent sur les toits. Les pauvres vivent dans l'ombre.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.2
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -1.2
+    }
+   ]
+  },
+  {
+   "text": "Chez mamie, les fleurs ne poussent plus depuis des années.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "objet": "fleurs"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir-là, Léo prend une décision. Il s'inscrit au concours.",
+   "decor": "maison_nuit",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Toute la ville éclate de rire.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.3
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "bulle": "Toi ? Hahaha !"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Le Baron prévient : qui aide Léo paiera le soleil double.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "Le soleil double !"
+    }
+   ]
+  },
+  {
+   "text": "Le soir, Léo frappe à toutes les portes.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Demain, à midi, est-ce que vous viendrez derrière moi ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "parle": true,
+     "bulle": "Venez derrière moi.",
+     "x": -0.8
+    },
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Les portes se ferment. Une par une. Personne n'ose.",
+   "decor": "village_nuit",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Même le boulanger baisse les yeux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le jour du concours, le Baron grimpe sur ses échasses, puis sur la fontaine.",
+   "decor": "place_jour",
+   "titre": "LE JOUR DU CONCOURS",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "anim": "bras_leves"
+    }
+   ]
+  },
+  {
+   "text": "Son ombre traverse la moitié de la place. Les gens applaudissent, par peur.",
+   "decor": "place_jour",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "loin",
+     "emotion": "content"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -1.4
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 1.4
+    }
+   ]
+  },
+  {
+   "text": "En face, Léo est seul. Son ombre est minuscule.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Midi sonne. Le juge sort son mètre.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Soudain, quelqu'un se place derrière Léo. C'est mamie.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "entre_gauche",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Puis la petite Lina. Puis le boulanger, les mains pleines de farine.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "entre_droite",
+     "x": 1.3
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "entre_gauche",
+     "x": -1.3
+    }
+   ]
+  },
+  {
+   "text": "Puis tout le quartier pauvre. Ils se mettent en file, épaule contre épaule.",
+   "decor": "place_jour",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.3
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Leurs ombres se collent en une seule ombre, immense, jusqu'à la mairie.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.2
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Le Baron hurle : une ombre, c'est une seule personne !",
+   "decor": "place_jour",
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "C'est de la triche !"
+    }
+   ]
+  },
+  {
+   "text": "Le juge relit la loi. Nulle part il n'est écrit qu'il faut être seul.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Rien n'interdit ça."
+    }
+   ]
+  },
+  {
+   "text": "Léo devient le plus petit maire de l'histoire.",
+   "decor": "village_jour",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Sa première loi tient en une phrase : le soleil est à tout le monde.",
+   "decor": "village_jour",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Le soleil est gratuit !"
+    }
+   ]
+  },
+  {
+   "text": "Au printemps, le jardin de mamie déborde de fleurs.",
+   "decor": "maison_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "fleurs",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Mais un soir, au clair de lune, l'ombre du Baron se détache de lui… et vient se placer derrière Léo.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard",
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "loin",
+     "emotion": "choque",
+     "x": 1.3
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.6
+    }
+   ]
+  },
+  {
+   "text": "Et toi, quelle serait ta première loi si tu étais maire ? Dis-le en commentaire.",
+   "decor": "village_coucher",
+   "fin": [
+    "ABONNE-TOI !",
+    "Ta première loi",
+    "de maire ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  }
+ ]
+}
