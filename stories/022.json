@@ -1,0 +1,150 @@
+{
+ "title": "Léo et la photo de demain",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, les photos montrent demain",
+ "legende": "Dans cette ville, les photos montrent ce qui arrivera demain… et sur celle de Léo, il y a quelqu'un derrière sa grand-mère. Histoire mystère, regarde bien la fin 👀 Tu le vois, toi ? #storytime #histoiremystere #danscetteville #histoirecourte #photo #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, les photos montrent ce qui arrivera demain. Histoire mystère.",
+   "decor": "village_coucher",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "objet": "telephone"
+    }
+   ]
+  },
+  {
+   "text": "Le boulanger photographie son pain. Brûlé.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "choque",
+     "objet": "telephone"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron photographie son coffre. Vide. Il dort dessus.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Hier, j'ai photographié notre maison.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "À la fenêtre, derrière Mamie, une silhouette.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.6
+    },
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 1.0
+    }
+   ]
+  },
+  {
+   "text": "J'ai veillé toute la nuit, lampe à la main.",
+   "decor": "maison_nuit",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Au matin, j'ai compris. La silhouette, c'était moi.",
+   "decor": "maison_jour",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Alors j'ai pris une nouvelle photo.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "telephone"
+    }
+   ]
+  },
+  {
+   "text": "Derrière moi, il y a quelqu'un d'autre. Tu le vois ?",
+   "decor": "maison_nuit",
+   "camera": "tremble",
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu le vois ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.6
+    },
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 1.3
+    }
+   ]
+  }
+ ]
+}

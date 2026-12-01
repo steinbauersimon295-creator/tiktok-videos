@@ -1,0 +1,172 @@
+{
+ "title": "Léo et le câlin à un euro",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+12%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, un câlin coûte un euro",
+ "legende": "Dans cette ville, un câlin coûte un euro… et Léo, dernier du classement, économise toute une année pour sa grand-mère. Histoire touchante jusqu'au bout 🥹 Ton câlin, tu le donnes à qui ? #histoire #histoiretouchante #danscetteville #histoirecourte #calin #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, un câlin coûte un euro. Histoire touchante.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Les riches en achètent par cartons.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "cadeau"
+    }
+   ]
+  },
+  {
+   "text": "Les pauvres se serrent la main.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Zéro euro.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Pendant un an, j'ai économisé pour Mamie.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir, je lui tends ma pièce.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Un câlin, Mamie ?",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Elle pleure, et ouvre son armoire.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Un bocal. Trois cent soixante-cinq pièces. Pour moi.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "cadeau",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit-là, on a fait faillite. Et j'étais riche.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Et toi, ton câlin à un euro, tu le donnes à qui ?",
+   "decor": "village_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Ton câlin,",
+    "pour qui ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  }
+ ]
+}

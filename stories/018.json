@@ -1,0 +1,513 @@
+{
+ "title": "Léo et la grand-mère transparente",
+ "format": "long",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, les oubliés disparaissent",
+ "legende": "Dans cette ville, quand plus personne ne pense à toi, tu deviens transparent… et la grand-mère de Léo commence à disparaître. Histoire triste, regarde jusqu'à la fin 💔 Tu penserais au Baron, toi ? #histoire #histoiretriste #danscetteville #grandmere #souvenir #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, quand plus personne ne pense à toi, tu deviens transparent. Une histoire triste.",
+   "decor": "village_coucher",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron, lui, est solide comme la pierre. Tout le monde parle de lui.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Léo, le dernier du classement, n'a qu'une personne au monde : sa grand-mère.",
+   "decor": "place_jour",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Un matin, Léo voit la fenêtre à travers la main de Mamie.",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Mamie sourit. Ça arrive aux vieilles dames qu'on ne regarde plus.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Ce n'est rien, mon grand."
+    }
+   ]
+  },
+  {
+   "text": "Le lendemain, on voit le mur à travers ses épaules.",
+   "decor": "maison_jour",
+   "titre": "LE LENDEMAIN",
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo comprend. Si la ville l'oublie complètement, Mamie va disparaître.",
+   "decor": "maison_nuit",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Alors il frappe à toutes les portes. Vous vous souvenez de ma grand-mère ?",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Vous vous souvenez d'elle ?",
+     "x": -0.8
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Le boulanger hausse les épaules. La voisine ferme sa porte.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.9
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "sort_droite",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Le Baron ricane. On oublie toujours les pauvres, petit.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "On oublie les pauvres.",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -1.0
+    }
+   ]
+  },
+  {
+   "text": "Le soir, Mamie n'est plus qu'un reflet pâle dans la cuisine.",
+   "decor": "maison_nuit",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "En pleurant, Léo fouille le grenier. Il trouve une boîte de photos.",
+   "decor": "maison_nuit",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Sur chaque photo, Mamie, jeune, devant un tableau noir, entourée d'enfants.",
+   "decor": "maison_nuit",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Mamie était la maîtresse d'école de la ville. Pendant quarante ans.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Au dos, les noms des élèves. Le boulanger. Le maire. Et même le Baron.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Toute la nuit, sous la pluie, Léo colle les photos sur chaque porte.",
+   "decor": "village_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Au matin, le boulanger découvre la photo. Ses yeux se mouillent.",
+   "decor": "village_jour",
+   "titre": "LE MATIN",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "La maîtresse ! C'est elle qui m'a appris à lire !",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "surpris",
+     "parle": true,
+     "bulle": "Elle m'a appris à lire !"
+    }
+   ]
+  },
+  {
+   "text": "Puis la voisine se souvient. Puis le maire. Puis toute la ville.",
+   "decor": "place_jour",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -1.3
+    },
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "surpris"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Les gens accourent, des fleurs dans les bras.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "fleurs",
+     "anim": "court",
+     "x": -1.0
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "fleurs",
+     "anim": "court",
+     "x": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Et à chaque souvenir, Mamie redevient un peu plus solide.",
+   "decor": "maison_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Même le Baron arrive, sa vieille photo à la main.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Il baisse la tête. Vous m'aviez appris à partager. J'avais oublié.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "J'avais oublié, maîtresse.",
+     "x": 0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Le soir, Mamie murmure : tu sais pourquoi je n'ai pas disparu ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Parce qu'une personne pensait à moi à chaque seconde. Toi.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Toi, tu pensais à moi."
+    }
+   ]
+  },
+  {
+   "text": "Léo pleure dans ses bras. Pour la première fois, il se sent riche.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Mais là-haut, dans le grand manoir, une lumière tremble.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "loin",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron regarde ses mains. Ce soir, plus personne ne parle de lui.",
+   "decor": "village_nuit",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Et toi, tu penserais encore à lui ? Dis-le en commentaire.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu penserais",
+    "au Baron ?"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  }
+ ]
+}

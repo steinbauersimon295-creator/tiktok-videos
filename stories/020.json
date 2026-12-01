@@ -1,0 +1,575 @@
+{
+ "title": "Léo et l'épouvantail du champ",
+ "format": "long",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, l'épouvantail avance la nuit",
+ "legende": "Dans ce village, l'épouvantail avance chaque nuit vers la maison du plus pauvre… et ce matin, il est devant chez Léo. Histoire qui fait peur, la fin va te glacer 😨 Il va chez qui, maintenant ? #histoire #histoirequifaitpeur #danscevillage #epouvantail #nuit #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, l'épouvantail du champ avance d'un pas chaque nuit. Histoire qui fait peur.",
+   "decor": "village_nuit",
+   "camera": "recul",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "objet": "lampe",
+     "x": -0.8
+    },
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Il marche vers la maison du plus pauvre. Et quand il frappe à sa porte, le plus pauvre doit partir.",
+   "decor": "foret_nuit",
+   "effets": [
+    "brouillard",
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Le plus pauvre du village, c'est Léo. Dernier du classement.",
+   "decor": "place_coucher",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Ce matin, l'épouvantail est au bout du jardin. À trois pas de la porte.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "titre": "CE MATIN",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    },
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Mamie fait les valises en silence.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "On doit partir, Léo."
+    }
+   ]
+  },
+  {
+   "text": "Mais Léo veut comprendre. Personne n'a jamais vu l'épouvantail bouger.",
+   "decor": "maison_nuit",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit, il se cache derrière la fenêtre, sa lampe éteinte.",
+   "decor": "maison_nuit",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Minuit. Le brouillard monte. Un bruit de paille dans l'herbe.",
+   "decor": "village_nuit",
+   "camera": "tremble",
+   "effets": [
+    "brouillard",
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "L'épouvantail marche. Tout seul. Ses yeux brillent comme deux braises.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "neutre",
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Mais il ne vient pas vers Léo. Il s'arrête devant chaque maison.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "surpris",
+     "x": -1.2
+    }
+   ]
+  },
+  {
+   "text": "Il regarde par les fenêtres. Longtemps. Comme s'il comptait quelque chose.",
+   "decor": "village_nuit",
+   "effets": [
+    "interrogation",
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Léo le suit, pieds nus dans l'herbe mouillée. Le cœur battant.",
+   "decor": "foret_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Devant la grande maison du notaire, l'épouvantail s'arrête. Et il ne bouge plus.",
+   "decor": "village_nuit",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -1.0
+    }
+   ]
+  },
+  {
+   "text": "Par la fenêtre, Léo voit ce que l'épouvantail regarde.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Des coffres ouverts. Vides. Et des piles de lettres partout. Des dettes.",
+   "decor": "maison_nuit",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lettre",
+     "couleur": [
+      140,
+      140,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Au matin, tout le village découvre l'épouvantail, planté devant le portail du notaire.",
+   "decor": "village_jour",
+   "titre": "LE LENDEMAIN",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -1.2
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "surpris"
+    },
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Le notaire, deuxième du classement, devient blanc comme un drap.",
+   "decor": "place_jour",
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "gros_plan",
+     "emotion": "choque",
+     "couleur": [
+      140,
+      140,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "text": "C'est une erreur ! Je suis riche ! hurle-t-il.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "Je suis riche !",
+     "couleur": [
+      140,
+      140,
+      150
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Alors Léo raconte ce qu'il a vu cette nuit.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Vos coffres sont vides.",
+     "x": -0.8
+    },
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "peur",
+     "couleur": [
+      140,
+      140,
+      150
+     ],
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le notaire doit de l'argent à tout le village. Il a moins que rien.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "classement": {
+    "lignes": [
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "246",
+      "MADAME LILA",
+      "12 €"
+     ],
+     [
+      "247",
+      "LÉO",
+      "0 €"
+     ],
+     [
+      "248",
+      "LE NOTAIRE",
+      "-3 M€"
+     ]
+    ]
+   },
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le vrai plus pauvre du village, ce n'était pas Léo.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.8
+    },
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "triste",
+     "couleur": [
+      140,
+      140,
+      150
+     ],
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "La nuit suivante, l'épouvantail frappe trois coups. Chez le notaire.",
+   "decor": "village_nuit",
+   "camera": "tremble",
+   "effets": [
+    "eclair"
+   ],
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Au matin, la grande maison est vide. Le notaire a disparu.",
+   "decor": "village_jour",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Sous son plancher, on retrouve l'argent qu'il avait pris à tout le monde.",
+   "decor": "place_jour",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "sac",
+     "x": -1.0
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Mamie défait les valises en riant.",
+   "decor": "maison_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Le soir, Léo retourne au champ, pour dire merci à l'épouvantail.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Mais le champ est vide.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Dans la boue, des traces de paille. Elles mènent droit vers le village.",
+   "decor": "foret_nuit",
+   "effets": [
+    "brouillard",
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Il avance encore vers le plus pauvre. Mais le plus pauvre de quoi ? Dis-le en commentaire.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Il va chez",
+    "qui ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.7
+    },
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 1.3
+    }
+   ]
+  }
+ ]
+}

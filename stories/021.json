@@ -1,0 +1,155 @@
+{
+ "title": "Léo et le bâillement interdit",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, bâiller endort tout le monde",
+ "legende": "Dans cette ville, si quelqu'un bâille, toute la ville doit aller dormir… alors Léo a une idée pour éviter son contrôle. Histoire drôle, regarde jusqu'à la fin 😂 Tu as bâillé, avoue ? #histoire #histoiredrole #danscetteville #histoirecourte #ecole #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, si quelqu'un bâille, tout le monde va dormir. Histoire drôle.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le boulanger bâille ? Au lit.",
+   "decor": "village_jour",
+   "effets": [
+    "zzz"
+   ],
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Le maire bâille en plein discours ? Dodo.",
+   "decor": "place_jour",
+   "effets": [
+    "zzz"
+   ],
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Demain, contrôle de maths.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Alors en classe, j'ai fait un énorme bâillement.",
+   "decor": "village_jour",
+   "camera": "tremble",
+   "effets": [
+    "zzz"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Toute la ville s'est endormie. Sauf la maîtresse.",
+   "decor": "village_jour",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": -1.3
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "colere"
+    },
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Elle m'a fait passer le contrôle dans mon lit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Contrôle au lit, Léo !",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Et au milieu, elle a bâillé.",
+   "decor": "maison_nuit",
+   "effets": [
+    "zzz"
+   ],
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "gros_plan",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Et toi, tu viens de bâiller ? Avoue en commentaire.",
+   "decor": "village_nuit",
+   "effets": [
+    "zzz"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu as bâillé ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin"
+    }
+   ]
+  }
+ ]
+}
