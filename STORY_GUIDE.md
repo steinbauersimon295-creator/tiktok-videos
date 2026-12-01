@@ -154,6 +154,26 @@ texte à l'écran, la légende et les hashtags.
 - **Texte affiché** : uniquement des caractères latins courants (pas de ♥ ni de symboles) ;
   `check_story.py` le vérifie. Les emojis ne vont que dans la légende.
 
+## Accroche : les 3 premières secondes (rétention)
+
+Les premières stats montrent des spectateurs qui partent au bout d'environ 6 s. Donc :
+- **1er segment** : 14 mots maximum, la règle + le genre, rien d'autre. Caméra `zoom_rapide` ou
+  `tremble`, Léo avec une émotion forte (`surpris`, `peur`, `choque`, `triste`, `malin`), jamais
+  `neutre` au premier plan, un effet si possible (`tension`, `brouillard`, `exclamation`…).
+- **2e segment** : une conséquence concrète et visuelle de la règle (un autre personnage), pas
+  d'explication.
+- **Avant 10 s** (longues) : une question ouverte ou une menace pour Léo (« Et ce matin… »,
+  « Mais une nuit… »). Le spectateur doit vouloir la réponse.
+- Changer d'image toutes les 2 à 4 s ; aucune phrase « de remplissage ».
+
+## Statistiques
+
+Chaque jour, la tâche automatique relève dans Buffer les vues, la portée, les j'aime,
+commentaires, partages et le temps de visionnage moyen de chaque vidéo publiée, et les enregistre
+dans `stats/AAAA-MM-JJ.json` (une ligne par vidéo, reliée à son histoire `story`). Quand il y a
+assez de vues (au moins 50 au total), les genres, formats et règles qui retiennent le mieux sont
+privilégiés pour les histoires suivantes.
+
 ## Format court (`"format": "court"`, moins de 30 secondes)
 
 Modèle : les mini-histoires virales « Dans cette ville… ».
