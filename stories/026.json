@@ -1,0 +1,396 @@
+{
+ "title": "Léo et le jardin des larmes",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, les larmes font des fleurs",
+ "legende": "Dans cette ville, une fleur pousse là où tombe une larme… et Léo ne veut jamais pleurer devant Mamie. Histoire triste, regarde jusqu'à la fin 🥀 Et toi, de quelle couleur serait ta fleur ? #histoire #histoiretriste #danscetteville #fleurs #larmes #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, une fleur pousse là où tombe une larme. Histoire triste.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Chaque chagrin a sa fleur. Les rues sont un immense jardin.",
+   "decor": "place_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "fille",
+     "plan": "proche",
+     "emotion": "triste",
+     "objet": "fleurs"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron, tout en haut du classement, n'a jamais eu une seule fleur chez lui.",
+   "decor": "place_jour",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Léo, tout en bas, n'en a pas non plus : il refuse de pleurer.",
+   "decor": "maison_jour",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Mais devant la maison de Mamie, il y a des fleurs bleues partout.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "fleurs"
+    }
+   ]
+  },
+  {
+   "text": "Pourtant, Mamie sourit toujours. Alors d'où viennent ces fleurs ?",
+   "decor": "maison_jour",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Chaque matin, de nouvelles fleurs. Chaque matin, Mamie les cache avant qu'il se lève.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche",
+     "objet": "fleurs"
+    }
+   ]
+  },
+  {
+   "text": "Une nuit, Léo fait semblant de dormir.",
+   "decor": "maison_nuit",
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Et il entend Mamie pleurer, tout bas, pour ne pas le réveiller.",
+   "decor": "maison_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Elle pleure parce qu'elle a peur de le laisser seul un jour.",
+   "decor": "maison_nuit",
+   "camera": "zoom",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Léo serre les dents. Lui aussi veut être fort. Lui aussi ne pleure pas.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Les semaines passent. Mamie devient pâle, et ne se lève plus.",
+   "decor": "maison_jour",
+   "camera": "fixe",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Le médecin dit : elle a besoin de repos, de chaleur, et d'amour.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "medecin",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo veille toute la nuit et tient sa main glacée.",
+   "decor": "maison_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Alors, une première larme tombe sur le plancher.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Une toute petite fleur blanche pousse. Puis dix. Puis cent.",
+   "decor": "maison_nuit",
+   "camera": "zoom",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "objet": "fleurs"
+    }
+   ]
+  },
+  {
+   "text": "Quand Mamie ouvre les yeux, la chambre entière est blanche.",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Elle sourit, les yeux pleins de larmes : tu as pleuré. Enfin.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Tu as pleuré, mon grand."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit-là, ils pleurent ensemble, sans se cacher.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Au matin, Mamie se lève toute seule, et la maison sent la soupe.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron passe devant leur jardin blanc. Il s'arrête, immobile.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit-là, quelqu'un pleure dans le grand manoir du Baron.",
+   "decor": "village_nuit",
+   "camera": "recul",
+   "effets": [
+    "pluie",
+    "brouillard"
+   ],
+   "persos": []
+  },
+  {
+   "text": "Au matin, au milieu de son jardin vide, une seule petite rose a poussé.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Qui a pleuré chez lui ? Et toi, de quelle couleur serait ta fleur ?",
+   "decor": "place_coucher",
+   "camera": "zoom",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Quelle couleur",
+    "pour ta fleur ?"
+   ]
+  }
+ ]
+}

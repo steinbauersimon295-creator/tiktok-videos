@@ -1,0 +1,550 @@
+{
+ "title": "Léo et la lanterne du jour",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, la lanterne annonce un disparu",
+ "legende": "Dans ce village, quand la lanterne s'allume en plein jour, quelqu'un disparaît… et tout le monde regarde Léo. Histoire mystère, regarde jusqu'à la fin 🔦 Tu irais le chercher, toi ? #histoire #histoiremystere #danscevillage #lanterne #foret #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, si la lanterne s'allume le jour, quelqu'un disparaît. Histoire mystère.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le mois dernier, le boulanger. Avant lui, la couturière. Plus personne ne les a revus.",
+   "decor": "village_jour",
+   "camera": "zoom",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Le Baron, tout en haut du classement, jure que la lanterne choisit toujours les plus pauvres.",
+   "decor": "place_jour",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Tout en bas, il y a Léo. Il dort mal depuis des semaines.",
+   "decor": "maison_nuit",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Ce matin, en plein soleil, la lanterne s'allume.",
+   "decor": "place_jour",
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "loin",
+     "emotion": "surpris",
+     "x": -1.0
+    },
+    {
+     "qui": "homme",
+     "plan": "loin",
+     "emotion": "surpris",
+     "x": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Tout le village se tourne vers Léo.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": -1.2
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Le Baron sourit : c'est lui, le dernier du classement.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "C'est forcément lui !"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Mamie serre Léo dans ses bras. Elle refuse de le laisser partir.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Pas mon petit-fils !"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Mais Léo remarque un détail. La lumière ne vise pas sa maison.",
+   "decor": "place_coucher",
+   "camera": "zoom_rapide",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Elle pointe vers la forêt.",
+   "decor": "foret_jour",
+   "camera": "recul",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Léo court à la mairie chercher le vieux livre que personne n'ouvre.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "anim": "court"
+    }
+   ]
+  },
+  {
+   "text": "Première page : la lanterne ne punit personne. Elle appelle à l'aide.",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Quand quelqu'un se perd dans la forêt, il faut le chercher avant la nuit.",
+   "decor": "foret_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Pendant des années, le Baron a fait croire à une malédiction.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Alors personne n'est jamais parti les chercher.",
+   "decor": "village_coucher",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Léo prend la lampe de mamie et file vers la forêt.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "court",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Le soleil se couche. Les arbres semblent se refermer derrière lui.",
+   "decor": "foret_nuit",
+   "camera": "zoom",
+   "effets": [
+    "brouillard",
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "anim": "avance",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Soudain, un cri. Quelqu'un pleure, tout près.",
+   "decor": "foret_nuit",
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "C'est Lila, la petite-fille du Baron, perdue depuis ce matin.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8,
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Léo la prend par la main. Il ne la lâchera pas.",
+   "decor": "foret_nuit",
+   "camera": "zoom",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7,
+     "parle": true,
+     "bulle": "N'aie pas peur."
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Plus loin, une cabane, avec de la lumière à la fenêtre.",
+   "decor": "foret_nuit",
+   "camera": "recul",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Dedans, le boulanger et la couturière, sains et saufs. Ils attendaient qu'on vienne.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Au village, le Baron court partout en appelant sa petite-fille.",
+   "decor": "place_nuit",
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "court",
+     "parle": true,
+     "bulle": "Lila ! Où es-tu ?"
+    }
+   ]
+  },
+  {
+   "text": "Léo revient avec Lila endormie dans ses bras. Tout le village se tait.",
+   "decor": "place_nuit",
+   "camera": "zoom",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Le Baron s'agenouille devant Léo. Pour la première fois.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Pardon, Léo."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Le lendemain, il affiche lui-même un nouveau classement. Léo est premier.",
+   "decor": "place_jour",
+   "effets": [
+    "confettis"
+   ],
+   "classement": {
+    "lignes": [
+     [
+      "1",
+      "LÉO",
+      "0 €"
+     ],
+     [
+      "2",
+      "LILA",
+      "0 €"
+     ],
+     [
+      "3",
+      "MAMIE",
+      "0 €"
+     ],
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "247",
+      "LE BARON",
+      "999 M€"
+     ]
+    ]
+   },
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Mais le soir, la lanterne s'allume de nouveau. Pourtant, personne ne manque.",
+   "decor": "place_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension",
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Alors qui appelle, là-bas, dans la forêt ? Et toi, tu irais le chercher ?",
+   "decor": "foret_nuit",
+   "camera": "zoom",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "objet": "lampe"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu irais le chercher ?"
+   ]
+  }
+ ]
+}

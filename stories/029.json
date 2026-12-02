@@ -1,0 +1,127 @@
+{
+ "title": "Léo et la troisième ombre",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+12%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, les ombres changent de maître",
+ "legende": "Dans cette ville, le dimanche, les ombres changent de propriétaire… et celle de Léo a un secret. Histoire mystère, regarde jusqu'à la fin 👀 Et ton ombre, tu es sûr qu'elle est à toi ? #histoire #histoiremystere #danscetteville #histoirecourte #ombre #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, le dimanche, les ombres changent de propriétaire. Histoire mystère.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le maire a l'ombre d'un géant.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Ce matin, mon ombre ne m'imite plus.",
+   "decor": "village_jour",
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Elle me tire en arrière : une tuile s'écrase devant moi.",
+   "decor": "place_coucher",
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "anim": "recule"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir, sur le mur : mamie, moi... et une troisième ombre.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Elle porte un chapeau. Elle me sourit.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Et ton ombre, tu es sûr qu'elle est à toi ?",
+   "decor": "village_nuit",
+   "camera": "zoom",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Ton ombre est-elle",
+    "vraiment à toi ?"
+   ]
+  }
+ ]
+}

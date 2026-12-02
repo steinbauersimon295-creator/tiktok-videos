@@ -1,0 +1,157 @@
+{
+ "title": "Léo et le pain du compliment",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, le pain coûte un compliment",
+ "legende": "Dans cette ville, le pain s'achète avec un compliment sincère… et Léo a très faim. Histoire drôle, regarde jusqu'à la fin 🥖 Fais-moi un compliment sincère en commentaire, on voit si ça marche ! #storytime #histoiredrole #danscetteville #histoirecourte #boulanger #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, le pain s'achète avec un compliment sincère. Histoire drôle.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron ment, et sa baguette devient un caillou.",
+   "decor": "place_jour",
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque",
+     "parle": true,
+     "bulle": "Belle moustache !"
+    }
+   ]
+  },
+  {
+   "text": "Mamie dit vrai : croissant chaud.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "objet": "cadeau"
+    },
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Le boulanger ne sourit jamais.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Je dis : belle boutique ! Caillou.",
+   "decor": "village_jour",
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "parle": true,
+     "bulle": "Belle boutique !"
+    }
+   ]
+  },
+  {
+   "text": "Alors je dis vrai : vous veillez chaque nuit pour nous.",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Il pleure, et me donne dix baguettes.",
+   "decor": "village_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "objet": "cadeau"
+    }
+   ]
+  },
+  {
+   "text": "Et toi, un compliment sincère pour moi ? En commentaire !",
+   "decor": "village_coucher",
+   "camera": "zoom",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Un compliment",
+    "en commentaire ?"
+   ]
+  }
+ ]
+}

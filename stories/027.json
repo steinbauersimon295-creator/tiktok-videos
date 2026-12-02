@@ -1,0 +1,146 @@
+{
+ "title": "Léo et les minutes offertes",
+ "format": "court",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, on offre ses minutes",
+ "legende": "Dans cette ville, on peut offrir des minutes de sa vie à quelqu'un… et Léo en offre chaque soir à sa grand-mère. Histoire touchante, regarde jusqu'à la fin 🥹 Tu offrirais combien de minutes, et à qui ? #histoire #histoiretouchante #danscetteville #histoirecourte #amour #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, on peut offrir des minutes de sa vie. Histoire touchante.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le boulanger en glisse cinq dans chaque baguette.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Ma mamie est très âgée.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Chaque soir, en cachette, je lui offre les miennes.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Mais le matin, mon compteur n'a pas bougé.",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Une nuit, je la surprends. Elle me donne les siennes.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "On s'offrait la même chose, sans se le dire.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Et toi, tu offrirais combien de minutes ?",
+   "decor": "village_nuit",
+   "camera": "zoom",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu offrirais",
+    "combien de minutes ?"
+   ]
+  }
+ ]
+}

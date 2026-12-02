@@ -1,0 +1,459 @@
+{
+ "title": "Léo et la nuit des maisons échangées",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans ce village, on dort chez un autre",
+ "legende": "Dans ce village, une nuit par an, on dort chez quelqu'un tiré au sort… et Léo se retrouve chez le Baron. Histoire touchante, regarde jusqu'à la fin 💌 Tu écrirais à qui, toi ? #storytime #histoiretouchante #danscevillage #famille #pardon #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, chaque année, on dort chez quelqu'un tiré au sort. Histoire touchante.",
+   "decor": "place_coucher",
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Cette année, le sort a parlé : Léo dormira chez le Baron.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Et le Baron dormira chez Léo, dans la petite maison de Mamie.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "colere"
+    }
+   ]
+  },
+  {
+   "text": "Tout en haut du classement, tout en bas : le monde à l'envers pour une nuit.",
+   "decor": "place_jour",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le Baron entre chez Mamie et grimace : ça sent la soupe.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Où est mon lit ?"
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo, lui, entre dans un immense manoir vide.",
+   "decor": "maison_nuit",
+   "camera": "recul",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "La table est immense. Il n'y a qu'une seule assiette.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit-là, des pas résonnent dans l'escalier.",
+   "decor": "maison_nuit",
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Au bout du couloir, une porte fermée, avec un petit cheval de bois devant.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Léo l'ouvre : une chambre d'enfant, intacte, couverte de poussière.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Sur le lit, des centaines de lettres jamais envoyées. Toutes pour : mon fils.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Pendant ce temps, chez Mamie, le Baron goûte une soupe chaude. Il se tait.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Mamie demande : vous avez des enfants ? Il baisse les yeux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Vous avez des enfants ?"
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Au matin, Léo revient, les lettres dans les bras.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "objet": "lettre",
+     "anim": "avance"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron pâlit. Il croyait que personne ne savait.",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Sur la dernière enveloppe, il y a une adresse. Léo propose de l'envoyer.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Je la poste, si vous voulez."
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le Baron hésite. Puis il hoche la tête, les yeux rouges.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Léo court jusqu'à la poste, sous la pluie.",
+   "decor": "village_jour",
+   "camera": "zoom",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "court",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Trois jours passent. Rien. Léo n'ose plus regarder le Baron.",
+   "decor": "village_nuit",
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Puis un soir, quelqu'un frappe à la porte du manoir.",
+   "decor": "place_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Un homme en manteau, avec un petit garçon aux yeux brillants.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "garcon",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le Baron ouvre la porte. Et pour la première fois, il pleure.",
+   "decor": "place_nuit",
+   "camera": "zoom",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le petit lui tend un dessin : un grand-père qui sourit.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "objet": "lettre"
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le lendemain, la maison du Baron s'allume, fenêtre après fenêtre.",
+   "decor": "village_coucher",
+   "camera": "recul",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "loin",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Léo, lui, retourne chez Mamie. Elle a gardé sa soupe au chaud.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Et toi, chez qui voudrais-tu dormir, une seule nuit ? Dis-le en commentaire.",
+   "decor": "maison_nuit",
+   "camera": "zoom",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Chez qui dormirais-tu ?"
+   ]
+  }
+ ]
+}
