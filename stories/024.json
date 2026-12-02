@@ -73,7 +73,7 @@
    ]
   },
   {
-   "text": "Le Baron, tout en haut du classement, jure que la lanterne choisit toujours les plus pauvres.",
+   "text": "Le Baron, premier du classement, jure que la lanterne choisit les plus pauvres.",
    "decor": "place_jour",
    "classement": true,
    "persos": [
@@ -85,7 +85,7 @@
    ]
   },
   {
-   "text": "Tout en bas, il y a Léo. Il dort mal depuis des semaines.",
+   "text": "Tout en bas, Léo. Il dort mal depuis des semaines.",
    "decor": "maison_nuit",
    "classement": true,
    "persos": [
@@ -163,7 +163,7 @@
    ]
   },
   {
-   "text": "Mamie serre Léo dans ses bras. Elle refuse de le laisser partir.",
+   "text": "Mamie serre Léo dans ses bras. Elle refuse.",
    "decor": "place_coucher",
    "persos": [
     {
@@ -213,7 +213,7 @@
    ]
   },
   {
-   "text": "Léo court à la mairie chercher le vieux livre que personne n'ouvre.",
+   "text": "Léo court à la mairie, chercher le vieux livre.",
    "decor": "place_jour",
    "persos": [
     {
@@ -241,7 +241,7 @@
    ]
   },
   {
-   "text": "Quand quelqu'un se perd dans la forêt, il faut le chercher avant la nuit.",
+   "text": "Un perdu dans la forêt. À chercher avant la nuit.",
    "decor": "foret_jour",
    "persos": [
     {
@@ -296,7 +296,7 @@
    ]
   },
   {
-   "text": "Le soleil se couche. Les arbres semblent se refermer derrière lui.",
+   "text": "Le soleil se couche. La forêt se referme derrière lui.",
    "decor": "foret_nuit",
    "camera": "zoom",
    "effets": [
@@ -348,7 +348,7 @@
    ]
   },
   {
-   "text": "Léo la prend par la main. Il ne la lâchera pas.",
+   "text": "Léo la prend par la main.",
    "decor": "foret_nuit",
    "camera": "zoom",
    "persos": [
@@ -369,7 +369,7 @@
    ]
   },
   {
-   "text": "Plus loin, une cabane, avec de la lumière à la fenêtre.",
+   "text": "Plus loin, une cabane éclairée.",
    "decor": "foret_nuit",
    "camera": "recul",
    "effets": [
@@ -384,7 +384,7 @@
    ]
   },
   {
-   "text": "Dedans, le boulanger et la couturière, sains et saufs. Ils attendaient qu'on vienne.",
+   "text": "Dedans, le boulanger et la couturière, sains et saufs. Ils attendaient.",
    "decor": "maison_nuit",
    "camera": "zoom_rapide",
    "effets": [
@@ -411,7 +411,7 @@
    ]
   },
   {
-   "text": "Au village, le Baron court partout en appelant sa petite-fille.",
+   "text": "Au village, le Baron court partout, affolé.",
    "decor": "place_nuit",
    "camera": "tremble",
    "effets": [
@@ -429,7 +429,7 @@
    ]
   },
   {
-   "text": "Léo revient avec Lila endormie dans ses bras. Tout le village se tait.",
+   "text": "Léo revient avec Lila endormie. Tout le village se tait.",
    "decor": "place_nuit",
    "camera": "zoom",
    "persos": [
@@ -511,7 +511,7 @@
    ]
   },
   {
-   "text": "Mais le soir, la lanterne s'allume de nouveau. Pourtant, personne ne manque.",
+   "text": "Le soir, la lanterne se rallume. Pourtant, personne ne manque.",
    "decor": "place_nuit",
    "camera": "zoom_rapide",
    "effets": [
@@ -527,7 +527,7 @@
    ]
   },
   {
-   "text": "Alors qui appelle, là-bas, dans la forêt ? Et toi, tu irais le chercher ?",
+   "text": "Alors qui appelle, là-bas ? Et toi, tu irais le chercher ?",
    "decor": "foret_nuit",
    "camera": "zoom",
    "effets": [

@@ -25,7 +25,7 @@
    ]
   },
   {
-   "text": "Le boulanger en glisse cinq dans chaque baguette.",
+   "text": "Le boulanger en glisse cinq par baguette.",
    "decor": "village_jour",
    "persos": [
     {
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "text": "Chaque soir, en cachette, je lui offre les miennes.",
+   "text": "Chaque soir, je lui offre les miennes.",
    "decor": "maison_nuit",
    "effets": [
     "coeurs"
@@ -83,7 +83,7 @@
    ]
   },
   {
-   "text": "Une nuit, je la surprends. Elle me donne les siennes.",
+   "text": "Une nuit, je la vois m'offrir les siennes.",
    "decor": "maison_nuit",
    "camera": "zoom_rapide",
    "persos": [
@@ -102,7 +102,7 @@
    ]
   },
   {
-   "text": "On s'offrait la même chose, sans se le dire.",
+   "text": "On s'offrait la même chose, en secret.",
    "decor": "maison_nuit",
    "effets": [
     "coeurs"

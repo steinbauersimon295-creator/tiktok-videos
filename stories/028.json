@@ -25,7 +25,7 @@
    ]
   },
   {
-   "text": "Le Baron ment, et sa baguette devient un caillou.",
+   "text": "Le Baron ment : sa baguette devient un caillou.",
    "decor": "place_jour",
    "camera": "tremble",
    "effets": [
@@ -61,7 +61,7 @@
    ]
   },
   {
-   "text": "Moi, c'est Léo. Le boulanger ne sourit jamais.",
+   "text": "Moi, c'est Léo. Le boulanger boude.",
    "decor": "maison_jour",
    "persos": [
     {
@@ -93,7 +93,7 @@
    ]
   },
   {
-   "text": "Alors je dis vrai : vous veillez chaque nuit pour nous.",
+   "text": "Alors je dis vrai : merci de veiller chaque nuit.",
    "decor": "maison_jour",
    "camera": "zoom_rapide",
    "persos": [
@@ -112,7 +112,7 @@
    ]
   },
   {
-   "text": "Il pleure, et me donne dix baguettes.",
+   "text": "Il pleure, et m'offre dix baguettes.",
    "decor": "village_jour",
    "effets": [
     "coeurs"
@@ -134,7 +134,7 @@
    ]
   },
   {
-   "text": "Et toi, un compliment sincère pour moi ? En commentaire !",
+   "text": "Et toi, un compliment sincère ? Écris-le en commentaire !",
    "decor": "village_coucher",
    "camera": "zoom",
    "effets": [
