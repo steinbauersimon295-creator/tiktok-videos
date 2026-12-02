@@ -1,7 +1,7 @@
 {
  "title": "Léo et la lanterne du jour",
  "voice": "fr-FR-VivienneMultilingualNeural",
- "rate": "+8%",
+ "rate": "+12%",
  "heros": "Léo",
  "emotion": "peur et mystère",
  "format": "long",
@@ -143,7 +143,7 @@
    ]
   },
   {
-   "text": "Le Baron sourit : c'est lui, le dernier du classement.",
+   "text": "Le Baron sourit : c'est lui, le dernier.",
    "decor": "place_jour",
    "persos": [
     {
@@ -283,7 +283,7 @@
    ]
   },
   {
-   "text": "Léo prend la lampe de mamie et file vers la forêt.",
+   "text": "Léo prend une lampe et file vers la forêt.",
    "decor": "village_coucher",
    "persos": [
     {

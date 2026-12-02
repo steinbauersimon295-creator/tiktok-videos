@@ -42,25 +42,6 @@
    ]
   },
   {
-   "text": "Mamie dit vrai : croissant chaud.",
-   "decor": "village_jour",
-   "persos": [
-    {
-     "qui": "mamie",
-     "plan": "proche",
-     "emotion": "content",
-     "x": 0.8,
-     "objet": "cadeau"
-    },
-    {
-     "qui": "boulanger",
-     "plan": "proche",
-     "emotion": "content",
-     "x": -0.8
-    }
-   ]
-  },
-  {
    "text": "Moi, c'est Léo. Le boulanger boude.",
    "decor": "maison_jour",
    "persos": [
@@ -93,7 +74,7 @@
    ]
   },
   {
-   "text": "Alors je dis vrai : merci de veiller chaque nuit.",
+   "text": "Alors je dis vrai : merci pour vos nuits.",
    "decor": "maison_jour",
    "camera": "zoom_rapide",
    "persos": [
@@ -134,7 +115,7 @@
    ]
   },
   {
-   "text": "Et toi, un compliment sincère ? Écris-le en commentaire !",
+   "text": "Et toi, un compliment sincère ? Commente !",
    "decor": "village_coucher",
    "camera": "zoom",
    "effets": [
