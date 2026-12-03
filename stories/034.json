@@ -1,0 +1,156 @@
+{
+ "title": "Léo et le banc à dix euros",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "format": "court",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, s'asseoir seul coûte cher",
+ "legende": "Dans cette ville, s'asseoir seul sur un banc coûte dix euros… et Léo, qui n'a pas un sou, a une idée. Histoire touchante, regarde jusqu'à la fin 🥹 Toi, tu t'assois à côté de qui ? #histoire #histoiretouchante #danscetteville #histoirecourte #solitude #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, s'asseoir seul sur un banc coûte dix euros. Histoire touchante.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "À deux, c'est gratuit.",
+   "decor": "place_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Je n'ai pas un sou.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Alors je m'assois près des gens seuls.",
+   "decor": "place_coucher",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7
+    }
+   ]
+  },
+  {
+   "text": "Un soir, le Baron paie, seul sous la pluie.",
+   "decor": "place_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Je m'assois. Il murmure en pleurant :",
+   "decor": "place_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.6
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.6
+    }
+   ]
+  },
+  {
+   "text": "J'ai payé trente ans pour que quelqu'un vienne.",
+   "decor": "place_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Et toi, qui laisses-tu assis tout seul ?",
+   "decor": "place_coucher",
+   "fin": [
+    "ABONNE-TOI !",
+    "À côté de qui",
+    "tu t'assois ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ]
+  }
+ ]
+}

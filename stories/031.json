@@ -1,0 +1,470 @@
+{
+ "title": "Léo et le toit sans étoile",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans ce village, la fierté allume des étoiles",
+ "legende": "Dans ce village, quand quelqu'un est fier de toi, une étoile s'allume… mais le toit de Léo reste noir. Histoire triste, regarde jusqu'à la fin ⭐ Et toi, qui est vraiment fier de toi ? #storytime #histoiretriste #danscevillage #grandmere #etoile #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, quand quelqu'un est fier de toi, une étoile s'allume. Histoire triste.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le toit du boulanger en porte trois.",
+   "decor": "village_nuit",
+   "effets": [
+    "etoile"
+   ],
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, en a cent. Mais ce sont des ampoules.",
+   "decor": "place_nuit",
+   "effets": [
+    "ampoule"
+   ],
+   "classement": true,
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Et chez Léo, tout en bas, le toit reste noir. Depuis toujours.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Sa grand-mère dit qu'elle l'aime. Alors pourquoi aucune étoile ?",
+   "decor": "maison_nuit",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Alors Léo décide de la mériter, cette étoile.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "anim": "avance"
+    }
+   ]
+  },
+  {
+   "text": "Il porte l'eau de toute la rue. Le toit reste noir.",
+   "decor": "village_jour",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Il rend au maire un sac d'or perdu. Toujours rien.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.9,
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "À l'école, on se moque : même ta mamie a honte de toi.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.9,
+     "parle": true,
+     "bulle": "Même ta mamie a honte !"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Le soir, devant mamie, Léo craque.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Dis-moi la vérité : tu n'es pas fière de moi ?",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Elle veut répondre, mais il a déjà claqué la porte.",
+   "decor": "maison_nuit",
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Il part dans la nuit, pour ne plus lui faire honte.",
+   "decor": "foret_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "recule",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Au bout de la forêt, un très vieil homme l'arrête.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.9,
+     "objet": "lampe"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Il lève les yeux : elle est à toi, celle-là ?",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "surpris",
+     "parle": true,
+     "bulle": "Elle est à toi ?"
+    }
+   ]
+  },
+  {
+   "text": "Juste au-dessus de Léo, une étoile brille. Immense.",
+   "decor": "foret_nuit",
+   "camera": "recul",
+   "effets": [
+    "etoile"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Il court, elle le suit. Depuis toujours.",
+   "decor": "foret_nuit",
+   "effets": [
+    "etoile"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "anim": "court"
+    }
+   ]
+  },
+  {
+   "text": "D'habitude, dit le vieil homme, elle se pose sur la maison.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Mais pour ta grand-mère, la maison, ce n'est pas un toit. C'est toi.",
+   "decor": "foret_nuit",
+   "effets": [
+    "etoile"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Soudain, la lumière faiblit, clignote, et Léo comprend.",
+   "decor": "foret_nuit",
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Il retrouve mamie pieds nus sous la pluie, criant son prénom.",
+   "decor": "village_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Léo !",
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Il la serre contre lui. L'étoile se rallume, plus forte que jamais.",
+   "decor": "village_nuit",
+   "effets": [
+    "etoile",
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.6
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.6
+    }
+   ]
+  },
+  {
+   "text": "Elle chuchote : mon grand, tu n'avais rien à mériter.",
+   "decor": "maison_nuit",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Rien à mériter."
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit-là, une deuxième étoile s'allume chez eux.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Elle est au-dessus de mamie. C'est la fierté de Léo.",
+   "decor": "maison_nuit",
+   "effets": [
+    "etoile",
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Et toi, au-dessus de qui brille la tienne ? Dis-le en commentaire.",
+   "decor": "village_nuit",
+   "effets": [
+    "etoile"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Au-dessus de qui",
+    "brille ton étoile ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ]
+  }
+ ]
+}

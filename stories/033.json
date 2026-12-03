@@ -1,0 +1,152 @@
+{
+ "title": "Léo et la ville à reculons",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "format": "court",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, les dettes font reculer",
+ "legende": "Dans cette ville, si tu dois de l'argent, tu marches à reculons… et Léo surprend quelqu'un de très inattendu. Histoire drôle, regarde jusqu'à la fin 😂 Chez toi, qui devrait reculer ? #storytime #histoiredrole #danscetteville #histoirecourte #argent #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, si tu dois de l'argent, tu marches à reculons. Histoire drôle.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "anim": "recule"
+    }
+   ]
+  },
+  {
+   "text": "Le maire finit dans la fontaine.",
+   "decor": "place_jour",
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "choque",
+     "anim": "recule"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Je dois deux euros.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "recule"
+    }
+   ]
+  },
+  {
+   "text": "Alors je marche en crabe.",
+   "decor": "village_jour",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "anim": "court"
+    }
+   ]
+  },
+  {
+   "text": "Un soir, je surprends le Baron : il recule !",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.9,
+     "anim": "recule"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Voilà pourquoi on est pauvres : il doit mille euros à mamie !",
+   "decor": "maison_nuit",
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Mille euros !"
+    }
+   ]
+  },
+  {
+   "text": "Depuis, il porte ses courses. À reculons.",
+   "decor": "village_coucher",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.9,
+     "anim": "recule",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Et toi, tu marcherais dans quel sens ?",
+   "decor": "place_jour",
+   "fin": [
+    "ABONNE-TOI !",
+    "Qui devrait",
+    "marcher à reculons ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  }
+ ]
+}

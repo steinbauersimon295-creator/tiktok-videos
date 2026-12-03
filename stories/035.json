@@ -1,0 +1,139 @@
+{
+ "title": "Léo et le coup de trop",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, un coup de trop",
+ "legende": "Dans ce village, la cloche sonne une fois par habitant… et ce soir, elle a sonné un coup de trop. Histoire mystère, regarde jusqu'à la fin 🔔 D'après toi, qui est ce nouvel habitant ? #histoire #histoiremystere #danscevillage #histoirecourte #frere #fiction",
+ "segments": [
+  {
+   "text": "Dans ce village, chaque soir, la cloche sonne une fois par habitant. Histoire mystère.",
+   "decor": "place_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Hier : deux cent quarante-sept coups.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir : deux cent quarante-huit.",
+   "decor": "place_nuit",
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Le maire jure que c'est une erreur.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Une erreur !"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Je fouille tout : aucun nouveau.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Je rentre. Mamie a mis trois bols.",
+   "decor": "maison_nuit",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Pour qui, le troisième ? Pour ton frère, voyons.",
+   "decor": "maison_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "content",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Je n'ai jamais eu de frère.",
+   "decor": "maison_nuit",
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Qui est assis",
+    "à table ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ]
+  }
+ ]
+}

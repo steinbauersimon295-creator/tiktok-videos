@@ -1,0 +1,495 @@
+{
+ "title": "Léo et la facture du soleil",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, le soleil est payant",
+ "legende": "Dans cette ville, il faut payer pour avoir du soleil… mais Léo découvre une ligne que personne n'a lue. Histoire drôle, regarde jusqu'à la fin ☀️ Toi, quelle facture tu enverrais au Baron ? #histoire #histoiredrole #danscetteville #soleil #justice #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, il faut payer pour avoir du soleil. Histoire drôle.",
+   "decor": "place_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le boulanger ouvre ses volets : son compteur s'affole.",
+   "decor": "village_jour",
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "choque",
+     "anim": "recule"
+    }
+   ]
+  },
+  {
+   "text": "Car le soleil appartient au Baron, premier du classement.",
+   "decor": "village_coucher",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Léo, dernier, n'a rien. Et sa grand-mère grelotte dans le noir.",
+   "decor": "maison_jour",
+   "effets": [
+    "sombre"
+   ],
+   "classement": true,
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Le médecin est formel : sans soleil, elle ne guérira pas.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "medecin",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Il lui faut du soleil."
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -1.0
+    }
+   ]
+  },
+  {
+   "text": "Léo court supplier le Baron. Juste une heure !",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Juste une heure !"
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Cent euros, ricane le Baron. Sinon, reste à l'ombre.",
+   "decor": "village_jour",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "content",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "La nuit, Léo fouille les vieux registres de la mairie.",
+   "decor": "place_nuit",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Il trouve l'acte de vente, signé par le Baron.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "En bas, en tout petit : le propriétaire du soleil paie ses dégâts.",
+   "decor": "place_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "titre": "La petite ligne",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Et pour la première fois depuis un mois, Léo sourit.",
+   "decor": "village_nuit",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Le lendemain, il frappe à toutes les portes.",
+   "decor": "village_jour",
+   "titre": "Le lendemain",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Le boulanger a un coup de soleil sur le nez : une facture.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -0.9,
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "La petite Lina a perdu sa glace, fondue : une facture.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9,
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Madame Rose a des rideaux décolorés : une facture.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": 0.8,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Le maire a eu une insolation : trois factures.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Au soir, tout le village fait la queue chez le Baron.",
+   "decor": "village_coucher",
+   "camera": "recul",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -1.2,
+     "objet": "lettre"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.0,
+     "objet": "lettre"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.2,
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Il ouvre sa porte, et huit cents factures lui tombent dessus.",
+   "decor": "village_coucher",
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Impossible ! hurle-t-il. Léo lui montre sa propre signature.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": 0.9,
+     "parle": true,
+     "bulle": "Impossible !"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -0.9,
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Un jour de plus, et il n'aura plus un seul centime.",
+   "decor": "village_coucher",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Alors le Baron tombe à genoux : reprenez-le, je vous le donne !",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "bulle": "Reprenez-le !"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Au matin, tous les volets s'ouvrent en même temps.",
+   "decor": "village_jour",
+   "camera": "recul",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.1,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0,
+     "anim": "saute"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.1,
+     "anim": "bras_leves"
+    }
+   ]
+  },
+  {
+   "text": "La lumière glisse jusqu'au lit de la grand-mère de Léo.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Elle ouvre les yeux et murmure : tu m'as rapporté le matin.",
+   "decor": "maison_jour",
+   "effets": [
+    "coeurs"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Tu m'as rapporté le matin."
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Mais le soir même, le Baron achète la pluie.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Léo ressort son carnet. Toi, tu lui factures quoi en premier ?",
+   "decor": "village_nuit",
+   "effets": [
+    "pluie"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Quelle facture",
+    "pour la pluie ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "lettre"
+    }
+   ]
+  }
+ ]
+}

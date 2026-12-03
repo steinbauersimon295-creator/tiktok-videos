@@ -1,0 +1,504 @@
+{
+ "title": "Léo et le jeudi oublié",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, le jeudi disparaît",
+ "legende": "Dans ce village, personne ne se souvient du jeudi… jusqu'au matin où Léo trouve un message écrit sur son bras. Histoire qui fait peur, regarde jusqu'à la fin 😨 Tu resterais éveillé pour savoir ? #histoire #histoirequifaitpeur #danscevillage #secret #memoire #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, personne ne se souvient du jeudi. Histoire qui fait peur.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Le vendredi, le boulanger a les mains pleines d'ampoules.",
+   "decor": "maison_jour",
+   "camera": "tremble",
+   "effets": [
+    "interrogation"
+   ],
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron, lui, monte encore au classement.",
+   "decor": "place_jour",
+   "classement": true,
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Et ce matin, Léo, le dernier, découvre un message sur son bras.",
+   "decor": "maison_jour",
+   "effets": [
+    "exclamation"
+   ],
+   "classement": true,
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Écrit de sa propre main : ne bois pas la soupe.",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "titre": "Sur son bras",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "La soupe ? Chez eux, c'est sa grand-mère qui la sert.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Le mercredi soir, elle pose le bol et le regarde fixement.",
+   "decor": "maison_nuit",
+   "effets": [
+    "sombre"
+   ],
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Mange, mon grand, avant que ça refroidisse.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Mange, mon grand."
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Dès qu'elle tourne le dos, il vide le bol dans un pot de fleurs.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "fleurs"
+    }
+   ]
+  },
+  {
+   "text": "À minuit, toutes les portes s'ouvrent en même temps.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard",
+    "tension"
+   ],
+   "titre": "Jeudi",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": -1.1,
+     "anim": "entre_gauche"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 1.1,
+     "anim": "entre_droite"
+    }
+   ]
+  },
+  {
+   "text": "Les habitants avancent en file, sans un mot, les yeux vides.",
+   "decor": "village_nuit",
+   "camera": "recul",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": -1.1,
+     "anim": "marche"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.0,
+     "anim": "marche"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 1.1,
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Sa grand-mère passe devant lui. Elle ne le reconnaît pas.",
+   "decor": "village_nuit",
+   "camera": "zoom_rapide",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": 0.8,
+     "anim": "marche"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Il les suit dans la forêt. Tous creusent en silence.",
+   "decor": "foret_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": -0.9,
+     "anim": "tremble"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.9,
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Au fond du trou, de l'or. Et sur une chaise, le Baron.",
+   "decor": "foret_nuit",
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Plus vite ! Demain, vous aurez tout oublié.",
+   "decor": "foret_nuit",
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "colere",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Une branche craque. Le Baron tourne la tête vers Léo.",
+   "decor": "foret_nuit",
+   "camera": "tremble",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo ramasse une pelle et fait semblant de dormir debout.",
+   "decor": "foret_nuit",
+   "camera": "fixe",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ]
+  },
+  {
+   "text": "Au matin, mamie avoue : le Baron offre cette soupe à tout le village.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "C'est le Baron !"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Le mercredi suivant, Léo en verse dans le dîner du Baron.",
+   "decor": "village_nuit",
+   "effets": [
+    "ampoule"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Les voisins, eux, goûtent la vraie soupe de mamie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Jeudi, à minuit, une seule porte s'ouvre : celle du Baron.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "endormi",
+     "anim": "avance"
+    }
+   ]
+  },
+  {
+   "text": "Il creuse seul jusqu'à l'aube, devant le village réveillé.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.2
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.0,
+     "anim": "tremble"
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Cette fois, tout le monde se souvient, et l'or est partagé.",
+   "decor": "place_jour",
+   "effets": [
+    "confettis"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9,
+     "anim": "saute",
+     "objet": "sac"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Léo s'endort heureux. Au réveil, il remonte sa manche.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Un nouveau message, de sa propre main : et le mardi ?",
+   "decor": "maison_jour",
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "titre": "Sur son bras",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Toi, qu'est-ce que tu as fait mardi ? Réponds en commentaire.",
+   "decor": "village_nuit",
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu te souviens",
+    "de ton mardi ?"
+   ],
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ]
+  }
+ ]
+}
