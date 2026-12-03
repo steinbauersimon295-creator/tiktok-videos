@@ -14,7 +14,7 @@ import render  # noqa: E402
 import village  # noqa: E402
 
 EFFETS = {"pluie", "neige", "eclair", "brouillard", "sombre", "tension", "coeurs", "confettis", "exclamation",
-          "interrogation", "ampoule", "zzz"}
+          "interrogation", "ampoule", "zzz", "etoile"}
 CAMERAS = {"zoom", "zoom_rapide", "recul", "fixe", "tremble"}
 PLANS = {"proche", "milieu", "loin", "gros_plan"}
 ANIMS = {"immobile", "marche", "entre_gauche", "entre_droite", "sort_gauche", "sort_droite", "court", "avance",

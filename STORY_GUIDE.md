@@ -89,7 +89,7 @@ les bulles pour les répliques clés (6 mots max, en MAJUSCULES automatiquement)
 | `decor` | `village_jour`, `village_coucher`, `village_nuit`, `place_jour`, `place_coucher`, `place_nuit` (place de la mairie avec fontaine), `maison_jour`, `maison_nuit`, `foret_jour`, `foret_nuit`, `cimetiere_nuit` |
 | `persos` | liste de 0 à 3 personnages (voir ci-dessous) |
 | `camera` | `zoom` (défaut, lent), `zoom_rapide` (révélation), `recul`, `fixe`, `tremble` (choc, peur) |
-| `effets` | `pluie`, `neige`, `eclair`, `brouillard`, `sombre`, `tension`, `coeurs`, `confettis`, `exclamation`, `interrogation`, `ampoule`, `zzz` |
+| `effets` | `pluie`, `neige`, `eclair`, `brouillard`, `sombre`, `tension`, `coeurs`, `confettis`, `exclamation`, `interrogation`, `ampoule`, `zzz`, `etoile` (grande étoile au-dessus du 1er personnage) |
 | `classement` | `true` : affiche le tableau de l'histoire ; ou un tableau propre au segment `{"lignes": [...]}` (ex. Léo qui remonte) |
 | `titre` | texte court en haut de l'écran (« LE LENDEMAIN »), facultatif |
 | `fin` | lignes de la carte finale, ex. `["ABONNE-TOI !", "Qui a menti ? Dis-le en commentaire"]` |

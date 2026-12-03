@@ -1254,7 +1254,26 @@ def screen_effects(img, effets, t, lt, dur, night):
     return img
 
 
+def star(d, x, y, r, col, outline=None, width=0):
+    pts = [(x + math.cos(-math.pi / 2 + k * math.pi / 5) * (r if k % 2 == 0 else r * 0.45),
+            y + math.sin(-math.pi / 2 + k * math.pi / 5) * (r if k % 2 == 0 else r * 0.45)) for k in range(10)]
+    d.polygon(pts, fill=col, outline=outline, width=width)
+
+
 def head_effects(d, effets, heads, lt, t):
+    if "etoile" in effets:  # étoile qui brille au-dessus du 1er personnage (ou au centre du ciel)
+        hx, hy, s = heads[0] if heads else (W / 2, H * 0.45, 1.0)
+        sy = max(H * 0.17, hy - 340 * max(0.6, s))
+        if t < TITRE_ECRAN_DUREE:  # à côté de la tête tant que le titre occupe le haut de l'image
+            hx, sy = hx - 280, hy - 60
+        k = max(0.6, min(1.3, s)) * min(1.0, lt / 0.25)
+        pulse = 1.0 + 0.08 * math.sin(t * 5)
+        for a in range(8):
+            ang = a * math.pi / 4 + t * 0.4
+            d.line([(hx + math.cos(ang) * 105 * k, sy + math.sin(ang) * 105 * k),
+                    (hx + math.cos(ang) * 145 * k * pulse, sy + math.sin(ang) * 145 * k * pulse)],
+                   fill=(255, 240, 170), width=7)
+        star(d, hx, sy, 90 * k * pulse, (255, 220, 60), outline=(255, 255, 235), width=6)
     if not heads:
         return
     hx, hy, s = heads[0]
