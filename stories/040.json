@@ -1,0 +1,149 @@
+{
+ "title": "Léo et la cuillère magique",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "format": "court",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, interdit de se retourner",
+ "legende": "Dans cette ville, il est interdit de se retourner… alors Léo triche avec une cuillère, et il voit ce qu'il ne devait pas voir. Histoire drôle, regarde jusqu'à la fin 🥄 Tu aurais triché aussi ? #histoire #histoiredrole #danscetteville #histoirecourte #maire #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, il est interdit de se retourner. Histoire drôle.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le boulanger sert des clients déjà partis.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. J'ai perdu mes deux euros.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Alors je triche avec une cuillère.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ],
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Et là, le maire ramasse tout ce qu'on perd !",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "sac"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Voilà pourquoi il a voté cette loi.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": -0.8
+    },
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.8,
+     "objet": "sac"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Depuis, chacun a sa cuillère.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9,
+     "anim": "marche"
+    },
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.0
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Et c'est le maire qui n'ose plus se retourner.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu aurais",
+    "triché aussi ?"
+   ]
+  }
+ ]
+}

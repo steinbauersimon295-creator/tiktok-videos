@@ -1,0 +1,151 @@
+{
+ "title": "Léo et la montre arrêtée",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, ta montre te prévient",
+ "legende": "Dans cette ville, ta montre s'arrête quand quelqu'un te suit… et ce soir, celle de Léo ne fait plus tic tac. Histoire mystère, regarde jusqu'à la fin ⌚ Qui est entré avec lui, d'après toi ? #storytime #histoiremystere #danscetteville #histoirecourte #montre #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, ta montre s'arrête quand quelqu'un te suit. Histoire mystère.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le boulanger vit donc en courant.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "peur",
+     "anim": "court"
+    }
+   ],
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Ce soir, la mienne s'arrête.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Je tourne en rond pour surprendre mon suiveur.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "anim": "court"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Personne. Je fonce à la maison.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "court"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Tic, tac. Elle repart. Sauvé !",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Mamie m'embrasse, puis pâlit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Sa montre à elle vient de s'arrêter.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": 0.8
+    },
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 0.0
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "sombre"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Qui est entré",
+    "avec Léo ?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "title": "Léo et le chien qui aboie sur mamie",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, les chiens flairent les imposteurs",
+ "legende": "Dans ce village, les chiens n'aboient que devant les imposteurs… et ce soir, le chien de Léo aboie sur sa mamie. Histoire qui fait peur, regarde jusqu'à la fin 🐶 D'après toi, laquelle est la vraie ? #histoire #histoirequifaitpeur #danscevillage #chien #jumelle #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, les chiens n'aboient que devant les imposteurs. Histoire qui fait peur.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.7
+    },
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 0.7
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, les a tous interdits chez lui.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Tout en bas, Léo n'a qu'un vieux chien, Biscuit, et sa grand-mère.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    },
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Ce soir, quand Léo rentre, Biscuit hurle. Sur Mamie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.9
+    },
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 0.0
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.9
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Elle sourit : voyons, ce chien se fait vieux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "bulle": "Ce chien se fait vieux.",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Mais Mamie ne dit jamais « ce chien ». Elle dit Biscuit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Léo tend un piège : tu me chantes ma berceuse ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -0.9,
+     "bulle": "Tu chantes ma berceuse ?",
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Elle hésite un long moment, puis invente des paroles au hasard.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Cette femme a son visage, sa voix, son gilet. Mais ce n'est pas elle.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Alors qui est-elle ? Et où est la vraie ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "interrogation",
+    "sombre"
+   ]
+  },
+  {
+   "text": "À minuit, la femme sort avec une lampe.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Léo la suit, Biscuit grognant contre ses jambes.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.6,
+     "anim": "avance"
+    },
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 0.6
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Elle longe le vieux cimetière. Léo n'ose même plus respirer.",
+   "decor": "cimetiere_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 0.8,
+     "objet": "lampe"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "tension"
+   ]
+  },
+  {
+   "text": "Elle s'arrête enfin chez le médecin. Léo regarde par la fenêtre.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Dans le lit dort une vieille dame. Avec exactement le même visage.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "endormi"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Deux grands-mères ! Léo pousse un cri.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque",
+     "parle": true
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "La femme se retourne, en larmes : je suis Lise, sa jumelle.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "bulle": "Je suis sa jumelle.",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Ta mamie est tombée malade. Elle ne voulait pas que tu t'inquiètes.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "medecin",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Alors j'ai pris sa place. Pardon, mon grand.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Léo reste près du lit trois nuits, sans lâcher sa main.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Au quatrième matin, la malade ouvre les yeux : mon Léo !",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7,
+     "bulle": "Mon Léo !",
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.7
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Mamie rentre à la maison. Lise prend sa valise, sur le seuil.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8,
+     "objet": "sac"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Biscuit s'approche de Lise... et lui lèche la main.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.5
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.7
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Puis il se tourne vers le fauteuil, où Mamie tricote. Et il aboie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": -0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.7
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Alors, d'après toi, laquelle est restée à la maison ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Quelle mamie",
+    "est la vraie ?"
+   ]
+  }
+ ]
+}

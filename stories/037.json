@@ -1,0 +1,522 @@
+{
+ "title": "Léo et l'anniversaire interdit",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, l'anniversaire dépend de l'argent",
+ "legende": "Dans cette ville, ton anniversaire se fête seulement avec des gens aussi riches que toi… et Léo a zéro euro. Histoire touchante, regarde jusqu'à la fin 🎂 Toi, tu aurais bravé la loi pour venir ? #storytime #histoiretouchante #danscetteville #anniversaire #amitie #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, ton anniversaire se fête entre gens aussi riches. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le boulanger souffle ses bougies avec le médecin. Même fortune.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "medecin",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, n'a aucun égal. Il jure qu'il adore ça.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Tout en bas, Léo possède zéro euro. Il est le seul.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Même sa grand-mère a une pièce. Elle n'a donc pas le droit de venir.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Et dimanche, c'est son anniversaire.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "La petite Zoé promet : je viendrai quand même !",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8,
+     "bulle": "Je viendrai quand même !",
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Mais le policier a entendu. Amende : mille euros.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Alors, pour la protéger, Léo ment : ne viens pas, je ne t'aime pas.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8,
+     "bulle": "Ne viens pas.",
+     "parle": true
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Zoé le croit, et s'en va en pleurant.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "recule"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Dimanche soir. Une seule bougie, et personne autour.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "recul",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Mamie attend derrière la porte, comme l'exige la loi.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Soudain, dehors, il entend un plouf. Puis des centaines de plouf.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Tout le village fait la queue devant la fontaine.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ],
+   "camera": "recul"
+  },
+  {
+   "text": "Le boulanger vide ses poches dans l'eau.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "bras_leves",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Le médecin jette ses billets. Zoé casse sa tirelire.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "medecin",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.8,
+     "objet": "sac"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Un par un, ils dégringolent au classement. Jusqu'à zéro.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ],
+   "classement": {
+    "lignes": [
+     [
+      "1",
+      "LE BARON",
+      "999 M€"
+     ],
+     [
+      "2",
+      "LE BOULANGER",
+      "0 €"
+     ],
+     [
+      "2",
+      "LE MÉDECIN",
+      "0 €"
+     ],
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "2",
+      "LÉO",
+      "0 €"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "À huit heures, deux cent quarante-cinq personnes frappent chez Léo.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ],
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "On est aussi riches que toi, lance Zoé. Joyeux anniversaire !",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7,
+     "bulle": "Bon anniversaire !",
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Léo éclate en sanglots. Mamie jette sa pièce par la fenêtre et entre enfin.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.7
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Pendant ce temps, le Baron ramasse tout l'argent de la fontaine. Il jubile.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Le voilà plus riche que jamais. Et plus seul que jamais.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "recul",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Car son anniversaire, c'est demain.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Pour avoir un invité, il devra tout jeter, jusqu'à la dernière pièce.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "objet": "sac"
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Il regarde son sac. Puis la maison de Léo, pleine de rires.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.6,
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "D'après toi, il va le jeter, son or ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "confettis"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Le Baron va-t-il",
+    "jeter son or ?"
+   ]
+  }
+ ]
+}

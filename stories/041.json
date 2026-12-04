@@ -1,0 +1,152 @@
+{
+ "title": "Léo et la farine de minuit",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "format": "court",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, cheveux blancs interdits",
+ "legende": "Dans cette ville, les cheveux blancs sont interdits… et la mamie de Léo n'a plus de quoi les cacher. Histoire touchante, regarde jusqu'à la fin 🤍 Tu aurais mis de la farine toi aussi ? #storytime #histoiretouchante #danscetteville #histoirecourte #grandmere #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, les cheveux blancs sont interdits. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le boulanger teint les siens au café.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Mamie n'a plus de teinture.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Et le policier passe demain.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "proche",
+     "emotion": "colere"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Alors je me couvre la tête de farine.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "anim": "bras_leves"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Au matin, mes copains aussi.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "fille",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Le maire pleure et retire sa perruque : tout blanc.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Ce jour-là, Mamie s'est enfin trouvée belle.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.6
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu aurais mis",
+    "de la farine ?"
+   ]
+  }
+ ]
+}

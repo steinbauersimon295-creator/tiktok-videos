@@ -1,0 +1,456 @@
+{
+ "title": "Léo et le nom sur la porte",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans ce village, on efface les absents",
+ "legende": "Dans ce village, après sept ans d'absence, on efface ton nom de la porte… et ce soir, Léo doit effacer son papa. Histoire triste, regarde jusqu'à la fin 🥀 À sa place, tu lui aurais ouvert ? #histoire #histoiretriste #danscevillage #papa #pardon #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, après sept ans d'absence, on efface ton nom. Histoire triste.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Et celui qu'on efface ne peut plus jamais rentrer chez lui.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "recule"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, a fait graver le sien en or.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Sur la porte de Léo, tout en bas, trois noms : Mamie, Léo et Marc.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Marc, c'est son papa. Parti chercher du travail il y a sept ans.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "papa",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "recule",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir, le délai se termine. Le maire apporte un grattoir : avant minuit.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8,
+     "bulle": "Avant minuit.",
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Mamie refuse : il va revenir, je le sais.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "bulle": "Il va revenir.",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Léo explose : il nous a oubliés ! Regarde comme on a faim !",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.7,
+     "bulle": "Il nous a oubliés !",
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": 0.9
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Sous la pluie, il commence à gratter, lettre après lettre.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "anim": "tremble"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "De l'autre côté de la rue, un homme à capuche le regarde.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "colere",
+     "x": -0.9
+    }
+   ],
+   "effets": [
+    "pluie",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "À chaque lettre effacée, l'inconnu recule d'un pas.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "recule"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Léo ne voit rien. Il ne reste qu'une seule lettre.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "colere"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Soudain, le vent pousse à ses pieds un papier froissé.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "objet": "lettre"
+    }
+   ],
+   "effets": [
+    "interrogation",
+    "pluie"
+   ]
+  },
+  {
+   "text": "Un bonhomme maladroit, et trois mots : pour mon papa.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "objet": "lettre"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "C'est son dessin. Celui qu'il lui a donné le jour du départ.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "L'homme l'avait gardé sept ans. Il s'éloigne déjà vers la forêt.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "recule"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Et l'horloge commence à sonner minuit.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Avec un clou, Léo regrave les lettres. La dernière au douzième coup.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble"
+    }
+   ],
+   "effets": [
+    "tension",
+    "pluie"
+   ]
+  },
+  {
+   "text": "L'homme s'arrête. Il baisse sa capuche, en larmes.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "papa",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Je n'ai rien rapporté. J'avais trop honte pour frapper.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "papa",
+     "plan": "proche",
+     "emotion": "triste",
+     "bulle": "J'avais trop honte.",
+     "parle": true
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Léo lui prend la main : ici, on est derniers. Alors reste avec nous.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.7,
+     "bulle": "Reste avec nous.",
+     "parle": true
+    },
+    {
+     "qui": "papa",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Mamie ouvre grand les bras. Elle avait gardé sa soupe au chaud.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "papa",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Mais au matin, Léo remarque sous leurs noms une trace grattée.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Un quatrième nom, effacé depuis longtemps. Papa pâlit : c'est ta maman.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "papa",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": 0.7,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Toi, à la place de Léo, tu aurais pardonné ?",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.6
+    },
+    {
+     "qui": "papa",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu lui aurais",
+    "ouvert la porte ?"
+   ]
+  }
+ ]
+}
