@@ -1,0 +1,125 @@
+{
+ "title": "Léo et le ballon de mamie",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "format": "court",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, l'amour fait monter",
+ "legende": "Dans cette ville, plus tu aimes quelqu'un, plus son ballon monte haut… Histoire touchante, la fin va te serrer le cœur 🎈 Ton ballon le plus haut, il serait pour qui ? #histoire #histoiretouchante #danscetteville #histoirecourte #amour #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, plus tu aimes, plus ton ballon monte. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le Baron triche à l'hélium : son ballon rampe.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Je recolle un vieux ballon pour Mamie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Un souffle, et il perce les nuages !",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Mais le sien, pour moi ? Jamais vu.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Mamie sourit : il est parti à ta naissance.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Il monte encore. Et le tien, il est pour qui ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Ton ballon,",
+    "il est pour qui ?"
+   ]
+  }
+ ]
+}

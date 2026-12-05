@@ -1,0 +1,494 @@
+{
+ "title": "Léo et le reflet en avance",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, les reflets sont en retard",
+ "legende": "Dans ce village, les reflets sont toujours en retard… mais ce matin, celui de Léo a une longueur d'avance. Histoire qui fait peur, regarde jusqu'à la fin 🪞 Toi, tu casserais le miroir ? #histoire #histoirequifaitpeur #danscevillage #miroir #reflet #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, les reflets sont toujours en retard. Histoire qui fait peur.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, lève la main. Son miroir attend, puis l'imite.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "bras_leves"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Tout en bas, Léo n'a qu'un miroir fêlé, chez sa grand-mère.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Ce matin, il lève la main. Mais dans la glace, elle est déjà levée.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8,
+     "anim": "bras_leves"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Mamie lâche son bol. Surtout, ne le dis à personne.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Ne le dis à personne."
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Un reflet en avance, la loi est claire : on brise le miroir.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "proche",
+     "emotion": "colere"
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le lendemain, le reflet a une minute d'avance. Puis une heure.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "titre": "LE LENDEMAIN"
+  },
+  {
+   "text": "La nuit, l'autre Léo colle ses mains contre la vitre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "avance"
+    }
+   ],
+   "effets": [
+    "sombre",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Laisse-moi sortir. Tu es chez moi.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "colere",
+     "parle": true
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Au matin, le policier frappe. Une voisine a tout vu.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 0.6,
+     "anim": "entre_droite"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Il sort son marteau. Mamie se jette devant le miroir.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": -0.7,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "policier",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Cassez mes assiettes, mes chaises. Mais pas lui.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Pas lui !"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Léo ne comprend pas : pourquoi protéger un reflet ?",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Le policier parti, Mamie murmure :",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.7
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "L'été dernier, tu es tombé dans la fontaine. Un seul de vous est remonté.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "anim": "recule"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ],
+   "titre": "L'ÉTÉ DERNIER"
+  },
+  {
+   "text": "Et depuis, tu manges de la main gauche. Mon Léo était droitier.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Léo regarde sa cuillère. Elle est dans sa main gauche.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "La glace n'est pas en avance. C'est lui qui est en retard. Le reflet, c'est lui.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Un coup de marteau, et personne ne le saurait jamais.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Mais derrière la vitre, un garçon tend les bras vers sa grand-mère.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.7,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.7
+    }
+   ]
+  },
+  {
+   "text": "Alors il pose sa main gauche contre la glace, et il cède sa place.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.5
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.5
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le vrai Léo sort, trempé, et se serre contre Mamie.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.35,
+     "anim": "avance"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.35
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Le lendemain, ils traversent la place. Tout semble normal.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7,
+     "anim": "marche"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Mais dans la fontaine, les reflets des passants sont tous en avance.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -1.0
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": 0.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 1.0
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Et ils les regardent. Toi, tu oserais te pencher ?",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu oserais",
+    "te pencher ?"
+   ]
+  }
+ ]
+}

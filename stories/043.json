@@ -1,0 +1,446 @@
+{
+ "title": "Léo et le jour à revivre",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans ce village, revivre un seul jour",
+ "legende": "Dans ce village, on peut revivre un seul jour de sa vie… Léo choisit celui où il a claqué la porte au nez de son papi. Histoire triste, reste jusqu'à la fin 🥺 Et toi, quel jour tu choisirais ? #storytime #histoiretriste #danscevillage #grandpere #souvenirs #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, on peut revivre un seul jour. Histoire triste.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Tu fermes les yeux, et tu y retournes vraiment.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "endormi"
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, a revécu le jour de sa fortune.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "sac"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Tout en bas, Léo cache pourquoi il garde le sien.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Il y a un an, Papi l'attendait avec deux cannes à pêche.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "titre": "IL Y A UN AN"
+  },
+  {
+   "text": "Léo a crié : laisse-moi tranquille ! Et il a claqué la porte.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Laisse-moi tranquille !"
+    },
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Cette nuit-là, Papi s'est endormi pour toujours.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.7
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Mamie le prévient : tu peux tout refaire là-bas. Mais ici, rien ne changera.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Rien ne changera ici."
+    }
+   ]
+  },
+  {
+   "text": "Sauf si quelqu'un choisit le même jour que toi. Mais ça n'arrive jamais.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo s'allonge sur le vieux lit de Papi.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Il ouvre les yeux. Ça sent le café.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Papi est là, debout, avec ses deux cannes à pêche.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "entre_droite"
+    }
+   ]
+  },
+  {
+   "text": "Tu viens, mon grand ? Cette voix, Léo l'avait presque oubliée.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7,
+     "parle": true,
+     "bulle": "Tu viens ?"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.7
+    }
+   ]
+  },
+  {
+   "text": "Cette fois, il ne claque rien. Il se jette dans ses bras.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.35,
+     "anim": "avance"
+    },
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.35
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Ils pêchent jusqu'au soir. Ils n'attrapent rien du tout.",
+   "decor": "foret_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Au coucher du soleil, il murmure : pardon pour la porte.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Pardon pour la porte."
+    }
+   ]
+  },
+  {
+   "text": "Papi pose sa canne. Il le regarde longtemps, les yeux mouillés.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Alors toi aussi, dit-il, tu as gardé ton jour pour celui-là ?",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.7,
+     "parle": true,
+     "bulle": "Toi aussi ?"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.7
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le soir où il s'est endormi, Papi avait utilisé le sien.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Il sourit : je suis revenu te dire que la porte, ce n'était pas grave.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Ce n'était pas grave."
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Léo se réveille en larmes. Dans son poing, il serre un petit bouchon de pêche.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le soir, il demande à Mamie quel jour elle revivra.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.7,
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Elle le regarde longtemps, et caresse ses cheveux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.4
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Aujourd'hui, mon grand. Je crois bien que je suis en train de le revivre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "content"
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Et toi, quel jour tu choisirais ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.5
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Quel jour",
+    "revivrais-tu ?"
+   ]
+  }
+ ]
+}

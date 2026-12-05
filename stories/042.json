@@ -1,0 +1,514 @@
+{
+ "title": "Léo et la seule question",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, une seule question",
+ "legende": "Dans cette ville, tu n'as droit qu'à une seule question au maire… et celle de Léo fait trembler tout le monde. Regarde jusqu'à la fin 😮 Toi, tu lui demanderais quoi ? #histoire #histoiretouchante #danscetteville #justice #grandmere #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, tu poses au maire une seule question. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    },
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Une seule dans ta vie. Et il doit dire vrai.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ]
+  },
+  {
+   "text": "Le boulanger a demandé si sa femme l'aimait. Il regrette.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, garde la sienne : il sait déjà tout.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Tout en bas, Léo garde la sienne depuis toujours.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Mais ce matin, on cloue un papier sur la porte.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8,
+     "objet": "lettre"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Vendredi, la maison sera rasée pour agrandir le jardin du Baron.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Mamie s'assoit sans un mot. Elle est née dans cette maison.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Chacun souffle à Léo quoi demander.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -1.0,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.0
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 1.0,
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Mais une question ne change rien. Elle révèle, c'est tout.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Le soir, le Baron arrive avec un gros sac d'or.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.8,
+     "objet": "sac",
+     "anim": "entre_droite"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Vends-moi ta question, et Mamie ne manquera de rien.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Vends-moi ta question."
+    }
+   ]
+  },
+  {
+   "text": "Léo hésite. Mamie tousse près du poêle éteint.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8,
+     "anim": "tremble"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Mais pourquoi payer si cher une simple question ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Il rend le sac. Le sourire du Baron disparaît.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -0.8,
+     "objet": "sac"
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 0.8
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Vendredi, les ouvriers attendent, et toute la ville retient son souffle.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -1.0
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 1.0
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo ne parle même pas de la maison. Il demande :",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -0.7,
+     "anim": "avance"
+    },
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Quelle question avez-vous le plus peur d'entendre ?",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Quelle question vous fait peur ?"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Le maire devient blanc. Mais la loi est la loi.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "J'ai peur qu'on me demande qui achète le classement.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Qui achète le classement ?"
+    }
+   ]
+  },
+  {
+   "text": "Léo n'a plus de question. Le Baron éclate de rire.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Alors une petite fille s'avance. Elle n'a jamais utilisé la sienne.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "fille",
+     "plan": "proche",
+     "emotion": "malin",
+     "anim": "entre_gauche"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Qui l'achète ? Le maire ferme les yeux : le Baron. Avec votre argent.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8,
+     "parle": true
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le soir même, le papier est déchiré, et la maison est sauvée.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9,
+     "anim": "saute"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "fille",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Reste la question de Mamie. Elle la garde depuis cinquante ans.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.5
+    },
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Elle la chuchote au maire... et il se met à pleurer. Toi, tu lui demanderais quoi ?",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.6
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu demanderais",
+    "quoi au maire ?"
+   ]
+  }
+ ]
+}

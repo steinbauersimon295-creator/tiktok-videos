@@ -1,0 +1,142 @@
+{
+ "title": "Léo et l'éternuement du maire",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "format": "court",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, éternuer rend maire",
+ "legende": "Dans cette ville, si tu éternues, tu deviens maire ! Histoire drôle : Léo a un plan… regarde qui gagne à la fin 🤧 Et toi, ta première loi, ce serait quoi ? #storytime #histoiredrole #danscetteville #histoirecourte #maire #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, si tu éternues, tu deviens maire. Histoire drôle.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le boulanger interdit les lundis.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Mamie, le dessert avant la soupe.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Pour annuler l'école, je me chatouille le nez.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Le Baron fait pareil. On éternue ensemble !",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8,
+     "anim": "saute"
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.8,
+     "anim": "saute"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Qui est maire ? Aucun : le chien a éternué avant.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Sa loi : des os pour tous.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.5
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Toi, tu vas éternuer ?",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Ta première loi,",
+    "c'est quoi ?"
+   ]
+  }
+ ]
+}
