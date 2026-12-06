@@ -1,0 +1,137 @@
+{
+ "title": "Léo et l'écho qui répond",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, l'écho répond autre chose",
+ "legende": "Dans cette ville, l'écho répond autre chose que ce que tu cries. Cette nuit, Léo a reçu une lettre étrange. Histoire mystère, regarde jusqu'à la fin 🌙 Toi, tu aurais répondu à l'écho ? #storytime #histoiremystere #danscetteville #histoirecourte #echo #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, l'écho répond autre chose. Histoire mystère.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le boulanger crie bonjour. L'écho : tu as oublié le sel.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ]
+  },
+  {
+   "text": "Le maire crie merci. L'écho : menteur.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Cette nuit, j'ai crié : y a quelqu'un ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "L'écho a répondu : derrière toi.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "eclair"
+   ]
+  },
+  {
+   "text": "Personne. Mais à mes pieds, une lettre.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "objet": "lettre"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Elle disait : n'écoute pas l'écho. Signé : Léo.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur",
+     "objet": "lettre"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Je ne l'ai jamais écrite. Et l'écho répète mon nom.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    },
+    {
+     "qui": "fantome",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 0.9
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu répondrais",
+    "à l'écho ?"
+   ]
+  }
+ ]
+}

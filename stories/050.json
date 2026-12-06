@@ -1,0 +1,509 @@
+{
+ "title": "Léo et le brouillard qui compte",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, le brouillard ajoute un habitant",
+ "legende": "Dans ce village, le brouillard ajoute toujours un habitant de trop. Histoire qui fait peur, regarde jusqu'à la fin 🌫️ Toi, tu oserais soulever la capuche ? #histoire #histoirequifaitpeur #danscevillage #brouillard #fantome #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, le brouillard ajoute toujours un habitant. Histoire qui fait peur.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard",
+    "tension"
+   ]
+  },
+  {
+   "text": "Dès que la brume tombe, le maire compte tout le monde sur la place.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Deux cent quarante-sept habitants. Mais il en trouve toujours deux cent quarante-huit.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, hurle que ce n'est pas lui.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "PAS MOI !"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Léo, tout en bas du classement, n'a jamais osé regarder les visages.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Chaque fois, tout le monde rentre, ferme à clé, et ne dort pas.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.7
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Ce soir, la brume arrive avant même le coucher du soleil.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "recul",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Mamie le retient : Ne compte pas, mon petit.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Ne compte pas !"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Mais Léo sort quand même, une lampe à la main.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "objet": "lampe",
+     "anim": "avance"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Sur la place, tout le monde se tient serré, sans bouger.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -1.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.0
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 1.0
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "tension"
+   ]
+  },
+  {
+   "text": "Il baisse sa lampe. Le sol est boueux. Chacun laisse des traces de pas.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Sauf un. Derrière la cape grise, la boue est restée lisse.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "La silhouette ne bouge pas. Elle regarde Léo, de très près.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ],
+   "effets": [
+    "sombre",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Léo avale sa salive. Il tend la main vers la capuche.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Mamie crie : Léo, non !",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "LÉO, NON !"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Il tire la capuche d'un coup.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    },
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "eclair"
+   ]
+  },
+  {
+   "text": "C'est papi. Mort depuis cinq ans.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Il ne fait pas peur. Il sourit, les yeux brillants de larmes.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Mamie s'approche, la main sur la bouche. Tu es revenu.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Tu es revenu."
+    },
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Chaque fois que la brume tombe, il vient compter ceux qu'il aime.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Je veille sur vous."
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Le maire comprend. Il n'y a jamais eu de danger. Seulement de l'amour.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Alors, pour la première fois, tout le village compte à voix haute, ensemble.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Le jour se lève. Papi s'efface doucement avec la brume, en souriant.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "etoile"
+   ]
+  },
+  {
+   "text": "Plus personne n'a peur du brouillard. Léo dort enfin tranquille.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "endormi"
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Mais le soir suivant, la brume retombe. Le maire recompte. Il devient blanc.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard",
+    "tension"
+   ]
+  },
+  {
+   "text": "Deux cent quarante-neuf.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "eclair"
+   ]
+  },
+  {
+   "text": "Papi est parti en paix. Alors, qui est derrière Léo ?",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.7
+    },
+    {
+     "qui": "fantome",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.9
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard",
+    "tension"
+   ]
+  },
+  {
+   "text": "Et toi, tu soulèverais la capuche ?",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "interrogation",
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu soulèverais",
+    "la capuche ?"
+   ]
+  }
+ ]
+}

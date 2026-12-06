@@ -1,0 +1,599 @@
+{
+ "title": "Léo et le coffre léger comme une plume",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, à deux, tout est léger",
+ "legende": "Dans cette ville, ce qu'on porte à deux ne pèse presque rien. Léo va le prouver au Baron, regarde jusqu'à la fin 🪶 Toi, qui aiderais-tu à porter ? #storytime #histoiretouchante #danscetteville #entraide #generosite #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, ce qu'on porte à deux ne pèse presque rien. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Deux enfants soulèvent une armoire comme un oreiller, en riant.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "fille",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8,
+     "anim": "bras_leves"
+    }
+   ]
+  },
+  {
+   "text": "Mais le Baron, premier du classement, porte tout seul son sac d'or. Il pèse une tonne.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "colere",
+     "objet": "sac",
+     "anim": "recule"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Personne ne l'aide. Lui, n'a jamais aidé personne.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Léo, dernier du classement, n'a rien. Sauf sa grand-mère, et ses deux bras.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Chaque matin, ils portent ensemble le bois et l'eau. Pour eux, tout est léger.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.7,
+     "anim": "marche"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7,
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Mais ce soir, l'orage éclate, et la rivière monte à toute vitesse.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "pluie",
+    "eclair"
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Le coffre du Baron est coincé sur le pont, avec tout son or.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "peur",
+     "objet": "sac"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Il hurle : Un million à qui m'aide !",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "UN MILLION !"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Les habitants reculent. Tout seul, personne ne peut le soulever.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -1.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.0
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 1.0
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Léo hésite. Mamie murmure : Va, mon petit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Va, mon petit."
+    }
+   ]
+  },
+  {
+   "text": "Il court sous la pluie. Garde ton million. Donne-moi juste ta main.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Donne-moi ta main."
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Le Baron ne comprend pas. Personne ne lui a jamais rien demandé d'aussi simple.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Il attrape le coffre d'une main, Léo de l'autre.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8,
+     "anim": "avance"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.8,
+     "anim": "avance"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Et soudain, le coffre devient léger comme une plume.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.8,
+     "anim": "saute"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8,
+     "anim": "saute"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile",
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Ils courent ensemble jusqu'à la colline, devant l'eau qui monte.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8,
+     "anim": "court"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8,
+     "anim": "court"
+    }
+   ]
+  },
+  {
+   "text": "En haut, le Baron éclate de rire. Il n'avait pas ri depuis vingt ans.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Il essaie de reprendre le coffre seul. Aussitôt, il s'écroule, lourd comme du plomb.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "colere",
+     "objet": "sac",
+     "anim": "recule"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Alors il comprend. Son or ne l'a jamais rendu riche. Il l'a rendu seul.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Le lendemain matin, le village trouve le classement réécrit à la main.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ],
+   "classement": {
+    "lignes": [
+     [
+      "1",
+      "LÉO",
+      "0 €"
+     ],
+     [
+      "2",
+      "MAMIE",
+      "0 €"
+     ],
+     [
+      "3",
+      "TOM",
+      "0 €"
+     ],
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "247",
+      "LE BARON",
+      "999 M€"
+     ]
+    ]
+   },
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Le Baron l'a refait cette nuit : on est classé selon ceux qu'on aide.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "classement": {
+    "lignes": [
+     [
+      "1",
+      "LÉO",
+      "0 €"
+     ],
+     [
+      "2",
+      "MAMIE",
+      "0 €"
+     ],
+     [
+      "3",
+      "TOM",
+      "0 €"
+     ],
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "247",
+      "LE BARON",
+      "999 M€"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Premier : Léo. Dernier : le Baron, avec tout son or.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.7
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ],
+   "classement": {
+    "lignes": [
+     [
+      "1",
+      "LÉO",
+      "0 €"
+     ],
+     [
+      "2",
+      "MAMIE",
+      "0 €"
+     ],
+     [
+      "3",
+      "TOM",
+      "0 €"
+     ],
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "247",
+      "LE BARON",
+      "999 M€"
+     ]
+    ]
+   },
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le Baron s'incline devant Léo et demande : Je peux dîner chez vous ?",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Je peux dîner chez vous ?"
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Ce soir-là, la soupe claire de mamie lui semble meilleure que dix plats.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Le lendemain, il aide une vieille dame à porter ses courses. Son sac d'or est léger.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.6,
+     "anim": "marche"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.7,
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Mais le grand coffre, lui, reste fermé dans sa cave. Et quelqu'un y gratte, de l'intérieur.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "tension"
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Toi, tu serais classé combien ?",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu serais classé",
+    "combien ?"
+   ]
+  }
+ ]
+}

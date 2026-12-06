@@ -1,0 +1,507 @@
+{
+ "title": "Léo et l'assiette de l'absent",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans ce village, une assiette pour l'absent",
+ "legende": "Dans ce village, on laisse une assiette pour celui qui est parti… mais chaque matin, elle est vide. Histoire triste, regarde jusqu'à la fin 🥣 Toi, tu laisserais la porte ouverte ? #histoire #histoiretriste #danscevillage #famille #solidarite #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, on laisse une assiette pour celui qui est parti. Histoire triste.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Chez le Baron, l'assiette de l'absent est un festin de dix plats.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "sac"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Chez Léo, dernier du classement, c'est une soupe claire et un bout de pain.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Cette assiette est pour son papa, parti un soir d'hiver, il y a six ans.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Mais chaque matin, l'assiette est vide. Et le pain a disparu.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Léo n'en parle à personne. Il garde un espoir fou : papa revient, la nuit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.5
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Ce soir, il veille derrière la porte, une lampe à la main.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Minuit. Un grincement. Quelqu'un entre à pas de loup.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "avance"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Papa ? chuchote Léo.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris",
+     "parle": true,
+     "bulle": "Papa ?"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Ce n'est pas papa. C'est un petit garçon, maigre comme un clou.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Il s'appelle Tom. Depuis des mois, il mange l'assiette de l'absent dans chaque maison.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "marche"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Il n'a pas de place au classement. Pour le village, il n'existe pas.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Pardon, j'avais si faim, dit Tom.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "J'avais si faim..."
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Le lendemain, le Baron l'attrape devant sa porte.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Voleur !"
+    },
+    {
+     "qui": "garcon",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "La loi est claire : toucher à l'assiette de l'absent, c'est l'exil.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "colere"
+    }
+   ],
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Léo s'avance, tout petit devant eux. C'est mon invité.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "C'est mon invité !"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Tout le monde rit. Léo n'a rien à offrir, pas même une assiette pleine.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -1.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 1.0
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.0
+    }
+   ]
+  },
+  {
+   "text": "Alors mamie arrive, sa soupe claire entre les mains, et pose une assiette sur la table.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Cette assiette est pour Tom. Il n'est pas parti. Il est juste seul.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Il est juste seul."
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Un à un, les habitants se taisent. Le boulanger apporte une tarte.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Le Baron reste seul devant son festin. Il regarde sa chaise vide.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Son fils aussi est parti, il y a longtemps. Voilà pourquoi il prépare dix plats.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.5
+    },
+    {
+     "qui": "fantome",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": -0.9
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Il murmure : Je n'ai jamais osé la donner à personne. Prends-la, petit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Prends-la, petit."
+    },
+    {
+     "qui": "garcon",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Ce soir-là, plus aucune assiette n'est vide dans le village.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.5
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.5
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Tom dort chez Léo et mamie, entre deux couvertures chaudes.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": -0.5
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.6
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Mais à minuit, quelqu'un frappe trois coups à la porte.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo ouvre. Dehors, dans le brouillard, une silhouette tient son chapeau à la main.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "entre_droite"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Et toi, tu laisserais la porte ouverte ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu laisserais",
+    "la porte ouverte ?"
+   ]
+  }
+ ]
+}

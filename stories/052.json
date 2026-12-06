@@ -1,0 +1,161 @@
+{
+ "title": "Léo et le maire à quatre pattes",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "format": "court",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, les chiens votent",
+ "legende": "Dans cette ville, ce sont les chiens qui votent. Léo gagne l'élection avec une astuce… et découvre qui commande vraiment. Histoire drôle, regarde jusqu'à la fin 🐶 Toi, tu voterais pour qui ? #histoire #histoiredrole #danscetteville #histoirecourte #chien #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, ce sont les chiens qui votent. Histoire drôle.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Les candidats distribuent des saucisses, pas des promesses.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": -0.8
+    },
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le Baron offre cent kilos de saucisses. Il gagne.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Mon arme secrète : les grattouilles.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "malin",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Derrière l'oreille. Tous les chiens votent pour moi.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Maire ! Mais au bureau, un caniche m'attend.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8,
+     "anim": "saute"
+    },
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Il aboie : tu travailles pour moi.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "WOUF !"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Dans cette ville, les chiens votent. Toi, tu voterais pour qui ?",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu voterais",
+    "pour qui ?"
+   ]
+  }
+ ]
+}
