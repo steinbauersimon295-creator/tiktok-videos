@@ -39,7 +39,7 @@
    ]
   },
   {
-   "text": "Moi, c'est Léo. Cette nuit, j'ai crié : y a quelqu'un ?",
+   "text": "Moi, c'est Léo. J'ai crié : y a quelqu'un ?",
    "decor": "village_nuit",
    "persos": [
     {
@@ -97,7 +97,7 @@
    "camera": "zoom_rapide"
   },
   {
-   "text": "Je ne l'ai jamais écrite. L'écho répète mon nom. Tu répondrais ?",
+   "text": "Je ne l'ai jamais écrite. L'écho répète mon nom.",
    "decor": "place_nuit",
    "persos": [
     {
