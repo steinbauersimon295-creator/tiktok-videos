@@ -269,8 +269,11 @@
   }
   function vEtudes() {
     const c = S.cur, f = c.f, cfg = EG.configAnnee(S), logs = EG.logementOptions(S);
-    initY('sup' + S.annee + f.id + c.an, { pts: null, preset: null, logement: c.logement && logs.some(l => l.id === c.logement) ? c.logement : logs[0].id, alt: false, choix: null, autoPret: true });
+    // Le bilan s'affiche avant de préparer l'année suivante (l'année civile a déjà changé) ;
+    // une année ratée sans bilan (partie rechargée) redemande de choisir : redoubler ou changer de voie.
+    if (!U.bilan && c.echec) U.bilan = { ok: false, note: c.notes[c.notes.length - 1] || 0, lignes: [] };
     if (U.bilan) return vBilanSup();
+    initY('sup' + S.annee + f.id + c.an, { pts: null, preset: null, logement: c.logement && logs.some(l => l.id === c.logement) ? c.logement : logs[0].id, alt: false, choix: null, autoPret: true });
     const ch = EG.choixAnnee(S), stl = styleAnnee(cfg.w);
     const sel = { pts: U.y.pts, logement: U.y.logement, job: U.y.alt ? 0 : U.y.pts.job, altOK: U.y.alt, erasmus: ch && ch.id === 'erasmus' && U.y.choix === 0 };
     const b = EG.budget(S, sel), pret = pretAuto(b);
