@@ -58,11 +58,11 @@
     switch (type) {
       case 'conseiller': return cl(0.45 + w / 200 + pr / 100 + (inc ? 0.15 : 0), 0.25, 0.9);
       case 'maire': return cl({ P: 0.3, V: 0.2, G: 0.12, M: 0.07 }[EG.polTaille(S)] + (w - 30) / 250 + pr / 150 + (inc ? 0.3 : 0), 0.03, 0.8);
-      case 'depute': return w < 30 && !inc ? 0 : cl(0.005 + (w - 40) / 400 + pr / 220 + (P.mandat === 'maire' ? 0.05 : 0) + (P.best >= 5 ? 0.06 : 0) + (inc ? 0.35 : 0), 0.02, 0.7);
-      case 'ministre': return cl(0.001 + (w - 60) / 4000 + pr / 2500 + (P.mandat === 'depute' ? 0.002 : 0), 0.002, 0.025);
-      case 'pm': return cl(0.005 + (w - 75) / 1500 + pr / 2000, 0.003, 0.03);
-      case 'investiture': return inc ? 1 : ag * cl(0.01 + (w - 65) / 250 + pr / 400 + (P.mandat === 'pm' ? 0.12 : P.mandat === 'ministre' ? 0.05 : 0) + (P.best >= 5 ? 0.04 : 0), 0.004, 0.35);
-      case 'election': return inc ? cl(0.3 + (w - 70) / 300, 0.15, 0.5) : ag * cl(0.1 + (w - 70) / 400 + (S.noto || 0) / 800 + (P.mandat === 'pm' ? 0.05 : 0), 0.04, 0.32);
+      case 'depute': return w < 30 && !inc ? 0 : cl(0.07 + (w - 40) / 350 + pr / 200 + (P.mandat === 'maire' ? 0.05 : 0) + (P.best >= 5 ? 0.06 : 0) + (inc ? 0.35 : 0), 0.02, 0.7);
+      case 'ministre': return cl(0.004 + (w - 60) / 2000 + pr / 1500 + (P.mandat === 'depute' ? 0.005 : 0), 0.003, 0.05);
+      case 'pm': return cl(0.01 + (w - 70) / 1200 + pr / 1500, 0.005, 0.05);
+      case 'investiture': return inc ? 1 : ag * cl(0.03 + (w - 65) / 230 + pr / 350 + (P.mandat === 'pm' ? 0.12 : P.mandat === 'ministre' ? 0.05 : 0) + (P.best >= 5 ? 0.04 : 0), 0.004, 0.35);
+      case 'election': return inc ? cl(0.3 + (w - 70) / 300, 0.15, 0.5) : ag * cl(0.13 + (w - 70) / 400 + (S.noto || 0) / 700 + (P.mandat === 'pm' ? 0.05 : 0), 0.05, 0.36);
       case 'president': return chance0(S, 'investiture', inc) * chance0(S, 'election', inc);
     }
     return 0;
