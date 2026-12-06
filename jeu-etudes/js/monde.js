@@ -41,7 +41,8 @@
   // ---------- Talents ----------
   const TH = () => EG.TAL_SEUILS;
   EG.initTalent = function (S, id) {
-    const pot = Math.round(cl(R.n(52, 16), 15, 99));
+    // Une passion sur trois cache une pépite (potentiel énorme) ; les autres restent souvent prometteuses
+    const pot = Math.round(cl(R.ch(0.35) ? R.n(89, 6) : R.n(60, 14), 20, 99));
     S.tal = { d: id, pot, niv: Math.round(cl(pot * 0.38 + R.n(0, 5), 5, 45)), st: 0, pro: false, fini: false, struct: null, best: 0, bless: 0, ans: 0 };
     S.tal.st = S.tal.niv >= TH()[1] ? 1 : 0;
   };
