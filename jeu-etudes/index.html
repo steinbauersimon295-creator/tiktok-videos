@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcours d'études</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Caveat:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="tete">
+  <div class="marque">
+    <h1>Trajectoires<span>du lycée à la retraite, en France</span></h1>
+    <p id="perso"></p>
+    <button class="lien" data-a="demander-reset">Nouvelle partie</button>
+  </div>
+  <div id="stats" class="stats"></div>
+</header>
+<div id="confirm" class="confirm" hidden>
+  <p>Effacer cette vie et recommencer ?</p>
+  <button data-a="reset">Oui, recommencer</button><button class="sec" data-a="annuler-reset">Annuler</button>
+</div>
+<div class="corps">
+  <nav id="route" class="route" aria-label="Ta trajectoire"></nav>
+  <main>
+    <section id="scene"></section>
+    <details class="journal"><summary>Journal de bord</summary><ul id="journal"></ul></details>
+    <p class="pied"><span id="nbf">…</span> formations réelles, 190 métiers. Taux d'accès, salaires et bourses sont des ordres de grandeur (données 2025-2026 arrondies), pas des chiffres officiels.</p>
+  </main>
+</div>
+<script src="data/geo.js"></script>
+<script src="data/lycee.js"></script>
+<script src="data/etablissements.js"></script>
+<script src="data/ecoles.js"></script>
+<script src="data/metiers.js"></script>
+<script src="data/evenements.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/suite.js"></script>
+<script src="js/flux.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

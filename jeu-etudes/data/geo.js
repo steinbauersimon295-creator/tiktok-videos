@@ -1,0 +1,148 @@
+// Géographie : 18 régions, 101 départements, villes principales.
+// Ville : [nom, taille, loyer studio meublé €/mois (facultatif)]
+// Taille : M = métropole, G = grande ville, V = ville moyenne, P = petite ville
+window.EG = window.EG || {};
+EG.REGIONS = [
+  { id: 'ARA', n: 'Auvergne-Rhône-Alpes' },
+  { id: 'BFC', n: 'Bourgogne-Franche-Comté' },
+  { id: 'BRE', n: 'Bretagne' },
+  { id: 'CVL', n: 'Centre-Val de Loire' },
+  { id: 'COR', n: 'Corse' },
+  { id: 'GES', n: 'Grand Est' },
+  { id: 'HDF', n: 'Hauts-de-France' },
+  { id: 'IDF', n: 'Île-de-France' },
+  { id: 'NOR', n: 'Normandie' },
+  { id: 'NAQ', n: 'Nouvelle-Aquitaine' },
+  { id: 'OCC', n: 'Occitanie' },
+  { id: 'PDL', n: 'Pays de la Loire' },
+  { id: 'PAC', n: "Provence-Alpes-Côte d'Azur" },
+  { id: 'GUA', n: 'Guadeloupe' },
+  { id: 'MTQ', n: 'Martinique' },
+  { id: 'GUY', n: 'Guyane' },
+  { id: 'REU', n: 'La Réunion' },
+  { id: 'MAY', n: 'Mayotte' }
+];
+EG.DEPS = [
+  ['01', 'Ain', 'ARA', [['Bourg-en-Bresse', 'V'], ['Oyonnax', 'P'], ['Ferney-Voltaire', 'P', 620]]],
+  ['03', 'Allier', 'ARA', [['Moulins', 'P'], ['Montluçon', 'V'], ['Vichy', 'V']]],
+  ['07', 'Ardèche', 'ARA', [['Privas', 'P'], ['Annonay', 'P'], ['Aubenas', 'P']]],
+  ['15', 'Cantal', 'ARA', [['Aurillac', 'P']]],
+  ['26', 'Drôme', 'ARA', [['Valence', 'V', 450], ['Montélimar', 'P'], ['Romans-sur-Isère', 'P']]],
+  ['38', 'Isère', 'ARA', [['Grenoble', 'G', 500], ['Vienne', 'P'], ['Bourgoin-Jallieu', 'P'], ['Voiron', 'P']]],
+  ['42', 'Loire', 'ARA', [['Saint-Étienne', 'G', 400], ['Roanne', 'V'], ['Montbrison', 'P']]],
+  ['43', 'Haute-Loire', 'ARA', [['Le Puy-en-Velay', 'P']]],
+  ['63', 'Puy-de-Dôme', 'ARA', [['Clermont-Ferrand', 'G', 470], ['Riom', 'P'], ['Thiers', 'P'], ['Issoire', 'P']]],
+  ['69', 'Rhône', 'ARA', [['Lyon', 'M', 640], ['Villeurbanne', 'G', 600], ['Vénissieux', 'V', 520], ['Villefranche-sur-Saône', 'V']]],
+  ['73', 'Savoie', 'ARA', [['Chambéry', 'V', 520], ['Albertville', 'P'], ['Aix-les-Bains', 'P', 520]]],
+  ['74', 'Haute-Savoie', 'ARA', [['Annecy', 'G', 680], ['Annemasse', 'V', 650], ['Thonon-les-Bains', 'V', 600]]],
+  ['21', "Côte-d'Or", 'BFC', [['Dijon', 'G', 480], ['Beaune', 'P']]],
+  ['25', 'Doubs', 'BFC', [['Besançon', 'G', 440], ['Montbéliard', 'V'], ['Pontarlier', 'P']]],
+  ['39', 'Jura', 'BFC', [['Lons-le-Saunier', 'P'], ['Dole', 'P']]],
+  ['58', 'Nièvre', 'BFC', [['Nevers', 'P']]],
+  ['70', 'Haute-Saône', 'BFC', [['Vesoul', 'P']]],
+  ['71', 'Saône-et-Loire', 'BFC', [['Mâcon', 'P'], ['Chalon-sur-Saône', 'V'], ['Le Creusot', 'P']]],
+  ['89', 'Yonne', 'BFC', [['Auxerre', 'P'], ['Sens', 'P']]],
+  ['90', 'Territoire de Belfort', 'BFC', [['Belfort', 'V']]],
+  ['22', "Côtes-d'Armor", 'BRE', [['Saint-Brieuc', 'V'], ['Lannion', 'P'], ['Dinan', 'P']]],
+  ['29', 'Finistère', 'BRE', [['Quimper', 'V'], ['Brest', 'G', 430], ['Morlaix', 'P']]],
+  ['35', 'Ille-et-Vilaine', 'BRE', [['Rennes', 'G', 540], ['Saint-Malo', 'V', 520], ['Fougères', 'P']]],
+  ['56', 'Morbihan', 'BRE', [['Vannes', 'V', 500], ['Lorient', 'V'], ['Pontivy', 'P']]],
+  ['18', 'Cher', 'CVL', [['Bourges', 'V'], ['Vierzon', 'P']]],
+  ['28', 'Eure-et-Loir', 'CVL', [['Chartres', 'V', 470], ['Dreux', 'P']]],
+  ['36', 'Indre', 'CVL', [['Châteauroux', 'V']]],
+  ['37', 'Indre-et-Loire', 'CVL', [['Tours', 'G', 480], ['Amboise', 'P']]],
+  ['41', 'Loir-et-Cher', 'CVL', [['Blois', 'V'], ['Vendôme', 'P']]],
+  ['45', 'Loiret', 'CVL', [['Orléans', 'G', 480], ['Montargis', 'P']]],
+  ['2A', 'Corse-du-Sud', 'COR', [['Ajaccio', 'V', 560], ['Porto-Vecchio', 'P', 600]]],
+  ['2B', 'Haute-Corse', 'COR', [['Bastia', 'V', 520], ['Corte', 'P', 430]]],
+  ['08', 'Ardennes', 'GES', [['Charleville-Mézières', 'V'], ['Sedan', 'P']]],
+  ['10', 'Aube', 'GES', [['Troyes', 'V']]],
+  ['51', 'Marne', 'GES', [['Châlons-en-Champagne', 'V'], ['Reims', 'G', 480], ['Épernay', 'P']]],
+  ['52', 'Haute-Marne', 'GES', [['Chaumont', 'P'], ['Saint-Dizier', 'P']]],
+  ['54', 'Meurthe-et-Moselle', 'GES', [['Nancy', 'G', 460], ['Lunéville', 'P'], ['Longwy', 'P']]],
+  ['55', 'Meuse', 'GES', [['Bar-le-Duc', 'P'], ['Verdun', 'P']]],
+  ['57', 'Moselle', 'GES', [['Metz', 'G', 460], ['Thionville', 'V', 520], ['Forbach', 'P']]],
+  ['67', 'Bas-Rhin', 'GES', [['Strasbourg', 'M', 540], ['Haguenau', 'P'], ['Sélestat', 'P']]],
+  ['68', 'Haut-Rhin', 'GES', [['Colmar', 'V'], ['Mulhouse', 'G', 420]]],
+  ['88', 'Vosges', 'GES', [['Épinal', 'P'], ['Saint-Dié-des-Vosges', 'P']]],
+  ['02', 'Aisne', 'HDF', [['Laon', 'P'], ['Saint-Quentin', 'V'], ['Soissons', 'P']]],
+  ['59', 'Nord', 'HDF', [['Lille', 'M', 570], ['Roubaix', 'G', 480], ['Tourcoing', 'G', 480], ['Dunkerque', 'V'], ['Valenciennes', 'V'], ['Douai', 'V']]],
+  ['60', 'Oise', 'HDF', [['Beauvais', 'V'], ['Compiègne', 'V', 520], ['Creil', 'P']]],
+  ['62', 'Pas-de-Calais', 'HDF', [['Arras', 'V'], ['Calais', 'V'], ['Boulogne-sur-Mer', 'V'], ['Lens', 'V'], ['Béthune', 'P']]],
+  ['80', 'Somme', 'HDF', [['Amiens', 'G', 460], ['Abbeville', 'P']]],
+  ['75', 'Paris', 'IDF', [['Paris', 'M', 950]]],
+  ['77', 'Seine-et-Marne', 'IDF', [['Melun', 'V', 640], ['Meaux', 'V', 640], ['Chelles', 'V', 660], ['Champs-sur-Marne', 'V', 680], ['Fontainebleau', 'P', 680]]],
+  ['78', 'Yvelines', 'IDF', [['Versailles', 'G', 760], ['Saint-Germain-en-Laye', 'V', 780], ['Mantes-la-Jolie', 'V', 620], ['Guyancourt', 'V', 680]]],
+  ['91', 'Essonne', 'IDF', [['Évry-Courcouronnes', 'V', 640], ['Massy', 'V', 700], ['Orsay', 'P', 720], ['Palaiseau', 'V', 720]]],
+  ['92', 'Hauts-de-Seine', 'IDF', [['Nanterre', 'G', 780], ['Boulogne-Billancourt', 'G', 850], ['Neuilly-sur-Seine', 'V', 900], ['Sceaux', 'P', 800], ['Courbevoie', 'G', 830]]],
+  ['93', 'Seine-Saint-Denis', 'IDF', [['Bobigny', 'V', 680], ['Saint-Denis', 'G', 700], ['Montreuil', 'G', 760], ['Aubervilliers', 'V', 690], ['Villetaneuse', 'P', 650]]],
+  ['94', 'Val-de-Marne', 'IDF', [['Créteil', 'V', 720], ['Vitry-sur-Seine', 'V', 720], ['Vincennes', 'V', 860], ['Villejuif', 'V', 740], ['Ivry-sur-Seine', 'V', 760], ['Cachan', 'P', 760]]],
+  ['95', "Val-d'Oise", 'IDF', [['Cergy', 'V', 660], ['Argenteuil', 'G', 660], ['Sarcelles', 'V', 640]]],
+  ['14', 'Calvados', 'NOR', [['Caen', 'G', 470], ['Lisieux', 'P'], ['Bayeux', 'P']]],
+  ['27', 'Eure', 'NOR', [['Évreux', 'V'], ['Vernon', 'P']]],
+  ['50', 'Manche', 'NOR', [['Saint-Lô', 'P'], ['Cherbourg-en-Cotentin', 'V']]],
+  ['61', 'Orne', 'NOR', [['Alençon', 'P'], ['Flers', 'P']]],
+  ['76', 'Seine-Maritime', 'NOR', [['Rouen', 'G', 490], ['Le Havre', 'G', 440], ['Dieppe', 'P']]],
+  ['16', 'Charente', 'NAQ', [['Angoulême', 'V'], ['Cognac', 'P']]],
+  ['17', 'Charente-Maritime', 'NAQ', [['La Rochelle', 'V', 540], ['Saintes', 'P'], ['Rochefort', 'P']]],
+  ['19', 'Corrèze', 'NAQ', [['Tulle', 'P'], ['Brive-la-Gaillarde', 'V']]],
+  ['23', 'Creuse', 'NAQ', [['Guéret', 'P']]],
+  ['24', 'Dordogne', 'NAQ', [['Périgueux', 'P'], ['Bergerac', 'P']]],
+  ['33', 'Gironde', 'NAQ', [['Bordeaux', 'M', 600], ['Mérignac', 'V', 580], ['Pessac', 'V', 560], ['Libourne', 'P'], ['Arcachon', 'P', 620]]],
+  ['40', 'Landes', 'NAQ', [['Mont-de-Marsan', 'P'], ['Dax', 'P']]],
+  ['47', 'Lot-et-Garonne', 'NAQ', [['Agen', 'V'], ['Villeneuve-sur-Lot', 'P']]],
+  ['64', 'Pyrénées-Atlantiques', 'NAQ', [['Pau', 'V', 440], ['Bayonne', 'V', 580], ['Biarritz', 'V', 680], ['Anglet', 'V', 600]]],
+  ['79', 'Deux-Sèvres', 'NAQ', [['Niort', 'V'], ['Bressuire', 'P']]],
+  ['86', 'Vienne', 'NAQ', [['Poitiers', 'V', 430], ['Châtellerault', 'P']]],
+  ['87', 'Haute-Vienne', 'NAQ', [['Limoges', 'G', 400], ['Saint-Junien', 'P']]],
+  ['09', 'Ariège', 'OCC', [['Foix', 'P'], ['Pamiers', 'P']]],
+  ['11', 'Aude', 'OCC', [['Carcassonne', 'V'], ['Narbonne', 'V']]],
+  ['12', 'Aveyron', 'OCC', [['Rodez', 'P'], ['Millau', 'P']]],
+  ['30', 'Gard', 'OCC', [['Nîmes', 'G', 460], ['Alès', 'P']]],
+  ['31', 'Haute-Garonne', 'OCC', [['Toulouse', 'M', 540], ['Blagnac', 'V', 540], ['Muret', 'P'], ['Saint-Gaudens', 'P']]],
+  ['32', 'Gers', 'OCC', [['Auch', 'P']]],
+  ['34', 'Hérault', 'OCC', [['Montpellier', 'M', 570], ['Béziers', 'V'], ['Sète', 'V', 520]]],
+  ['46', 'Lot', 'OCC', [['Cahors', 'P'], ['Figeac', 'P']]],
+  ['48', 'Lozère', 'OCC', [['Mende', 'P']]],
+  ['65', 'Hautes-Pyrénées', 'OCC', [['Tarbes', 'V'], ['Lourdes', 'P']]],
+  ['66', 'Pyrénées-Orientales', 'OCC', [['Perpignan', 'G', 430]]],
+  ['81', 'Tarn', 'OCC', [['Albi', 'V'], ['Castres', 'P']]],
+  ['82', 'Tarn-et-Garonne', 'OCC', [['Montauban', 'V']]],
+  ['44', 'Loire-Atlantique', 'PDL', [['Nantes', 'M', 560], ['Saint-Nazaire', 'V', 470], ['Châteaubriant', 'P']]],
+  ['49', 'Maine-et-Loire', 'PDL', [['Angers', 'G', 480], ['Cholet', 'V'], ['Saumur', 'P']]],
+  ['53', 'Mayenne', 'PDL', [['Laval', 'V'], ['Château-Gontier', 'P']]],
+  ['72', 'Sarthe', 'PDL', [['Le Mans', 'G', 420], ['La Flèche', 'P']]],
+  ['85', 'Vendée', 'PDL', [['La Roche-sur-Yon', 'V'], ['Les Sables-d\'Olonne', 'P', 520]]],
+  ['04', 'Alpes-de-Haute-Provence', 'PAC', [['Digne-les-Bains', 'P'], ['Manosque', 'P']]],
+  ['05', 'Hautes-Alpes', 'PAC', [['Gap', 'P'], ['Briançon', 'P']]],
+  ['06', 'Alpes-Maritimes', 'PAC', [['Nice', 'M', 660], ['Cannes', 'G', 680], ['Antibes', 'G', 660], ['Grasse', 'V'], ['Valbonne', 'P', 680]]],
+  ['13', 'Bouches-du-Rhône', 'PAC', [['Marseille', 'M', 560], ['Aix-en-Provence', 'G', 640], ['Arles', 'V'], ['Martigues', 'V'], ['Salon-de-Provence', 'V']]],
+  ['83', 'Var', 'PAC', [['Toulon', 'G', 500], ['Fréjus', 'V', 540], ['Hyères', 'V', 540], ['Draguignan', 'P']]],
+  ['84', 'Vaucluse', 'PAC', [['Avignon', 'V', 460], ['Carpentras', 'P'], ['Orange', 'P']]],
+  ['971', 'Guadeloupe', 'GUA', [['Basse-Terre', 'P', 480], ['Pointe-à-Pitre', 'V', 520], ['Les Abymes', 'V', 500]]],
+  ['972', 'Martinique', 'MTQ', [['Fort-de-France', 'V', 540], ['Schœlcher', 'P', 540], ['Le Lamentin', 'V', 520]]],
+  ['973', 'Guyane', 'GUY', [['Cayenne', 'V', 560], ['Kourou', 'P', 520], ['Saint-Laurent-du-Maroni', 'P', 480]]],
+  ['974', 'La Réunion', 'REU', [['Saint-Denis', 'G', 520], ['Saint-Pierre', 'V', 500], ['Le Tampon', 'V', 460], ['Saint-Paul', 'V', 520]]],
+  ['976', 'Mayotte', 'MAY', [['Mamoudzou', 'V', 520], ['Dembéni', 'P', 450]]]
+].map(d => ({ c: d[0], n: d[1], r: d[2], v: d[3].map(x => ({ n: x[0], t: x[1], l: x[2] || ({ M: 560, G: 480, V: 420, P: 380 })[x[1]] })) }));
+EG.depByCode = c => EG.DEPS.find(d => d.c === c);
+EG.villeInfo = (nom) => {
+  for (const d of EG.DEPS) { const v = d.v.find(x => x.n === nom); if (v) return Object.assign({ dep: d.c, r: d.r }, v); }
+  return { n: nom, t: 'V', l: 420, dep: '75', r: 'IDF' };
+};
+EG.QUARTIERS = [
+  { id: 'centre', n: 'Centre-ville', d: 'Proche des lycées réputés et des transports' },
+  { id: 'resid', n: 'Quartier résidentiel / pavillonnaire', d: 'Cadre calme, lycée de secteur classique' },
+  { id: 'qpv', n: 'Quartier prioritaire (QPV)', d: 'Lycée souvent en éducation prioritaire, dispositifs d\'égalité des chances' },
+  { id: 'rural', n: 'Commune rurale du département', d: 'Lycée loin de chez toi, études supérieures presque toujours ailleurs' }
+];
+// Villes citées par certaines formations mais absentes des listes principales
+EG.VILLES_EXTRA = { Morez: '39', Berck: '62', Talence: '33', Guer: '56', 'Jouy-en-Josas': '78', Douai: '59', 'Le Bourget': '93' };
+(function () {
+  const base = EG.villeInfo;
+  EG.villeInfo = nom => {
+    const dep = EG.VILLES_EXTRA[nom];
+    if (dep) { const d = EG.depByCode(dep); return { n: nom, t: 'P', l: 420, dep, r: d.r }; }
+    return base(nom);
+  };
+})();
