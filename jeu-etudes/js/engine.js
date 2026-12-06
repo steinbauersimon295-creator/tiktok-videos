@@ -42,7 +42,7 @@
     const d = EG.depByCode(o.dep); o.r = d ? d.r : 'IDF';
     const K = EG.KINDS[o.k]; o.dur = o.dur || K.dur; o.niv = o.niv != null ? o.niv : K.niv; o.t = o.t || K.t;
     if (o.k === 'art' && o.dur === 3) o.niv = 3;
-    o.id = o.id || EG.slug(o.k + '-' + o.n + '-' + o.e + '-' + o.v).slice(0, 90);
+    o.id = o.id || EG.slug(o.k + '-' + o.n + '-' + o.e + '-' + o.v);
     return o;
   }
   EG.F = F;

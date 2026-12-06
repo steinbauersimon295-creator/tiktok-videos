@@ -3,42 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Parcours d'études</title>
+<title>Trajectoires : études et carrière</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Caveat:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-<header class="tete">
-  <div class="marque">
-    <h1>Trajectoires<span>du lycée à la retraite, en France</span></h1>
-    <p id="perso"></p>
-    <button class="lien" data-a="demander-reset">Nouvelle partie</button>
-  </div>
+<body data-phase="crea">
+<header class="top">
+  <div class="top-l"><span class="brand">Trajectoires</span><span id="who" class="who"></span></div>
   <div id="stats" class="stats"></div>
+  <div class="top-r"><button class="ghost" data-a="journal">Journal</button><button class="ghost" data-a="demander-reset">Nouvelle partie</button></div>
 </header>
-<div id="confirm" class="confirm" hidden>
-  <p>Effacer cette vie et recommencer ?</p>
-  <button data-a="reset">Oui, recommencer</button><button class="sec" data-a="annuler-reset">Annuler</button>
+<section id="ligne" class="ligne" aria-label="Ta ligne de vie" hidden></section>
+<main id="scene" class="scene"></main>
+<div id="sheet" class="sheet" hidden data-v="reset">
+  <div class="sheet-in">
+    <div class="sv sv-reset"><p>Effacer cette vie et en commencer une autre ?</p><div class="btns"><button data-a="reset">Recommencer</button><button class="sec" data-a="fermer">Annuler</button></div></div>
+    <div class="sv sv-journal"><div class="sh-t"><b>Journal</b><button class="x" data-a="fermer" aria-label="Fermer">×</button></div><ul id="journal"></ul></div>
+  </div>
 </div>
-<div class="corps">
-  <nav id="route" class="route" aria-label="Ta trajectoire"></nav>
-  <main>
-    <section id="scene"></section>
-    <details class="journal"><summary>Journal de bord</summary><ul id="journal"></ul></details>
-    <p class="pied"><span id="nbf">…</span> formations réelles, 190 métiers. Taux d'accès, salaires et bourses sont des ordres de grandeur (données 2025-2026 arrondies), pas des chiffres officiels.</p>
-  </main>
-</div>
+<footer class="pied"><span id="nbf">…</span> formations réelles en France et à l'étranger. Taux d'accès, salaires et probabilités sont des ordres de grandeur, pas des chiffres officiels.</footer>
 <script src="data/geo.js"></script>
+<script src="data/territoires_deps.js"></script>
+<script src="data/territoires.js"></script>
 <script src="data/lycee.js"></script>
 <script src="data/etablissements.js"></script>
 <script src="data/ecoles.js"></script>
 <script src="data/metiers.js"></script>
 <script src="data/evenements.js"></script>
+<script src="data/etranger.js"></script>
+<script src="data/talents.js"></script>
 <script src="js/engine.js"></script>
 <script src="js/suite.js"></script>
 <script src="js/flux.js"></script>
+<script src="js/monde.js"></script>
 <script src="js/ui.js"></script>
 </body>
 </html>

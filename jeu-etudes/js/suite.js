@@ -64,6 +64,12 @@
     if (memeDep) o.push({ id: 'parents', n: 'Rester chez mes parents', loyer: 0, apl: 0, d: vi.n === h.v ? 'Le plus économique' : 'Trajets quotidiens fatigants' });
     if (f.k === 'cpge' && f.internat) o.push({ id: 'internat', n: "Internat du lycée", loyer: 190, apl: 0, d: 'Repas compris, ambiance studieuse' });
     if (f.paie) o.push({ id: 'fonction', n: "Logement de l'école", loyer: 250, apl: 0, d: 'Proposé aux élèves rémunérés' });
+    if (vi.r === 'ETR') {
+      o.push({ id: 'crous', n: 'Résidence universitaire du campus', loyer: Math.round(vi.l * 0.85), apl: 0, d: 'Pratique pour démarrer' });
+      o.push({ id: 'coloc', n: 'Colocation', loyer: Math.round(vi.l * 0.68), apl: 0, d: 'Moins cher, vie sociale' });
+      o.push({ id: 'studio', n: 'Studio', loyer: vi.l, apl: 0, d: 'Loyer moyen à ' + vi.n });
+      return o;
+    }
     const crous = vi.n === 'Paris' ? 460 : vi.t === 'M' ? 360 : 300;
     o.push({ id: 'crous', n: 'Résidence universitaire CROUS', loyer: crous, apl: 110, d: S.perso.ech >= 0 ? 'Prioritaire (boursier) : bonnes chances' : 'Non boursier : peu de places' });
     o.push({ id: 'coloc', n: 'Colocation', loyer: Math.round(vi.l * 0.72), apl: 100, d: 'Moins cher, vie sociale' });
@@ -85,13 +91,15 @@
     const parents = sel.logement === 'parents';
     const aide = Math.round(S.perso.aide * (parents ? 0.35 : 1)) * 12; if (aide) rev.push(['Aide de ta famille', aide]);
     const paid = f.paie || 0;
-    if (S.perso.ech >= 0 && !paid && f.k !== 'conc' && f.k !== 'internat') rev.push(['Bourse CROUS (' + EG.echLabel(S.perso.ech) + ')', EG.BOURSE[S.perso.ech]]);
+    const P = f.r === 'ETR' ? EG.PAYS[f.pays] : null;
+    if (S.perso.ech >= 0 && !paid && f.k !== 'conc' && f.k !== 'internat' && (!P || P.ue)) rev.push(['Bourse CROUS (' + EG.echLabel(S.perso.ech) + ')', EG.BOURSE[S.perso.ech]]);
     if (sel.job && !sel.altOK) rev.push(['Job étudiant', Math.round(sel.job * 4.5 * 4.33 * EG.SMIC_H * 10)]);
     if (sel.altOK) rev.push(["Salaire d'alternant(e)", (f.niv >= 5 || S.cur.an >= 4 ? 1350 : 1050) * 12]);
     if (paid) rev.push([f.k === 'internat' ? "Salaire d'interne (avec gardes)" : f.k === 'conc' && f.tags.includes('docteur') ? 'Contrat doctoral' : 'Rémunération (élève fonctionnaire / solde)', paid * 12]);
     if (lg.apl && !paid) rev.push(['Aide au logement (APL)', lg.apl * 12]);
     if (lg.loyer) dep.push(['Loyer — ' + lg.n.toLowerCase(), lg.loyer * 12]);
-    dep.push(['Alimentation, téléphone, vie courante', (parents ? 120 : lg.id === 'internat' ? 130 : 290) * 12]);
+    dep.push(['Alimentation, téléphone, vie courante', (P ? Math.round(P.vie * 0.36) : parents ? 120 : lg.id === 'internat' ? 130 : 290) * 12]);
+    if (P) dep.push(['Voyages et assurance santé', P.ue ? 700 : 2200]);
     dep.push(['Transports', (parents && vi.n !== h.v ? 75 : 30) * 12]);
     const fr = sel.altOK ? 0 : EG.fraisFormation(S, f); if (fr) dep.push(['Frais de scolarité', fr]);
     if (!paid && S.perso.ech < 0 && !sel.altOK) dep.push(['CVEC (contribution vie étudiante)', 105]);
@@ -219,6 +227,11 @@
       case 'iep': add('Diplôme de ' + (f.e.startsWith('Sciences Po —') ? 'Sciences Po' : f.e) + (maj ? ' — ' + maj : ''), 5, [...tags, 'politique', 'iep']); break;
       case 'conc': { const cc = EG.CONCOURS.find(x => x.id === f.conc); add(cc ? cc.n.replace(/^Concours (de |d')?/, 'Lauréat : ') : f.n, Math.max(EG.nivMax(S), f.niv), tags); break; }
       case 'ifsi': add('Diplôme d\'État d\'infirmier', 3, tags); break;
+      case 'etr': case 'ncaa': add('Bachelor — ' + f.n.replace(/ —.*$/, '') + ' (' + f.e + ')', 3, tags); break;
+      case 'etrm': add('Master — ' + f.n + ' (' + f.e + ')', 5, tags); break;
+      case 'etrmed': add('Diplôme de médecin (Union européenne) — ' + f.e, 8, tags); break;
+      case 'etrsante': add(f.n.split(' —')[0].split(' (')[0] + ' — diplôme européen (' + f.e + ')', f.niv, tags); break;
+      case 'etrart': add(f.n.split(' (')[0] + ' — ' + f.e, f.niv, tags); break;
       default: add((dn || f.t) + ' — ' + f.n.replace(/^(Licence|BUT|BTSA?|Master|Bachelor) /, ''), f.niv, tags);
     }
     S.phase = 'sortie'; S.sortie = EG.genSorties(S);
@@ -540,7 +553,7 @@
     if (act === 'reprise') { S.age--; S.annee--; S.phase = 'sortie'; S.sortie = EG.genSorties(S, true); return { redirect: true }; }
     if (act === 'cpf' && opt) { S.flags.cpf = [...new Set([...(S.flags.cpf || []), opt])]; if (opt === 'permis') S.flags.permis = 1; if (opt === 'management') S.flags.management = 1; if (opt === 'anglais_c1') S.st.ang = cl(S.st.ang + 20, 0, 100); res.lignes.push('Formation suivie : ' + (EG.CPF.find(c => c[0] === opt) || [0, opt])[1] + '.'); }
     let brut = 0;
-    if (j) {
+    if (j && !j.talent) {
       const m = EG.metier(j.id);
       if (act === 'fond') { j.perf = cl(j.perf + 12, 0, 100); S.st.nrj = cl(S.st.nrj - 14, 0, 100); }
       else if (act === 'normal' || act === 'cpf') { j.perf = cl(j.perf + 2, 0, 100); S.st.nrj = cl(S.st.nrj + 10, 0, 100); }
@@ -573,7 +586,7 @@
       if (act === 'demission') { EG.quitterEmploi(S, 'demission'); S.st.mot = cl(S.st.mot + 3, 0, 100); }
     }
     // Événement de l'année
-    if (S.job && R.ch(0.33)) {
+    if (S.job && !S.job.talent && R.ch(0.33)) {
       const pool = EG.EVENTS_PRO.filter(e => { try { return e.c(S); } catch (x) { return false; } });
       const e = pool.length ? R.pick(pool) : null;
       if (e && R.ch(Math.min(1, e.p || 1))) {
@@ -585,6 +598,7 @@
         if (x.f_chasseur) S.flags.chasseur = 1; if (x.f_management) S.flags.management = 1;
       }
     }
+    if (S.job && S.job.talent) EG.talentAnneePro(S, act, res);
     // Revenus
     const jj = S.job;
     let net = 0;
@@ -594,11 +608,12 @@
       if (jj.id === 'infirmier') S.carr.infXp = (S.carr.infXp || 0) + 1;
       if (jj.id === 'entrepreneur') {
         const r = R.r() + S.st.res / 400 + (S.flags.startup ? 0.08 : 0);
-        if (r < 0.14 && jj.anc >= 2) { res.lignes.push('Ta start-up dépose le bilan.'); S.dette += 10000; S.carr.dernierSal = 30000; S.job = null; }
+        if (false) { res.lignes.push('Ta start-up dépose le bilan.'); S.dette += 10000; S.carr.dernierSal = 30000; S.job = null; }
         else if (r > 0.7) { jj.mult = Math.min(3, jj.mult * 1.45); res.lignes.push('Ton entreprise décolle : chiffre d\'affaires en forte hausse.'); }
         else jj.mult = Math.min(3, jj.mult * 1.08);
       }
-      if (S.job) {
+      if (S.job && jj.talent) { brut = jj.sal; net = brut * 0.72; }
+      else if (S.job) {
         let cible = EG.cibleSal(m, jj.anc) * jj.mult;
         if (jj.st === 'lib' || jj.st === 'ind') jj.sal = Math.round(cible * (0.9 + R.r() * 0.2));
         else if (jj.gel) { jj.gel = 0; }
@@ -613,10 +628,10 @@
       res.lignes.push(S.carr.dernierSal && S.carr.chomage <= 3 ? 'Allocation chômage (ARE).' : 'Revenu de solidarité active (RSA).');
       S.st.mot = cl(S.st.mot - 6, 0, 100);
     } else S.carr.chomage = 0;
-    const imp = EG.impot(net);
+    const imp = Math.round(EG.impot(net) * (S.job && S.job.pays ? EG.PAYS[S.job.pays].imp : 1));
     const ville = S.job ? S.job.v : EG.home(S).v, vi = EG.villeInfo(ville);
-    const loyer = Math.round(vi.l * (S.age >= 30 ? 1.7 : 1.35)) * 12;
-    const vie = 1050 * 12;
+    const nm = net / 12, loyer = Math.round(Math.min(vi.l * (S.age >= 30 ? 1.7 : 1.35), Math.max(vi.l * 0.8, nm * 0.3))) * 12;
+    const vie = Math.round(cl(450 + nm * 0.22, 620, 1500)) * 12;
     let dispo = net - imp - loyer - vie;
     const train = Math.max(0, dispo) * 0.35;
     let remb = 0;
