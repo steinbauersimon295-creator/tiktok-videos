@@ -208,18 +208,19 @@
   }
   function vParcoursup() {
     const ps = S.ps, h = EG.home(S), F = U.ps, ly = S.ly, q = F.q.trim().toLowerCase();
-    const inTab = f => F.tab === 'etr' ? f.r === 'ETR' : F.tab === 'local' ? f.r === h.r : f.r !== 'ETR';
+    const ou = F.ou || '';
+    const inTab = f => F.tab === 'etr' ? f.r === 'ETR' && (!ou || f.pays === ou) : F.tab === 'local' ? f.r === h.r : f.r !== 'ETR' && (!ou || f.r === ou);
     let list = EG.CAT.filter(f => inTab(f) && (!F.dom || domaine(f) === F.dom) && (!q || (f.n + ' ' + f.e + ' ' + f.v + ' ' + (f.pays ? EG.PAYS[f.pays].n : '')).toLowerCase().includes(q)));
     const CH = { ok: 6, ok2: 5, mid: 4, low: 2, bad: 0 };
     list = list.map(f => [f, EG.fit(S, f.p) * 3 + (CH[EG.chanceLabel(S, f)[1]] || 0) * 1.5 + f.pres / 15 + (f.dep === h.dep ? 4 : 0)]).sort((a, b) => b[1] - a[1]);
     if (!q) { const vu = {}, ve = {}; list.forEach(x => { const n = x[0].n, e = x[0].e; vu[n] = (vu[n] || 0) + 1; ve[e] = (ve[e] || 0) + 1; x[1] -= (vu[n] - 1) * 2.2 + (ve[e] - 1) * 1.2; }); list.sort((a, b) => b[1] - a[1]); }
     list = list.map(x => x[0]);
     const vx = ps.voeux.map(id => EG.CATI[id]).filter(Boolean);
-    const tabs = [['local', 'Près de chez toi'], ['france', 'Toute la France'], ['etr', 'À l\'étranger']];
+    const tabs = [['local', 'Près de chez toi'], ['france', 'Partout en France'], ['etr', 'À l\'étranger']];
     return `<section class="ps"><div class="ps-h"><h1>${ps.reorient ? 'Nouveaux vœux' : 'Tes vœux'}</h1><p class="desc">Moyennes : première <b>${nf(ly.notes.premiere || 10)}</b>, terminale <b>${nf(ly.notes.terminale || 10)}</b>. Jusqu'à 10 vœux, sans classement.</p></div>
       <div class="tabs">${tabs.map(t => `<button class="tab ${F.tab === t[0] ? 'on' : ''}" data-a="pstab" data-c="${t[0]}">${t[1]}</button>`).join('')}</div>
       ${F.tab === 'etr' ? '<p class="mini">Candidatures hors plateforme (UCAS, Common App, dossiers directs). Frais élevés hors Union européenne ; certaines universités américaines financent les familles modestes.</p>' : ''}
-      <div class="filtre"><input type="search" id="psq" placeholder="Formation, ville, pays…" value="${esc(F.q)}" data-c="psq"><select data-c="psdom" aria-label="Domaine">${DOMS.map(d => `<option value="${d[0]}" ${F.dom === d[0] ? 'selected' : ''}>${d[1]}</option>`).join('')}</select></div>
+      <div class="filtre">${F.tab === 'local' ? '' : `<select data-c="psou" aria-label="Où">${F.tab === 'etr' ? `<option value="">Tous les pays</option>${Object.entries(EG.PAYS).filter(([k]) => EG.CAT.some(f => f.pays === k)).sort((a, b) => a[1].n.localeCompare(b[1].n)).map(([k, P]) => `<option value="${k}" ${ou === k ? 'selected' : ''}>${esc(P.n)}</option>`).join('')}` : `<option value="">Toutes les régions</option>${EG.REGIONS.map(r => `<option value="${r.id}" ${ou === r.id ? 'selected' : ''}>${esc(r.n)}</option>`).join('')}`}</select>`}<input type="search" id="psq" placeholder="Formation, école, ville…" value="${esc(F.q)}" data-c="psq"><select data-c="psdom" aria-label="Domaine">${DOMS.map(d => `<option value="${d[0]}" ${F.dom === d[0] ? 'selected' : ''}>${d[1]}</option>`).join('')}</select></div>
       <p class="compte">${list.length.toLocaleString('fr-FR')} formations, les plus adaptées en premier</p>
       <div class="fgrid">${list.slice(0, F.n).map(f => fcard(f, ps.voeux.includes(f.id))).join('') || '<p class="vide">Aucune formation ici. Élargis la recherche.</p>'}</div>
       ${list.length > F.n ? `<button class="sec plus" data-a="psplus">Voir plus</button>` : ''}
@@ -268,7 +269,7 @@
         ${EG.peutAlternance(S) ? `<label class="sw"><input type="checkbox" data-c="alt" ${U.y.alt ? 'checked' : ''}><span>Alternance</span><small>Salaire et frais payés, si tu trouves une entreprise</small></label>` : ''}</div>
       <div class="budget"><div class="solde"><span>Budget de l'année</span><b class="${b.solde < 0 ? 'neg' : 'plus'}">${b.solde >= 0 ? '+' : ''}${EG.eur(b.solde)}</b></div>
         <label class="sw"><input type="checkbox" data-c="autopret" ${U.y.autoPret ? 'checked' : ''}><span>Emprunter si besoin</span><small>${pret ? 'Prêt prévu : ' + EG.eur(pret) : 'Pas besoin cette année'}</small></label>
-        <details><summary>Détail</summary><div class="scroll"><table class="tab"><tbody>${b.rev.map(r => `<tr><td>${esc(r[0])}</td><td class="num plus">+${EG.eur(r[1])}</td></tr>`).join('')}${b.dep.map(r => `<tr><td>${esc(r[0])}</td><td class="num">−${EG.eur(r[1])}</td></tr>`).join('')}</tbody></table></div></details></div>
+        <details><summary>Détail</summary><div class="scroll"><table class="tbl"><tbody>${b.rev.map(r => `<tr><td>${esc(r[0])}</td><td class="num plus">+${EG.eur(r[1])}</td></tr>`).join('')}${b.dep.map(r => `<tr><td>${esc(r[0])}</td><td class="num">−${EG.eur(r[1])}</td></tr>`).join('')}</tbody></table></div></details></div>
       <button class="go" data-a="annee-sup" ${pr ? '' : 'disabled'}>${S.ev && !S.ev.choisi ? 'Réponds d\'abord à la situation' : ch && U.y.choix == null ? 'Fais ton choix' : reste() ? 'Répartis tout ton temps' : 'Vivre cette année'}</button></section>`;
   }
   function vBilanSup() {
@@ -302,14 +303,16 @@
     const groups = so.groups.filter(g => g.t !== 'Autres choix' && g.items.length);
     if (!U.grp || !groups.find(g => g.t === U.grp)) U.grp = groups.length ? groups[0].t : null;
     const g = groups.find(x => x.t === U.grp), q = U.q.trim().toLowerCase();
-    let its = g ? g.items.filter(it => !q || (it.label + ' ' + it.sous).toLowerCase().includes(q)) : [];
+    const h = EG.home(S), ou = U.ou || '';
+    const okOu = it => !ou || !it.f || (ou === 'reg' ? it.f.r === h.r : it.f.r === ou);
+    let its = g ? g.items.filter(it => okOu(it) && (!q || (it.label + ' ' + it.sous).toLowerCase().includes(q))) : [];
     const sc = it => it.chance * 0.7 + (it.f ? it.f.pres / 140 : 0);
     its = its.slice().sort((a, b) => (U.sel.has(b.id) - U.sel.has(a.id)) || sc(b) - sc(a));
     const last = S.dipl[S.dipl.length - 1];
     return `<section class="carte-p sortie"><h1>${esc(so.titre)}</h1><p class="desc">${last ? 'Dernier diplôme : <b>' + esc(last.n) + '</b>. ' : ''}${groups.length ? 'Coche jusqu\'à 12 candidatures, ou choisis une autre voie.' : ''}</p>
       ${autresHtml}
       ${groups.length ? `<div class="tabs scroll">${groups.map(x => `<button class="tab ${x.t === U.grp ? 'on' : ''}" data-a="grp" data-c="${esc(x.t)}">${esc(x.t.replace(/ \(.*\)$/, ''))} <small>${x.items.length}</small></button>`).join('')}</div>
-      <div class="filtre"><input type="search" id="sq" placeholder="Filtrer…" value="${esc(U.q)}" data-c="sq"></div>
+      <div class="filtre"><select data-c="sou" aria-label="Où"><option value="">Partout</option><option value="reg" ${ou === 'reg' ? 'selected' : ''}>Dans ma région</option>${g && g.items.some(it => it.f && it.f.r === 'ETR') ? `<option value="ETR" ${ou === 'ETR' ? 'selected' : ''}>À l'étranger</option>` : ''}${EG.REGIONS.filter(r => g && g.items.some(it => it.f && it.f.r === r.id)).map(r => `<option value="${r.id}" ${ou === r.id ? 'selected' : ''}>${esc(r.n)}</option>`).join('')}</select><input type="search" id="sq" placeholder="Filtrer…" value="${esc(U.q)}" data-c="sq"></div>
       <div class="liste">${its.slice(0, U.n).map(it => `<label class="item cand ${U.sel.has(it.id) ? 'on' : ''}"><input type="checkbox" data-c="cand" value="${esc(it.id)}" ${U.sel.has(it.id) ? 'checked' : ''} ${!U.sel.has(it.id) && U.sel.size >= 12 ? 'disabled' : ''}><span><span class="it-t"><b>${esc(it.label)}</b>${pill(Math.round(it.chance * 100) + ' %', chanceCls(it.chance))}</span><span class="fc-e">${esc(it.sous)}</span></span></label>`).join('')}</div>
       ${its.length > U.n ? '<button class="sec plus" data-a="splus">Voir plus</button>' : ''}
       <div class="barre"><span class="cpt"><b>${U.sel.size}</b>/12</span><button class="go" data-a="envoyer" ${U.sel.size ? '' : 'disabled'}>Envoyer mes candidatures</button></div>` : ''}</section>`;
@@ -325,8 +328,13 @@
   }
 
   // ---------- Emploi ----------
+  function villesJob() {
+    const h = EG.home(S), fr = [...new Set([EG.depByCode(h.dep).v[0].n, S.lastF && S.lastF.r !== 'ETR' ? S.lastF.v : null, 'Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Nantes', 'Lille', 'Rennes', 'Strasbourg', 'Montpellier', 'Nice', 'Grenoble', 'Rouen', 'Tours', 'Dijon', 'Clermont-Ferrand', 'Brest', 'Ajaccio'].filter(Boolean))];
+    const etr = ['Bruxelles', 'Genève', 'Lausanne', 'Zurich', 'Luxembourg', 'Monaco', 'Londres', 'Dublin', 'Berlin', 'Munich', 'Amsterdam', 'Madrid', 'Barcelone', 'Lisbonne', 'Milan', 'Stockholm', 'Montréal', 'Québec', 'Toronto', 'New York', 'San Francisco', 'Los Angeles', 'Miami', 'Dubaï', 'Singapour', 'Hong Kong', 'Tokyo', 'Shanghai', 'Sydney', 'Casablanca', 'Dakar'];
+    return { fr, etr };
+  }
   function vEmploi() {
-    if (!S.offres) { S.offres = EG.genOffres(S); U.selJob = new Set(); save(); }
+    if (!S.offres) { S.offres = EG.genOffres(S); U.selJob = new Set(); U.jobVille = ''; save(); }
     if (S.candEmploi) {
       const ok = S.candEmploi.filter(o => o.ok);
       return `<section class="carte-p"><h1>Réponses</h1>${ok.length ? `<div class="liste">${ok.map(o => `<div class="item res ok"><div class="it-t"><b>${esc(o.m.n)}</b>${pill(big(o.sal) + ' brut/an', 'ok')}</div><span class="fc-e">${esc(o.emp)} · ${esc(o.v)}${o.etr ? ', ' + esc(o.etr) : ''} · ≈ ${EG.eur(o.sal * EG.NET[o.m.st] / 12)} net/mois</span><div class="btns"><button data-a="job-ok" data-id="${esc(o.id)}">Accepter</button></div></div>`).join('')}</div>` : '<p class="desc">Personne n\'a dit oui. Développe ton réseau, ou reprends une formation.</p>'}
@@ -338,7 +346,7 @@
     const nEtr = S.offres.filter(o => o.etr).length;
     return `<section class="carte-p"><h1>Trouver un emploi</h1><p class="desc">${S.offres.length} offres ouvertes avec ton profil (${esc(EG.NIV_LABEL[EG.nivMax(S)])}). Six candidatures au plus.</p>
       <div class="tabs"><button class="tab ${U.jobTab === 'tout' ? 'on' : ''}" data-a="jtab" data-c="tout">Tout</button><button class="tab ${U.jobTab === 'local' ? 'on' : ''}" data-a="jtab" data-c="local">Dans ma région</button>${nEtr ? `<button class="tab ${U.jobTab === 'etr' ? 'on' : ''}" data-a="jtab" data-c="etr">À l'étranger <small>${nEtr}</small></button>` : ''}</div>
-      <div class="filtre"><input type="search" id="jf" placeholder="Filtrer les métiers…" value="${esc(U.jf || '')}" data-c="jf"></div>
+      <div class="filtre"><select data-c="jville" aria-label="Où chercher"><option value="">Près de chez moi et grandes villes</option><optgroup label="France">${villesJob().fr.map(v => `<option ${U.jobVille === v ? 'selected' : ''}>${esc(v)}</option>`).join('')}</optgroup><optgroup label="Étranger">${villesJob().etr.map(v => `<option ${U.jobVille === v ? 'selected' : ''}>${esc(v)}</option>`).join('')}</optgroup></select><input type="search" id="jf" placeholder="Filtrer les métiers…" value="${esc(U.jf || '')}" data-c="jf"></div>
       <div class="liste">${list.map(o => `<label class="item cand ${U.selJob.has(o.id) ? 'on' : ''}"><input type="checkbox" data-c="job" value="${esc(o.id)}" ${U.selJob.has(o.id) ? 'checked' : ''} ${!U.selJob.has(o.id) && U.selJob.size >= 6 ? 'disabled' : ''}><span><span class="it-t"><b>${esc(o.m.n)}</b>${pill(Math.round(o.chance * 100) + ' %', chanceCls(o.chance))}</span><span class="fc-e"><b>${big(o.sal)}</b> brut/an · ${esc(o.v)}${o.etr ? ', ' + esc(o.etr) : ''} · ${esc(o.m.sec)}${o.local ? ' · point fort de ta région' : ''}</span></span></label>`).join('') || '<p class="vide">Rien ici.</p>'}</div>
       <div class="barre"><span class="cpt"><b>${U.selJob.size}</b>/6</span><button class="go" data-a="postuler" ${U.selJob.size ? '' : 'disabled'}>Postuler</button></div></section>`;
   }
@@ -380,7 +388,7 @@
     return `<section class="carte-p bilan"><small>${b.n > 1 ? 'Cinq années passent' : 'Bilan de l\'année'} · ${S.age} ans</small>
       ${b.lignes.length ? `<ul class="lignes">${b.lignes.slice(-8).map(l => `<li>${esc(l)}</li>`).join('')}</ul>` : '<p class="desc">' + (b.n > 1 ? 'Cinq années sans histoire.' : 'Une année sans histoire.') + '</p>'}
       <div class="kpi3"><div><b>${big(f.net || 0)}</b><span>revenu net</span></div><div><b class="${f.epargne < 0 ? 'neg' : 'plus'}">${big(f.epargne || 0)}</b><span>épargné</span></div><div><b>${f.sat || 0}/100</b><span>satisfaction</span></div></div>
-      <details><summary>Détail du budget</summary><div class="scroll"><table class="tab"><tbody><tr><td>Impôt</td><td class="num">−${EG.eur(f.imp || 0)}</td></tr><tr><td>Loyer</td><td class="num">−${EG.eur(f.loyer || 0)}</td></tr><tr><td>Vie courante</td><td class="num">−${EG.eur(f.vie || 0)}</td></tr><tr><td>Loisirs</td><td class="num">−${EG.eur(f.train || 0)}</td></tr>${f.remb ? `<tr><td>Remboursements</td><td class="num">−${EG.eur(f.remb)}</td></tr>` : ''}</tbody></table></div></details>
+      <details><summary>Détail du budget</summary><div class="scroll"><table class="tbl"><tbody><tr><td>Impôt</td><td class="num">−${EG.eur(f.imp || 0)}</td></tr><tr><td>Loyer</td><td class="num">−${EG.eur(f.loyer || 0)}</td></tr><tr><td>Vie courante</td><td class="num">−${EG.eur(f.vie || 0)}</td></tr><tr><td>Loisirs</td><td class="num">−${EG.eur(f.train || 0)}</td></tr>${f.remb ? `<tr><td>Remboursements</td><td class="num">−${EG.eur(f.remb)}</td></tr>` : ''}</tbody></table></div></details>
       <button class="go" data-a="${S.phase === 'fin' ? 'vers-fin' : 'car-suite'}">${S.phase === 'fin' ? 'Voir le bilan de ta vie' : b.finTalent ? 'Préparer l\'après' : 'Continuer'}</button></section>`;
   }
   function vFin() {
@@ -442,7 +450,7 @@
       }
       case 'orient-techno': EG.orienter(S, 'techno', d.s); return go();
       case 'terminale': EG.choisirTerminale(S, U.spesT.slice(), U.opts.filter(o => { const x = EG.OPTIONS_TLE.find(y => y.id === o); return (!x.need || U.spesT.includes('maths')) && (!x.noneed || !U.spesT.includes('maths')); })); return go();
-      case 'pstab': U.ps.tab = d.c; U.ps.n = 12; return render(true);
+      case 'pstab': U.ps.tab = d.c; U.ps.n = 12; U.ps.ou = ''; return render(true);
       case 'psplus': U.ps.n += 12; return render(true);
       case 'voeu': if (S.ps.voeux.length < 10 && !S.ps.voeux.includes(d.id)) S.ps.voeux.push(d.id); return go(true);
       case 'unvoeu': S.ps.voeux = S.ps.voeux.filter(x => x !== d.id); return go(true);
@@ -461,7 +469,7 @@
       }
       case 'suite-sup': U.bilan = null; U.yKey = ''; return go();
       case 'tenter-sante': U.bilan = null; S.sortie = EG.resultatsSante(S, 'las'); S.phase = 'sortie'; return go();
-      case 'vers-sortie': U.bilan = null; U.sel = new Set(); U.grp = null; U.q = ''; U.n = 10; if (!S.sortie) S.sortie = EG.genSorties(S); return go();
+      case 'vers-sortie': U.bilan = null; U.sel = new Set(); U.grp = null; U.ou = ''; U.q = ''; U.n = 10; if (!S.sortie) S.sortie = EG.genSorties(S); return go();
       case 'redoubler': U.bilan = null; U.yKey = ''; EG.redoubler(S); return go();
       case 'abandon': U.bilan = null; U.sel = new Set(); U.grp = null; EG.abandon(S); return go();
       case 'sortie-auto': { const it = S.sortie.groups.find(x => x.t === d.g).items[+d.i]; U.yKey = ''; U.sel = new Set(); U.grp = null; U.car.act = null; EG.choisirSortie(S, it); return go(); }
@@ -506,15 +514,18 @@
       case 'bacpro': U.bacpro = v; return;
       case 'act': U.y.pts.act = v; U.y.preset = 'perso'; return render(true);
       case 'psq': U.ps.q = v; U.ps.n = 12; return render(true);
+      case 'psou': U.ps.ou = v; U.ps.n = 12; return render(true);
       case 'psdom': U.ps.dom = v; U.ps.n = 12; return render(true);
       case 'logement': U.y.logement = v; return render(true);
       case 'alt': U.y.alt = el.checked; if (el.checked) { U.y.pts.repos += U.y.pts.job; U.y.pts.job = 0; } return render(true);
       case 'autopret': U.y.autoPret = el.checked; return render(true);
       case 'cand': if (el.checked) { if (U.sel.size < 12) U.sel.add(el.value); } else U.sel.delete(el.value); return render(true);
       case 'sq': U.q = v; U.n = 10; return render(true);
+      case 'sou': U.ou = v; U.n = 10; return render(true);
       case 'chu': U.chu = v; return render(true);
       case 'job': if (el.checked) { if (U.selJob.size < 6) U.selJob.add(el.value); } else U.selJob.delete(el.value); return render(true);
       case 'jf': U.jf = v; return render(true);
+      case 'jville': U.jobVille = v; S.offres = EG.genOffres(S, v || null); U.selJob = new Set(); U.jobTab = 'tout'; return go(true);
       case 'caract': U.car.act = v; U.car.opt = ''; return render(true);
       case 'caropt': U.car.opt = v; return render(true);
     }

@@ -257,9 +257,9 @@ details[open] > summary::before { transform: rotate(45deg); }
 .solde span { font: 700 14px var(--h); color: var(--ink2); }
 .solde b { font: 800 26px var(--h); letter-spacing: -0.02em; }
 .scroll { overflow-x: auto; }
-.tab { width: 100%; border-collapse: collapse; font-size: 14px; }
-.tab td { padding: 6px 0; border-bottom: 1px solid var(--line); }
-.tab .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 12px; }
+.tbl { width: 100%; border-collapse: collapse; font-size: 14px; }
+.tbl td { padding: 6px 0; border-bottom: 1px solid var(--line); }
+.tbl .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; padding-left: 12px; }
 
 /* ---------- Bilans ---------- */
 .bilan { text-align: center; }
@@ -414,6 +414,8 @@ details[open] > summary::before { transform: rotate(45deg); }
   .kpi4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .kpi3 b { font-size: 17px; }
   .filtre { flex-direction: column; }
+  .tabs { width: 100%; }
+  .tabs .tab { flex: 1 0 auto; padding: 8px 10px; font-size: 13px; }
   .pasg { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pas { padding: 12px; }
   .nav2 .sec { padding: 10px 16px; }

@@ -62,7 +62,7 @@ EG.ECOLES_PB = [
   ['ISA BTP', '64', 'Anglet', 'inge5', "École d'ingénieurs publique (BTP)", 45, 618, 58, 'tech', ['ingenieur', 'btp', 'genie_civil']],
   ['ENIB — École nationale d\'ingénieurs de Brest', '29', 'Brest', 'inge5', "École d'ingénieurs publique", 35, 618, 62, 'scidur', ['ingenieur']],
   ['ENIT — École nationale d\'ingénieurs de Tarbes', '65', 'Tarbes', 'inge5', "École d'ingénieurs publique (INP Toulouse)", 40, 618, 60, 'scidur', ['ingenieur']],
-  ['ESIROI', '974', 'Saint-Denis', 'inge5', "École d'ingénieurs publique (La Réunion)", 50, 618, 52, 'scidur', ['ingenieur']],
+  ['ESIROI', '974', 'Saint-Denis (La Réunion)', 'inge5', "École d'ingénieurs publique (La Réunion)", 50, 618, 52, 'scidur', ['ingenieur']],
   // Commerce post-bac
   ['ESSEC Global BBA', '95', 'Cergy', 'bba', 'Bachelor de grande école de commerce (concours Sésame), 4 ans', 18, 17500, 86, 'commerce', ['commerce', 'gestion'], 4],
   ['EDHEC International BBA', '59', 'Lille', 'bba', 'Bachelor de grande école de commerce, 4 ans', 30, 15800, 80, 'commerce', ['commerce', 'gestion'], 4],
@@ -159,7 +159,7 @@ EG.ECOLES_PB = [
 // DN MADE (lycées publics d'arts appliqués) dans les grandes villes
 EG.DNMADE_VILLES = ['Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Strasbourg', 'Rennes', 'Montpellier', 'Nice', 'Grenoble', 'Rouen', 'Nancy', 'Clermont-Ferrand', 'Dijon', 'Limoges', 'Poitiers', 'Tours', 'Saint-Étienne', 'Roubaix', 'Saint-Denis'];
 // CHU (pour IFSI, PASS, internat)
-EG.CHU = ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Nice', 'Grenoble', 'Clermont-Ferrand', 'Dijon', 'Besançon', 'Nancy', 'Reims', 'Rouen', 'Caen', 'Brest', 'Tours', 'Poitiers', 'Limoges', 'Angers', 'Amiens', 'Saint-Étienne', 'Nîmes', 'Orléans', 'Pointe-à-Pitre', 'Fort-de-France', 'Saint-Denis|974'];
+EG.CHU = ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Nice', 'Grenoble', 'Clermont-Ferrand', 'Dijon', 'Besançon', 'Nancy', 'Reims', 'Rouen', 'Caen', 'Brest', 'Tours', 'Poitiers', 'Limoges', 'Angers', 'Amiens', 'Saint-Étienne', 'Nîmes', 'Orléans', 'Pointe-à-Pitre', 'Fort-de-France', 'Saint-Denis (La Réunion)'];
 // Formations paramédicales sur Parcoursup : [nom, durée, taux, villes, tags]
 EG.PARAMED = [
   ['Orthophonie (certificat de capacité)', 5, 8, ['Paris', 'Lyon', 'Lille', 'Bordeaux', 'Toulouse', 'Marseille', 'Montpellier', 'Nantes', 'Nice', 'Strasbourg', 'Nancy', 'Tours', 'Poitiers', 'Limoges', 'Rouen', 'Caen', 'Amiens', 'Besançon', 'Clermont-Ferrand', 'Rennes'], ['orthophonie', 'paramedical']],
@@ -169,9 +169,9 @@ EG.PARAMED = [
   ['Pédicurie-podologie (diplôme d\'État)', 3, 50, ['Paris', 'Lille', 'Marseille', 'Toulouse', 'Rennes', 'Bordeaux', 'Lyon', 'Nantes'], ['podologie', 'paramedical']],
   ['Audioprothésiste (diplôme d\'État)', 3, 10, ['Paris', 'Lyon', 'Nancy', 'Montpellier', 'Fougères', 'Bordeaux'], ['audio', 'paramedical']],
   ['Orthoptie (certificat de capacité)', 3, 12, ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Nancy', 'Rennes', 'Clermont-Ferrand'], ['orthoptie', 'paramedical']],
-  ['Diplôme d\'État d\'éducateur spécialisé (DEES)', 3, 30, ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Metz', 'Caen', 'Rouen', 'Tours', 'Dijon', 'Besançon', 'Clermont-Ferrand', 'Poitiers', 'Grenoble', 'Amiens', 'Saint-Denis|974'], ['educ_spe', 'social'], 'social'],
-  ['Diplôme d\'État d\'assistant de service social (DEASS)', 3, 35, ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Metz', 'Caen', 'Rouen', 'Tours', 'Grenoble', 'Saint-Denis|974'], ['assistant_social', 'social'], 'social'],
-  ['Diplôme d\'État d\'éducateur de jeunes enfants (DEEJE)', 3, 25, ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Caen', 'Grenoble', 'Saint-Denis|974'], ['eje', 'social'], 'social']
+  ['Diplôme d\'État d\'éducateur spécialisé (DEES)', 3, 30, ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Metz', 'Caen', 'Rouen', 'Tours', 'Dijon', 'Besançon', 'Clermont-Ferrand', 'Poitiers', 'Grenoble', 'Amiens', 'Saint-Denis (La Réunion)|974'], ['educ_spe', 'social'], 'social'],
+  ['Diplôme d\'État d\'assistant de service social (DEASS)', 3, 35, ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Metz', 'Caen', 'Rouen', 'Tours', 'Grenoble', 'Saint-Denis (La Réunion)|974'], ['assistant_social', 'social'], 'social'],
+  ['Diplôme d\'État d\'éducateur de jeunes enfants (DEEJE)', 3, 25, ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Caen', 'Grenoble', 'Saint-Denis (La Réunion)|974'], ['eje', 'social'], 'social']
 ];
 
 // Écoles accessibles par concours après prépa (ou admissions parallèles)
@@ -342,4 +342,4 @@ EG.SPE_MED = [
   ['Médecine du travail', 0.95, 4, 'med_trav'], ['Médecine physique et de réadaptation', 0.7, 4, 'med_hosp'], ['Médecine nucléaire', 0.5, 4, 'med_spe']
 ].map(s => ({ n: s[0], r: s[1], dur: s[2], m: s[3] }));
 // IFMK (kinésithérapie) : villes
-EG.IFMK = ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Nice', 'Grenoble', 'Clermont-Ferrand', 'Dijon', 'Besançon', 'Nancy', 'Reims', 'Rouen', 'Caen', 'Brest', 'Tours', 'Poitiers', 'Limoges', 'Amiens', 'Saint-Étienne', 'Orléans', 'Berck', 'Vichy', 'Saint-Denis|974'];
+EG.IFMK = ['Paris', 'Lyon', 'Marseille', 'Toulouse', 'Bordeaux', 'Lille', 'Nantes', 'Rennes', 'Strasbourg', 'Montpellier', 'Nice', 'Grenoble', 'Clermont-Ferrand', 'Dijon', 'Besançon', 'Nancy', 'Reims', 'Rouen', 'Caen', 'Brest', 'Tours', 'Poitiers', 'Limoges', 'Amiens', 'Saint-Étienne', 'Orléans', 'Berck', 'Vichy', 'Saint-Denis (La Réunion)|974'];

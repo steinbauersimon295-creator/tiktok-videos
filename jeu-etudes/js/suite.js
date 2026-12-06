@@ -273,7 +273,7 @@
     if (!c.cube) autres.push({ type: 'cube', id: 'cube', label: 'Cuber : refaire une deuxième année', sous: 'Repasser les concours l\'an prochain (+1 an)' });
     const g = EG.FILIERES[f.fil].g, ments = { sci: ['maths', 'phys', 'info', 'pc'], bio: ['sv', 'chimie', 'svt'], eco: ['eco', 'ecogest', 'gestion'], let: ['lettres', 'hist', 'philo', 'ang', 'socio'] }[g];
     const h = EG.home(S);
-    EG.CAT.filter(x => x.k === 'licence' && ments.includes(x.mention) && (x.r === h.r || x.dep === f.dep || x.dep === '75')).sort((a, b) => b.pres - a.pres).slice(0, 10)
+    EG.CAT.filter(x => x.k === 'licence' && ments.includes(x.mention)).sort((a, b) => (b.pres + (b.r === h.r ? 12 : 0)) - (a.pres + (a.r === h.r ? 12 : 0))).slice(0, 24)
       .forEach(x => autres.push({ type: 'auto', id: 'l3-' + x.id, label: 'Entrer en L3 par équivalence — ' + x.n.replace('Licence ', ''), sous: x.e, f: x, start: 3 }));
     autres.push({ type: 'emploi', id: 'emploi', label: 'Arrêter et chercher un emploi', sous: 'Avec un niveau bac+2' });
     return { mode: 'auto', titre: 'Résultats des concours — note globale ' + sc.toFixed(1).replace('.', ',') + '/20 (filière ' + classe + (star ? '*' : '') + ')', intro: adm.length ? adm.length + ' école(s) t\'ouvrent leurs portes. Le rang décide : tu choisis la meilleure qui t\'accepte.' : 'Aucune admission cette fois.', groups: [{ t: 'Écoles où tu es admis(e)', items }, { t: 'Autres possibilités', items: autres }] };
@@ -331,6 +331,14 @@
     return cl(c.taux * (0.55 + moy / 22 + (S.st.niv - 60) / 110 + b), 0.02, 0.92);
   };
   EG.MENTION_DE_TAG = { compta: ['gestion', 'ecogest'], gestion: ['gestion', 'aes'], commerce: ['gestion', 'lea'], info: ['info', 'miashs'], reseau: ['info'], elec: ['eea'], meca: ['meca', 'spi'], industrie: ['spi', 'meca'], btp: ['gc'], genie_civil: ['gc'], bio: ['sv'], labo: ['sv', 'chimie'], chimie: ['chimie'], social: ['sde', 'socio'], tourisme: ['geo', 'lea'], communication: ['infocom'], droit: ['droit'], juridique: ['droit'], notariat: ['droit'], langues: ['lea', 'ang'], arts: ['ap'], design: ['ap'], audiovisuel: ['spec'], agri: ['sv'], environnement: ['svt', 'geo'], immobilier: ['droit', 'gestion'], banque: ['ecogest'], assurance: ['ecogest'], logistique: ['gestion'], energie: ['eea'] };
+  EG.villesPoursuite = function (S) {
+    const h = EG.home(S), out = [], vu = new Set();
+    const push = (v, dep) => { if (v && dep && dep !== 'ETR' && !vu.has(v)) { vu.add(v); out.push({ v, dep }); } };
+    push(EG.depByCode(h.dep).v[0].n, h.dep);
+    if (S.lastF && S.lastF.r !== 'ETR') push(S.lastF.v, S.lastF.dep);
+    [['Paris', '75'], ['Lyon', '69'], ['Toulouse', '31'], ['Bordeaux', '33'], ['Lille', '59'], ['Nantes', '44'], ['Marseille', '13'], ['Rennes', '35'], ['Strasbourg', '67'], ['Montpellier', '34'], ['Grenoble', '38'], ['Nice', '06']].forEach(x => push(x[0], x[1]));
+    return out;
+  };
   EG.genSorties = function (S, adulte) {
     const t = EG.tags(S), niv = EG.nivMax(S), last = S.dipl[S.dipl.length - 1] || null, lk = S.lastF ? S.lastF.k : null, h = EG.home(S);
     const groups = [];
@@ -386,17 +394,23 @@
     }
     if (niv === 2 && lk !== 'cpge' && lk !== 'prepaINP') {
       const doms = [...new Set([...t].flatMap(x => EG.MENTION_DE_TAG[x] || []))];
-      const lp = F({ k: 'licpro', n: 'Licence professionnelle — ' + (last ? last.n.replace(/^(BTSA?|BTS|DCG) — ?/, '') : 'métiers'), e: 'IUT / université de ' + EG.depByCode(h.dep).v[0].n, v: EG.depByCode(h.dep).v[0].n, dep: h.dep, acc: 55, frais: 178, pres: 56, p: 'gen', tags: [...(last ? last.tags : []), 'licpro'], alt: true });
-      add('Poursuivre jusqu\'à bac+3', { type: 'form', id: lp.id, label: lp.n, sous: lp.e, f: lp, chance: EG.chanceSup(S, lp) });
-      EG.CAT.filter(x => x.k === 'licence' && doms.includes(x.mention) && region(x)).slice(0, 10).forEach(x => add('Poursuivre jusqu\'à bac+3', { type: 'form', id: 'l3-' + x.id, label: 'L3 — ' + x.n.replace('Licence ', ''), sous: x.e, f: Object.assign({}, x, { acc: 55 }), chance: EG.chanceSup(S, Object.assign({}, x, { acc: 55 })), start: 3 }));
+      EG.villesPoursuite(S).forEach(c => {
+        const lp = F({ k: 'licpro', n: 'Licence professionnelle — ' + (last ? last.n.replace(/^(BTSA?|BTS|DCG) — ?/, '') : 'métiers'), e: 'IUT / université de ' + c.v, v: c.v, dep: c.dep, acc: c.v === 'Paris' ? 40 : 55, frais: 178, pres: c.v === 'Paris' ? 62 : 56, p: 'gen', tags: [...(last ? last.tags : []), 'licpro'], alt: true });
+        add('Poursuivre jusqu\'à bac+3', { type: 'form', id: lp.id, label: lp.n, sous: lp.e, f: lp, chance: EG.chanceSup(S, lp) });
+      });
+      EG.CAT.filter(x => x.k === 'licence' && doms.includes(x.mention)).sort((a, b) => (region(b) ? 1 : 0) - (region(a) ? 1 : 0) || b.pres - a.pres).slice(0, 30).forEach(x => add('Poursuivre jusqu\'à bac+3', { type: 'form', id: 'l3-' + x.id, label: 'L3 — ' + x.n.replace('Licence ', ''), sous: x.e, f: Object.assign({}, x, { acc: 55 }), chance: EG.chanceSup(S, Object.assign({}, x, { acc: 55 })), start: 3 }));
       if (['elec', 'meca', 'industrie', 'btp', 'energie', 'reseau', 'chimie', 'maintenance', 'genie_civil'].some(x => t.has(x))) {
-        const a = F({ k: 'ats', n: 'Prépa ATS — ingénierie industrielle (1 an)', e: 'Lycée public — classe ATS', v: EG.depByCode(h.dep).v[0].n, dep: h.dep, acc: 45, frais: 0, pres: 60, p: 'gen', tags: ['maths', 'physique'] });
-        add('Poursuivre jusqu\'à bac+3', { type: 'form', id: a.id, label: a.n, sous: 'Vise les écoles d\'ingénieurs', f: a, chance: EG.chanceSup(S, a) });
+        EG.villesPoursuite(S).slice(0, 8).forEach(c => {
+          const a = F({ k: 'ats', n: 'Prépa ATS — ingénierie industrielle (1 an)', e: 'Lycée public — classe ATS de ' + c.v, v: c.v, dep: c.dep, acc: 45, frais: 0, pres: 60, p: 'gen', tags: ['maths', 'physique'] });
+          add('Poursuivre jusqu\'à bac+3', { type: 'form', id: a.id, label: a.n, sous: 'Vise les écoles d\'ingénieurs · ' + c.v, f: a, chance: EG.chanceSup(S, a) });
+        });
       }
     }
     if ((lk === 'dcg' || (t.has('compta') && niv === 3)) && !hasMaster) {
-      const d = F({ k: 'dscg', n: 'DSCG — diplôme supérieur de comptabilité et de gestion', e: 'Lycée / université de ' + EG.depByCode(h.dep).v[0].n, v: EG.depByCode(h.dep).v[0].n, dep: h.dep, acc: 45, frais: 178, pres: 58, p: 'gen', tags: ['compta', 'audit'], alt: true });
-      add('Poursuivre jusqu\'à bac+5', { type: 'form', id: d.id, label: d.n, sous: 'Voie de l\'expertise comptable', f: d, chance: EG.chanceSup(S, d) });
+      EG.villesPoursuite(S).forEach(c => {
+        const d = F({ k: 'dscg', n: 'DSCG — diplôme supérieur de comptabilité et de gestion', e: 'Lycée / université de ' + c.v, v: c.v, dep: c.dep, acc: 45, frais: 178, pres: 58, p: 'gen', tags: ['compta', 'audit'], alt: true });
+        add('Poursuivre jusqu\'à bac+5', { type: 'form', id: d.id, label: d.n, sous: 'Voie de l\'expertise comptable · ' + c.v, f: d, chance: EG.chanceSup(S, d) });
+      });
     }
     // Concours
     for (const c of EG.CONCOURS) {

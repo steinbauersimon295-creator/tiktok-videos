@@ -73,7 +73,7 @@ EG.UNIVS = [
   ['antilles', 'Université des Antilles', '971', 'Pointe-à-Pitre', 'DELHSBMT', 52],
   ['antmq', 'Université des Antilles — pôle Martinique', '972', 'Schœlcher', 'DELHS', 52],
   ['guyane', 'Université de Guyane', '973', 'Cayenne', 'DLHSB', 45],
-  ['reunion', 'Université de La Réunion', '974', 'Saint-Denis', 'DEALHSBMT', 55],
+  ['reunion', 'Université de La Réunion', '974', 'Saint-Denis (La Réunion)', 'DEALHSBMT', 55],
   ['mayotte', 'Université de Mayotte', '976', 'Dembéni', 'DLHS', 42]
 ].map(u => ({ id: u[0], n: u[1], dep: u[2], v: u[3], dom: u[4], pres: u[5] }));
 
@@ -272,7 +272,7 @@ EG.CPGES = [
   ['Lycée Dumont-d\'Urville', '83', 'Toulon', 70, 'MPSI PCSI PTSI ECG', 1], ['Lycée Frédéric-Mistral', '84', 'Avignon', 64, 'MPSI PCSI ECG', 0],
   ['Lycée Giocante-de-Casabianca', '2B', 'Bastia', 60, 'MPSI ECG', 1], ['Lycée Baimbridge', '971', 'Les Abymes', 62, 'MPSI PCSI ECG', 0],
   ['Lycée Schœlcher', '972', 'Fort-de-France', 64, 'MPSI PCSI ECG AL', 0], ['Lycée Félix-Éboué', '973', 'Cayenne', 58, 'MPSI ECG', 0],
-  ['Lycée Leconte-de-Lisle', '974', 'Saint-Denis', 68, 'MPSI PCSI BCPST ECG AL', 1]
+  ['Lycée Leconte-de-Lisle', '974', 'Saint-Denis (La Réunion)', 68, 'MPSI PCSI BCPST ECG AL', 1]
 ].map(c => ({ n: c[0], dep: c[1], v: c[2], pres: c[3], fil: c[4].split(' '), internat: !!c[5], prive: !!c[6] }));
 EG.FILIERES = {
   MPSI: { n: 'MPSI (maths, physique, sciences de l\'ingénieur)', p: 'mpsi', g: 'sci' }, PCSI: { n: 'PCSI (physique, chimie, sciences de l\'ingénieur)', p: 'scidur', g: 'sci' },

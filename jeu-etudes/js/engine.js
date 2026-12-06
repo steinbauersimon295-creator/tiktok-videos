@@ -285,7 +285,7 @@
   };
   EG.phaseComplementaire = function (S) {
     const h = EG.home(S);
-    return EG.CAT.filter(f => (f.r === h.r) && ((f.k === 'licence' && f.acc >= 70) || (f.k === 'bts' && f.acc >= 55) || (f.k === 'but' && f.acc >= 55)) && EG.fit(S, f.p) >= -2)
-      .sort(() => R.r() - 0.5).slice(0, 14);
+    const ok = EG.CAT.filter(f => f.r !== 'ETR' && ((f.k === 'licence' && f.acc >= 70) || (f.k === 'bts' && f.acc >= 55) || (f.k === 'but' && f.acc >= 55)) && EG.fit(S, f.p) >= -2).sort(() => R.r() - 0.5);
+    return [...ok.filter(f => f.r === h.r).slice(0, 8), ...ok.filter(f => f.r !== h.r).slice(0, 10)];
   };
 })();

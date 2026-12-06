@@ -122,7 +122,7 @@ EG.DEPS = [
   ['971', 'Guadeloupe', 'GUA', [['Basse-Terre', 'P', 480], ['Pointe-à-Pitre', 'V', 520], ['Les Abymes', 'V', 500]]],
   ['972', 'Martinique', 'MTQ', [['Fort-de-France', 'V', 540], ['Schœlcher', 'P', 540], ['Le Lamentin', 'V', 520]]],
   ['973', 'Guyane', 'GUY', [['Cayenne', 'V', 560], ['Kourou', 'P', 520], ['Saint-Laurent-du-Maroni', 'P', 480]]],
-  ['974', 'La Réunion', 'REU', [['Saint-Denis', 'G', 520], ['Saint-Pierre', 'V', 500], ['Le Tampon', 'V', 460], ['Saint-Paul', 'V', 520]]],
+  ['974', 'La Réunion', 'REU', [['Saint-Denis (La Réunion)', 'G', 520], ['Saint-Pierre', 'V', 500], ['Le Tampon', 'V', 460], ['Saint-Paul', 'V', 520]]],
   ['976', 'Mayotte', 'MAY', [['Mamoudzou', 'V', 520], ['Dembéni', 'P', 450]]]
 ].map(d => ({ c: d[0], n: d[1], r: d[2], v: d[3].map(x => ({ n: x[0], t: x[1], l: x[2] || ({ M: 560, G: 480, V: 420, P: 380 })[x[1]] })) }));
 EG.depByCode = c => EG.DEPS.find(d => d.c === c);

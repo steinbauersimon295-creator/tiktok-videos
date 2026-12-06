@@ -187,10 +187,12 @@
       }
     }
     for (const s of EG.SPECIAUX_ETR) {
-      const k = s[10] === 'med' ? 'etrmed' : s[10] === 'art' ? 'etrart' : 'etrsante';
+      const k = s[10] === 'med' ? 'etrmed' : s[10] === 'art' ? 'etrart' : s[10] === 'gen' ? 'etr' : 'etrsante';
       C.push(FE({ k, n: s[0], e: s[1], v: s[2], pres: s[3], acc: s[4], frais: s[5], dur: s[6], niv: s[7], p: s[8], tags: s[9] }));
     }
     for (const n of EG.NCAA) C.push(FE({ k: 'ncaa', n: 'Bourse sportive NCAA — études et sport universitaire', e: n[0], v: n[1], pres: 86, acc: 6, frais: 0, p: 'sport', tags: ['sport', 'international', 'gestion'] }));
+    const fr = {}; EG.UNIVS.forEach(u => { if (u.frais) fr[u.id] = u.frais; });
+    C.forEach(f => { if (f.univ && fr[f.univ] && (f.k === 'licence' || f.k === 'las' || f.k === 'pass')) f.frais = fr[f.univ]; });
     const seen = {}; C.forEach(f => { if (seen[f.id]) f.id += '-' + (++seen[f.id]); else seen[f.id] = 1; });
     return C;
   };
@@ -258,7 +260,8 @@
 
   // ---------- Emploi : marché local, frontaliers, étranger ----------
   const go0 = EG.genOffres;
-  EG.genOffres = function (S) {
+  EG.genOffres = function (S, ville) {
+    if (ville) return EG.offresVille(S, ville);
     const out = go0(S), h = EG.home(S), di = EG.depInfo(h.dep), RI = EG.REG_INFO[h.r] || { sec: [] }, t = EG.tags(S);
     for (const o of out) {
       const vi = EG.villeInfo(o.v);
@@ -278,6 +281,22 @@
       extra.push(Object.assign({}, o, { id: o.m.id + '@' + v, v, mult, sal: Math.round(o.m.sal[0] * 1000 * mult), chance: cl(o.chance * (t.has('international') ? 0.9 : 0.7) * (P.lg === 'en' || P.lg === 'de' ? cl((S.st.ang - 40) / 40, 0.3, 1) : 1), 0.03, 0.9), etr: P.n }));
     }
     return out.concat(extra).sort((a, b) => b.sal - a.sal);
+  };
+  // Offres dans une ville choisie par le joueur (France ou étranger)
+  EG.offresVille = function (S, ville) {
+    const base = go0(S), t = EG.tags(S), P = EG.paysDe(ville), h = EG.home(S), RI = EG.REG_INFO[h.r] || { sec: [] }, vi = EG.villeInfo(ville);
+    const out = [];
+    for (const o of base) {
+      if (P && o.m.st !== 'priv') continue;
+      const fac0 = o.m.st === 'pub' ? 1 : EG.facteurVille(o.v);
+      let mult = o.m.st === 'pub' ? o.mult : o.mult / fac0 * (P ? P.sal : EG.facteurVille(ville));
+      let chance = o.chance;
+      if (P) chance = cl(chance * (t.has('international') ? 0.9 : 0.7) * (P.lg === 'en' || P.lg === 'de' ? cl((S.st.ang - 40) / 40, 0.3, 1) : P.lg === 'fr' ? 1 : cl((S.st.ang - 50) / 40, 0.25, 0.9)), 0.03, 0.9);
+      else if (RI.sec.includes(o.m.sec) && vi.r === h.r) chance = cl(chance * 1.15, 0.03, 0.97);
+      mult = r1(mult * 100) / 100;
+      out.push(Object.assign({}, o, { id: o.m.id + (P ? '@' + ville : ''), v: ville, mult, sal: Math.round(o.m.sal[0] * 1000 * mult), chance, etr: P ? P.n : undefined, local: !P && vi.r === h.r && RI.sec.includes(o.m.sec) ? 1 : 0 }));
+    }
+    return out.sort((a, b) => b.sal - a.sal);
   };
   const pe0 = EG.prendreEmploi;
   EG.prendreEmploi = function (S, o) {

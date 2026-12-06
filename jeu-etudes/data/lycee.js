@@ -75,7 +75,7 @@ EG.LYCEES_REELS = [
   ['Lycée Dumont-d\'Urville', '83', 'Toulon', 72, 58], ['Lycée Frédéric-Mistral', '84', 'Avignon', 72, 58],
   ['Lycée Laetitia-Bonaparte', '2A', 'Ajaccio', 68, 54], ['Lycée Giocante-de-Casabianca', '2B', 'Bastia', 68, 54],
   ['Lycée Baimbridge', '971', 'Les Abymes', 68, 54], ['Lycée Schœlcher', '972', 'Fort-de-France', 72, 58],
-  ['Lycée Félix-Éboué', '973', 'Cayenne', 66, 52], ['Lycée Leconte-de-Lisle', '974', 'Saint-Denis', 74, 60],
+  ['Lycée Félix-Éboué', '973', 'Cayenne', 66, 52], ['Lycée Leconte-de-Lisle', '974', 'Saint-Denis (La Réunion)', 74, 60],
   ['Lycée Younoussa-Bamana', '976', 'Mamoudzou', 60, 46]
 ].map(x => ({ id: 'L' + x[1] + '-' + x[0].replace(/\W+/g, ''), n: x[0], dep: x[1], ville: x[2], pres: x[3], sel: x[4], prive: !!x[5], voies: ['gen'], frais: x[5] ? 2600 : 0 }));
 

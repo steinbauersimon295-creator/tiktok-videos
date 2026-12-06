@@ -33,7 +33,7 @@ EG.VILLES_ETR = {
   Bruxelles: ['BE', 800], Liège: ['BE', 600], 'Louvain-la-Neuve': ['BE', 600], Louvain: ['BE', 650], Gand: ['BE', 650],
   Luxembourg: ['LU', 1500], Berlin: ['DE', 1100], Munich: ['DE', 1350], Heidelberg: ['DE', 900], Karlsruhe: ['DE', 800], Francfort: ['DE', 1200],
   Amsterdam: ['NL', 1500], Delft: ['NL', 1100], Rotterdam: ['NL', 1100], Leyde: ['NL', 1050], Maastricht: ['NL', 900],
-  Madrid: ['ES', 1050], Barcelone: ['ES', 1100], Valence: ['ES', 800], Milan: ['IT', 1100], Rome: ['IT', 950], Bologne: ['IT', 850], Turin: ['IT', 750],
+  Madrid: ['ES', 1050], Barcelone: ['ES', 1100], 'Valence (Espagne)': ['ES', 800], Milan: ['IT', 1100], Rome: ['IT', 950], Bologne: ['IT', 850], Turin: ['IT', 750],
   Lisbonne: ['PT', 1000], Porto: ['PT', 850], Dublin: ['IE', 1800], Stockholm: ['SE', 1200], Lund: ['SE', 800], Copenhague: ['DK', 1300],
   'Cluj-Napoca': ['RO', 450], Iași: ['RO', 380], Melbourne: ['AU', 1400], Sydney: ['AU', 1600], Canberra: ['AU', 1200],
   Tokyo: ['JP', 1000], Kyoto: ['JP', 750], Pékin: ['CN', 900], Shanghai: ['CN', 1000], Singapour: ['SG', 1900], Séoul: ['KR', 800], Daejeon: ['KR', 500], 'Hong Kong': ['HK', 1800], Dubaï: ['AE', 1700], Monaco: ['MC', 2600]
@@ -85,7 +85,7 @@ EG.SPECIAUX_ETR = [
   ['Médecine vétérinaire — contingent non-résidents', 'Université de Liège', 'Liège', 78, 20, 900, 6, 5, 'sante', ['veterinaire_DE', 'international'], 'vet'],
   ['Médecine vétérinaire (en espagnol)', 'Universitat Autònoma de Barcelona', 'Barcelone', 72, 35, 3500, 5, 5, 'sante', ['veterinaire_DE', 'international'], 'vet'],
   ['Kinésithérapie — contingent non-résidents', 'Haute École Libre de Bruxelles Ilya Prigogine', 'Bruxelles', 66, 30, 900, 4, 5, 'paramed', ['kine_DE', 'international'], 'kine'],
-  ['Kinésithérapie (diplôme reconnu en France)', 'Universidad Europea de Valencia', 'Valence', 62, 55, 12000, 4, 5, 'paramed', ['kine_DE', 'international'], 'kine'],
+  ['Kinésithérapie (diplôme reconnu en France)', 'Universidad Europea de Valencia', 'Valence (Espagne)', 62, 55, 12000, 4, 5, 'paramed', ['kine_DE', 'international'], 'kine'],
   ['Orthophonie (logopédie)', 'Haute École Léonard de Vinci', 'Bruxelles', 64, 35, 900, 4, 5, 'paramed', ['orthophonie', 'international'], 'para'],
   ['Bachelor of Music — interprétation, composition, production', 'Berklee College of Music', 'Boston', 88, 50, 52000, 4, 3, 'arts', ['musique', 'arts', 'international'], 'art'],
   ['Bachelor of Music / Dance / Drama', 'The Juilliard School', 'New York', 99, 7, 55000, 4, 3, 'arts', ['musique', 'theatre', 'danse', 'arts', 'international'], 'art'],
