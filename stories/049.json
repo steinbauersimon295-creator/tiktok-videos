@@ -74,7 +74,7 @@
    ]
   },
   {
-   "text": "Mais le Baron, premier du classement, porte tout seul son sac d'or. Il pèse une tonne.",
+   "text": "Mais le Baron, premier du classement, porte seul son sac d'or. Une tonne.",
    "decor": "place_jour",
    "persos": [
     {
@@ -83,18 +83,6 @@
      "emotion": "colere",
      "objet": "sac",
      "anim": "recule"
-    }
-   ],
-   "classement": true
-  },
-  {
-   "text": "Personne ne l'aide. Lui, n'a jamais aidé personne.",
-   "decor": "place_jour",
-   "persos": [
-    {
-     "qui": "baron",
-     "plan": "proche",
-     "emotion": "triste"
     }
    ],
    "classement": true
@@ -119,7 +107,7 @@
    "classement": true
   },
   {
-   "text": "Chaque matin, ils portent ensemble le bois et l'eau. Pour eux, tout est léger.",
+   "text": "Chaque matin, ils portent le bois et l'eau ensemble. Tout est léger.",
    "decor": "village_jour",
    "persos": [
     {
@@ -155,7 +143,7 @@
    "camera": "tremble"
   },
   {
-   "text": "Le coffre du Baron est coincé sur le pont, avec tout son or.",
+   "text": "Le coffre du Baron est coincé sur le pont.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -187,7 +175,7 @@
    "camera": "zoom_rapide"
   },
   {
-   "text": "Les habitants reculent. Tout seul, personne ne peut le soulever.",
+   "text": "Les habitants reculent. Seul, personne ne peut le soulever.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -227,7 +215,7 @@
    ]
   },
   {
-   "text": "Il court sous la pluie. Garde ton million. Donne-moi juste ta main.",
+   "text": "Il court sous la pluie. Garde ton million. Donne-moi ta main.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -243,7 +231,7 @@
    ]
   },
   {
-   "text": "Le Baron ne comprend pas. Personne ne lui a jamais rien demandé d'aussi simple.",
+   "text": "Le Baron ne comprend pas. Personne ne lui a jamais demandé ça.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -303,7 +291,7 @@
    ]
   },
   {
-   "text": "Ils courent ensemble jusqu'à la colline, devant l'eau qui monte.",
+   "text": "Ils courent ensemble jusqu'à la colline.",
    "decor": "village_coucher",
    "persos": [
     {
@@ -337,7 +325,7 @@
    ]
   },
   {
-   "text": "Il essaie de reprendre le coffre seul. Aussitôt, il s'écroule, lourd comme du plomb.",
+   "text": "Il reprend le coffre seul : il s'écroule, lourd comme du plomb.",
    "decor": "village_coucher",
    "persos": [
     {
@@ -351,7 +339,7 @@
    "camera": "tremble"
   },
   {
-   "text": "Alors il comprend. Son or ne l'a jamais rendu riche. Il l'a rendu seul.",
+   "text": "Il comprend. Son or ne l'a pas rendu riche. Il l'a rendu seul.",
    "decor": "village_coucher",
    "persos": [
     {
@@ -363,7 +351,7 @@
    "camera": "zoom"
   },
   {
-   "text": "Le lendemain matin, le village trouve le classement réécrit à la main.",
+   "text": "Le lendemain, le classement du village est réécrit à la main.",
    "decor": "place_jour",
    "persos": [
     {
@@ -404,7 +392,7 @@
    "camera": "zoom_rapide"
   },
   {
-   "text": "Le Baron l'a refait cette nuit : on est classé selon ceux qu'on aide.",
+   "text": "Le Baron l'a refait : on est classé selon ceux qu'on aide.",
    "decor": "place_jour",
    "persos": [
     {
@@ -444,7 +432,7 @@
    }
   },
   {
-   "text": "Premier : Léo. Dernier : le Baron, avec tout son or.",
+   "text": "Premier : Léo. Dernier : le Baron.",
    "decor": "place_jour",
    "persos": [
     {
@@ -494,7 +482,7 @@
    ]
   },
   {
-   "text": "Le Baron s'incline devant Léo et demande : Je peux dîner chez vous ?",
+   "text": "Le Baron demande : Je peux dîner chez vous ?",
    "decor": "maison_jour",
    "persos": [
     {
@@ -514,7 +502,7 @@
    ]
   },
   {
-   "text": "Ce soir-là, la soupe claire de mamie lui semble meilleure que dix plats.",
+   "text": "Ce soir-là, la soupe claire de mamie lui semble meilleure qu'un festin.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -541,7 +529,7 @@
    ]
   },
   {
-   "text": "Le lendemain, il aide une vieille dame à porter ses courses. Son sac d'or est léger.",
+   "text": "Le lendemain, il aide une vieille dame à porter ses courses.",
    "decor": "place_coucher",
    "persos": [
     {
@@ -561,7 +549,7 @@
    ]
   },
   {
-   "text": "Mais le grand coffre, lui, reste fermé dans sa cave. Et quelqu'un y gratte, de l'intérieur.",
+   "text": "Mais dans sa cave, quelqu'un gratte à l'intérieur du coffre.",
    "decor": "maison_nuit",
    "persos": [
     {

@@ -31,7 +31,7 @@
    ]
   },
   {
-   "text": "Les candidats distribuent des saucisses, pas des promesses.",
+   "text": "Les candidats distribuent des saucisses.",
    "decor": "place_jour",
    "persos": [
     {
@@ -49,7 +49,7 @@
    ]
   },
   {
-   "text": "Le Baron offre cent kilos de saucisses. Il gagne.",
+   "text": "Le Baron offre cent kilos. Il gagne.",
    "decor": "place_jour",
    "persos": [
     {
@@ -73,7 +73,7 @@
    ]
   },
   {
-   "text": "Derrière l'oreille. Tous les chiens votent pour moi.",
+   "text": "Tous les chiens votent pour moi.",
    "decor": "place_coucher",
    "persos": [
     {
@@ -133,7 +133,7 @@
    "camera": "tremble"
   },
   {
-   "text": "Dans cette ville, les chiens votent. Toi, tu voterais pour qui ?",
+   "text": "Les chiens votent. Toi, tu voterais pour qui ?",
    "decor": "place_jour",
    "persos": [
     {

@@ -25,17 +25,6 @@
    ]
   },
   {
-   "text": "Le boulanger crie bonjour. L'écho : tu as oublié le sel.",
-   "decor": "village_jour",
-   "persos": [
-    {
-     "qui": "boulanger",
-     "plan": "proche",
-     "emotion": "surpris"
-    }
-   ]
-  },
-  {
    "text": "Le maire crie merci. L'écho : menteur.",
    "decor": "place_jour",
    "persos": [
@@ -108,7 +97,7 @@
    "camera": "zoom_rapide"
   },
   {
-   "text": "Je ne l'ai jamais écrite. Et l'écho répète mon nom.",
+   "text": "Je ne l'ai jamais écrite. L'écho répète mon nom. Tu répondrais ?",
    "decor": "place_nuit",
    "persos": [
     {

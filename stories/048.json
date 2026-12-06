@@ -54,7 +54,7 @@
    ]
   },
   {
-   "text": "Chez le Baron, l'assiette de l'absent est un festin de dix plats.",
+   "text": "Chez le Baron, l'assiette est un festin de dix plats.",
    "decor": "maison_jour",
    "persos": [
     {
@@ -67,7 +67,7 @@
    "classement": true
   },
   {
-   "text": "Chez Léo, dernier du classement, c'est une soupe claire et un bout de pain.",
+   "text": "Chez Léo, dernier du classement : une soupe claire.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -86,7 +86,7 @@
    "classement": true
   },
   {
-   "text": "Cette assiette est pour son papa, parti un soir d'hiver, il y a six ans.",
+   "text": "Cette assiette est pour son papa, parti il y a six ans.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -113,7 +113,7 @@
    ]
   },
   {
-   "text": "Léo n'en parle à personne. Il garde un espoir fou : papa revient, la nuit.",
+   "text": "Léo espère : papa revient, la nuit.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -131,7 +131,7 @@
    ]
   },
   {
-   "text": "Ce soir, il veille derrière la porte, une lampe à la main.",
+   "text": "Cette nuit, il veille derrière la porte.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -194,7 +194,7 @@
    ]
   },
   {
-   "text": "Il s'appelle Tom. Depuis des mois, il mange l'assiette de l'absent dans chaque maison.",
+   "text": "Il s'appelle Tom. Il mange l'assiette de l'absent, dans chaque maison.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -209,7 +209,7 @@
    ]
   },
   {
-   "text": "Il n'a pas de place au classement. Pour le village, il n'existe pas.",
+   "text": "Il n'a pas de place au classement. Il n'existe pas.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -258,7 +258,7 @@
    "camera": "tremble"
   },
   {
-   "text": "La loi est claire : toucher à l'assiette de l'absent, c'est l'exil.",
+   "text": "La loi est claire : toucher l'assiette de l'absent, c'est l'exil.",
    "decor": "place_jour",
    "persos": [
     {
@@ -286,7 +286,7 @@
    "camera": "zoom_rapide"
   },
   {
-   "text": "Tout le monde rit. Léo n'a rien à offrir, pas même une assiette pleine.",
+   "text": "Tout le monde rit. Léo n'a rien à offrir.",
    "decor": "place_coucher",
    "persos": [
     {
@@ -310,7 +310,7 @@
    ]
   },
   {
-   "text": "Alors mamie arrive, sa soupe claire entre les mains, et pose une assiette sur la table.",
+   "text": "Alors mamie pose une assiette sur la table.",
    "decor": "place_coucher",
    "persos": [
     {
@@ -357,7 +357,7 @@
    ]
   },
   {
-   "text": "Le Baron reste seul devant son festin. Il regarde sa chaise vide.",
+   "text": "Le Baron reste seul devant son festin, et sa chaise vide.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -372,7 +372,7 @@
    ]
   },
   {
-   "text": "Son fils aussi est parti, il y a longtemps. Voilà pourquoi il prépare dix plats.",
+   "text": "Son fils aussi est parti. Voilà pourquoi il prépare dix plats.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -393,7 +393,7 @@
    ]
   },
   {
-   "text": "Il murmure : Je n'ai jamais osé la donner à personne. Prends-la, petit.",
+   "text": "Il murmure : Prends-la, petit. Je n'ai jamais osé la donner.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -433,7 +433,7 @@
    ]
   },
   {
-   "text": "Tom dort chez Léo et mamie, entre deux couvertures chaudes.",
+   "text": "Tom dort chez Léo et mamie, au chaud.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -469,7 +469,7 @@
    ]
   },
   {
-   "text": "Léo ouvre. Dehors, dans le brouillard, une silhouette tient son chapeau à la main.",
+   "text": "Léo ouvre. Dans le brouillard, une silhouette tient son chapeau.",
    "decor": "village_nuit",
    "persos": [
     {

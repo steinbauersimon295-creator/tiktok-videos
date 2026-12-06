@@ -55,7 +55,7 @@
    ]
   },
   {
-   "text": "Dès que la brume tombe, le maire compte tout le monde sur la place.",
+   "text": "Dès que la brume tombe, le maire compte tout le monde.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -69,7 +69,7 @@
    ]
   },
   {
-   "text": "Deux cent quarante-sept habitants. Mais il en trouve toujours deux cent quarante-huit.",
+   "text": "Deux cent quarante-sept habitants. Il en trouve toujours deux cent quarante-huit.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -111,7 +111,7 @@
    "classement": true
   },
   {
-   "text": "Chaque fois, tout le monde rentre, ferme à clé, et ne dort pas.",
+   "text": "Chaque fois, tout le monde rentre et ferme à clé.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -177,7 +177,7 @@
    ]
   },
   {
-   "text": "Sur la place, tout le monde se tient serré, sans bouger.",
+   "text": "Sur la place, tout le monde se serre, sans bouger.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -205,7 +205,7 @@
    ]
   },
   {
-   "text": "Il baisse sa lampe. Le sol est boueux. Chacun laisse des traces de pas.",
+   "text": "Il baisse sa lampe. Chacun laisse des traces de pas dans la boue.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -236,7 +236,7 @@
    ]
   },
   {
-   "text": "La silhouette ne bouge pas. Elle regarde Léo, de très près.",
+   "text": "La silhouette ne bouge pas. Elle fixe Léo.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -314,7 +314,7 @@
    ]
   },
   {
-   "text": "Il ne fait pas peur. Il sourit, les yeux brillants de larmes.",
+   "text": "Il sourit, les yeux pleins de larmes.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -364,7 +364,7 @@
    ]
   },
   {
-   "text": "Le maire comprend. Il n'y a jamais eu de danger. Seulement de l'amour.",
+   "text": "Le maire comprend : il n'y a jamais eu de danger.",
    "decor": "place_nuit",
    "persos": [
     {

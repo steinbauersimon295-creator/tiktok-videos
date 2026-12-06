@@ -25,7 +25,7 @@
    ]
   },
   {
-   "text": "Le Baron porte des gants. Toute l'année.",
+   "text": "Le Baron porte des gants toute l'année.",
    "decor": "place_jour",
    "persos": [
     {
@@ -33,27 +33,6 @@
      "plan": "proche",
      "emotion": "malin"
     }
-   ]
-  },
-  {
-   "text": "Les amoureux servent de lampadaires.",
-   "decor": "village_coucher",
-   "persos": [
-    {
-     "qui": "garcon",
-     "plan": "milieu",
-     "emotion": "content",
-     "x": -0.7
-    },
-    {
-     "qui": "fille",
-     "plan": "milieu",
-     "emotion": "content",
-     "x": 0.7
-    }
-   ],
-   "effets": [
-    "coeurs"
    ]
   },
   {
@@ -69,7 +48,7 @@
    ]
   },
   {
-   "text": "Ce soir, je le dis enfin à mamie.",
+   "text": "Ce soir, je le dis à mamie.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -104,7 +83,7 @@
    "camera": "zoom_rapide"
   },
   {
-   "text": "Sous sa couverture, une autre lumière : elle me le disait déjà, tout bas.",
+   "text": "Sous sa couverture, une autre lumière : elle me le disait déjà.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -118,7 +97,7 @@
    ]
   },
   {
-   "text": "Les plus beaux je t'aime s'allument dans le noir. Et toi, à qui ?",
+   "text": "Les plus beaux je t'aime s'allument la nuit. Et toi ?",
    "decor": "maison_nuit",
    "persos": [
     {
