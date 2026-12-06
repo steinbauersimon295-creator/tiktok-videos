@@ -50,53 +50,68 @@
       <div class="cap ${pos > 60 ? 'droite' : ''}" style="--x:${pos}%"><small>${esc(PH[last.type] || '')} · ${last.an || ''}</small><b>${esc(last.titre)}</b><span>${esc(last.sous || '')}</span></div></div>`;
   }
 
-  // ---------- Création ----------
-  function defautCr() { return { step: 1, region: 'IDF', dep: '75', pcs: 'employe', rev: 2, passion: null, prenom: 'Camille', talent: Math.round(R.n(0, 8)) }; }
+  // ---------- Départ : une vie tirée au sort ----------
+  const PRENOMS = ['Camille', 'Léa', 'Emma', 'Inès', 'Chloé', 'Manon', 'Jade', 'Louise', 'Sarah', 'Lina', 'Yasmine', 'Clara', 'Maëlys', 'Anaïs', 'Zoé', 'Aya', 'Océane', 'Fatoumata', 'Elsa', 'Mila', 'Nour', 'Lucie', 'Romane', 'Salomé',
+    'Lucas', 'Hugo', 'Nathan', 'Enzo', 'Louis', 'Gabriel', 'Adam', 'Mohamed', 'Théo', 'Rayan', 'Jules', 'Noah', 'Mathis', 'Yanis', 'Tom', 'Kylian', 'Ethan', 'Sacha', 'Ibrahim', 'Maxime', 'Kevin', 'Antoine', 'Malik', 'Paul'];
+  const PCS_POIDS = { cadre: 19, prof: 5, chef: 2, inter: 20, artisan: 7, agri: 1.5, employe: 24, ouvrier: 18, chomage: 7 };
+  const REV_PCS = { cadre: 6, prof: 5, chef: 6, inter: 4, artisan: 4, agri: 3, employe: 2, ouvrier: 2, chomage: 0 };
+  const tirage = poids => { const e = Object.entries(poids), t = e.reduce((a, x) => a + x[1], 0); let r = R.r() * t; for (const [k, w] of e) { if ((r -= w) <= 0) return k; } return e[0][0]; };
+  function tirerVie() {
+    const dep = tirage(Object.fromEntries(Object.entries(EG.DEP_INFO).map(([k, v]) => [k, v[0]])));
+    const di = EG.depInfo(dep), p = (di.pauv - 14) / 20;
+    const w = Object.assign({}, PCS_POIDS);
+    ['ouvrier', 'employe', 'chomage'].forEach(k => w[k] *= Math.max(0.3, 1 + p));
+    ['cadre', 'prof', 'chef'].forEach(k => w[k] *= Math.max(0.3, 1 - p * 0.8) * (di.dens === 'U' ? 1.3 : di.dens === 'R' ? 0.7 : 1));
+    w.agri *= di.dens === 'R' ? 4 : di.dens === 'U' ? 0.1 : 1;
+    const pcs = tirage(w), rev = Math.round(cl(REV_PCS[pcs] + R.n(0, 1.3), 0, 8));
+    const passion = R.ch(0.4) ? R.pick(EG.DISCIPLINES).id : null;
+    let quartier = EG.tirerMilieu(dep); if (quartier === 'qpv' && rev >= 5) quartier = R.ch(0.5) ? 'centre' : 'resid';
+    return { dep, region: EG.depByCode(dep).r, pcs, rev, passion, prenom: R.pick(PRENOMS), talent: Math.round(R.n(0, 8)), quartier, fratrie: R.pick([1, 2, 2, 2, 3, 3, 4]), mono: R.ch(0.15) };
+  }
   function nivBase(c) { const p = EG.PCS.find(x => x.id === c.pcs); return Math.round(cl(56 + p.cult * 0.8 + (c.rev - 3) * 1.2 + c.talent, 20, 92)); }
   function carteFrance(c) {
     const tiles = Object.entries(EG.DEP_INFO).filter(([k, v]) => v[4] != null).map(([k, v]) => {
       const d = EG.depByCode(k), col = EG.REG_INFO[d.r].c, on = d.r === c.region, sel = k === c.dep;
-      return `<button class="tile ${on ? 'on' : ''} ${sel ? 'sel' : ''}" style="grid-column:${v[4] + 1};grid-row:${v[5] + 1};--c:${col}" data-a="dep" data-c="${k}" title="${esc(d.n)}">${k}</button>`;
+      return `<span class="tile ${on ? 'on' : ''} ${sel ? 'sel' : ''}" style="grid-column:${v[4] + 1};grid-row:${v[5] + 1};--c:${col}" title="${esc(d.n)}">${k}</span>`;
     }).join('');
-    const dom = ['971', '972', '973', '974', '976'].map(k => { const d = EG.depByCode(k); return `<button class="tile dom ${d.r === c.region ? 'on' : ''} ${k === c.dep ? 'sel' : ''}" style="--c:${EG.REG_INFO[d.r].c}" data-a="dep" data-c="${k}" title="${esc(d.n)}">${esc(d.n)}</button>`; }).join('');
+    const dom = ['971', '972', '973', '974', '976'].map(k => { const d = EG.depByCode(k); return `<span class="tile dom ${d.r === c.region ? 'on' : ''} ${k === c.dep ? 'sel' : ''}" style="--c:${EG.REG_INFO[d.r].c}">${esc(d.n)}</span>`; }).join('');
     return `<div class="carte"><div class="tiles">${tiles}</div><div class="doms"><span>Outre-mer</span>${dom}</div></div>`;
   }
-  function vCreation() {
-    const c = U.cr || (U.cr = defautCr());
-    const steps = `<ol class="etapes">${['Territoire', 'Famille', 'Passion'].map((t, i) => `<li class="${c.step === i + 1 ? 'on' : c.step > i + 1 ? 'fait' : ''}">${t}</li>`).join('')}</ol>`;
-    if (c.step === 1) {
-      const RI = EG.REG_INFO[c.region], d = EG.depByCode(c.dep), di = EG.depInfo(c.dep);
-      const deps = EG.DEPS.filter(x => x.r === c.region);
-      return `<section class="crea c1">${steps}<div class="crea-g"><div class="crea-carte"><h1>D'où pars-tu ?</h1>${carteFrance(c)}</div>
-        <div class="fiche"><label class="lab" for="sel-reg">Région</label><select id="sel-reg" data-c="region">${EG.REGIONS.map(r => `<option value="${r.id}" ${r.id === c.region ? 'selected' : ''}>${esc(r.n)}</option>`).join('')}</select>
-        <p class="desc">${esc(RI.d)}</p>
-        <div class="kpi3"><div><b>${RI.pib} k€</b><span>PIB par habitant</span></div><div><b>${nf(RI.chom)} %</b><span>chômage</span></div></div>
-        <span class="lab">Département</span><div class="depchips">${deps.map(x => `<button class="dchip ${x.c === c.dep ? 'on' : ''}" data-a="dep" data-c="${x.c}">${esc(x.n)}</button>`).join('')}</div>
-        <div class="depcard" style="--c:${RI.c}"><div class="dc-t"><b>${esc(d.n)}</b><span>${d.c}</span></div>
-          <div class="kpi3"><div><b>${di.pop >= 1000 ? nf(di.pop / 1000) + ' M' : di.pop + ' k'}</b><span>habitants</span></div><div><b>${nf(di.pauv)} %</b><span>pauvreté</span></div><div><b>${nf(di.chom)} %</b><span>chômage</span></div></div>
-          <p>${esc(EG.DENS_LABEL[di.dens])}${di.trait ? '. ' + esc(di.trait) + '.' : '.'}</p></div>
-        <button class="go" data-a="cr-next">Choisir ta famille</button></div></div></section>`;
-    }
-    if (c.step === 2) {
-      const ap = EG.apercuDepart(c), n = nivBase(c);
-      return `<section class="crea c2">${steps}<h1>Ta famille</h1><div class="crea-g2"><div>
-        <span class="lab">Métier du parent qui gagne le plus</span><div class="grille3">${EG.PCS.map(p => `<button class="opt ${c.pcs === p.id ? 'on' : ''}" data-a="pcs" data-c="${p.id}">${esc(PCS_COURT[p.id])}</button>`).join('')}</div>
-        <label class="lab" for="rev">Revenus du foyer : <b>${esc(EG.REVENUS[c.rev].n)}</b></label><input type="range" id="rev" min="0" max="8" value="${c.rev}" data-c="rev">
-        <div class="echelle"><span>Modestes</span><span>Aisés</span></div></div>
-        <div class="apercu"><div class="note-gde"><span>Niveau scolaire en fin de 3e</span><b class="note">${n}<small>/100</small></b><button class="lien" data-a="talent">Relancer</button></div>
-          <div class="kpi3"><div><b>${ap.ech >= 0 ? EG.eur(EG.BOURSE[ap.ech]) : '0 €'}</b><span>${ap.ech >= 0 ? 'bourse par an (' + esc(EG.echLabel(ap.ech).toLowerCase()) + ')' : 'pas de bourse'}</span></div><div><b>${EG.eur(ap.aide)}</b><span>aide des parents par mois</span></div></div>
-          <p class="mini">Le reste (quartier, fratrie, diplômes des parents) se décide au hasard, selon ton département.</p></div></div>
-        <div class="nav2"><button class="sec" data-a="cr-prev">Retour</button><button class="go" data-a="cr-next">Choisir ta passion</button></div></section>`;
-    }
-    const sports = EG.DISCIPLINES.filter(d => d.type === 'sport'), arts = EG.DISCIPLINES.filter(d => d.type === 'art');
-    const card = d => `<button class="pas ${c.passion === d.id ? 'on' : ''}" data-a="passion" data-c="${d.id}"><b>${esc(d.n)}</b><small>Sommet : ${esc(d.paliers[6])}</small></button>`;
-    return `<section class="crea c3">${steps}<h1>Ta passion</h1><p class="desc">Ton potentiel reste secret : tu le découvriras en t'entraînant. Moins d'un jeune sur cinq qui s'y consacre en vit ; une poignée devient star.</p>
-      <div class="pasg"><button class="pas aucune ${!c.passion ? 'on' : ''}" data-a="passion" data-c=""><b>Aucune</b><small>Tout miser sur les études</small></button></div>
-      <h3>Sport</h3><div class="pasg">${sports.map(card).join('')}</div><h3>Scène et création</h3><div class="pasg">${arts.map(card).join('')}</div>
-      <div class="fin-crea"><label class="lab" for="c-prenom">Prénom</label><input id="c-prenom" value="${esc(c.prenom)}" maxlength="20" autocomplete="off"></div>
-      <div class="nav2"><button class="sec" data-a="cr-prev">Retour</button><button class="go" data-a="creer">Entrer en seconde · rentrée 2026</button></div></section>`;
+  const vies = () => { try { return JSON.parse(localStorage.getItem(KEY + '-vies') || '[]'); } catch (e) { return []; } };
+  function archiver() {
+    if (!S || S.archive) return; S.archive = 1;
+    const l = vies(); l.unshift({ p: S.perso.prenom, dep: S.perso.dep, t: EG.titreVie(S)[0], d: EG.NIV_LABEL[EG.nivMax(S)], m: S.epargne - S.dette, j: (S.hist.filter(h => h.type === 'pro' || h.type === 'star').pop() || {}).titre || '' });
+    try { localStorage.setItem(KEY + '-vies', JSON.stringify(l.slice(0, 8))); } catch (e) { }
   }
-
+  function vCreation() {
+    const c = U.cr || (U.cr = tirerVie());
+    const RI = EG.REG_INFO[c.region], d = EG.depByCode(c.dep), di = EG.depInfo(c.dep), reg = EG.REGIONS.find(r => r.id === c.region);
+    const ap = EG.apercuDepart(c), n = nivBase(c), D = c.passion ? EG.disc(c.passion) : null;
+    const fam = (c.mono ? 'Famille monoparentale' : 'Deux parents') + (c.fratrie > 1 ? ', ' + c.fratrie + ' enfants' : ', enfant unique');
+    const pv = vies();
+    return `<section class="crea tir"><div class="crea-g"><div class="crea-carte">${carteFrance(c)}</div>
+      <div class="fiche"><small class="sur">Ta prochaine vie</small><h1>${esc(c.prenom)}, 15 ans</h1>
+        <p class="desc">Grandit ${EG.MILIEU_PHRASE[c.quartier]}, ${c.dep.length === 3 ? 'à' : 'dans le département'} <b>${esc(d.n)}</b> (${esc(reg.n)}).</p>
+        <div class="depcard" style="--c:${RI.c}"><div class="kpi3"><div><b>${di.pop >= 1000 ? nf(di.pop / 1000) + ' M' : di.pop + ' k'}</b><span>habitants</span></div><div><b>${nf(di.pauv)} %</b><span>pauvreté</span></div><div><b>${nf(di.chom)} %</b><span>chômage</span></div></div>
+          <p>${esc(EG.DENS_LABEL[di.dens])}${di.trait ? '. ' + esc(di.trait) + '.' : '.'} ${esc(RI.d)}</p></div>
+        <dl class="vie-l">
+          <div><dt>Parent</dt><dd>${esc(PCS_COURT[c.pcs])}</dd></div>
+          <div><dt>Foyer</dt><dd>${esc(EG.REVENUS[c.rev].n)} · ${esc(fam)}</dd></div>
+          <div><dt>Bourse</dt><dd>${ap.ech >= 0 ? EG.eur(EG.BOURSE[ap.ech]) + ' par an' : 'Aucune'} · aide des parents ${EG.eur(ap.aide)}/mois</dd></div>
+          <div><dt>Passion</dt><dd>${D ? `<b class="or-t">${esc(D.n)}</b> · potentiel inconnu` : 'Aucune en particulier'}</dd></div>
+        </dl>
+        <div class="note-gde"><span>Niveau scolaire en fin de 3e</span><b class="note">${n}<small>/100</small></b></div>
+        <div class="nav2"><button class="sec" data-a="tirer">Tirer une autre vie</button><button class="go" data-a="creer">Vivre cette vie</button></div>
+      </div></div>
+      ${pv.length ? `<div class="vies"><span class="lab">Tes vies précédentes</span><ul>${pv.map(v => `<li><b>${esc(v.t)}</b><span>${esc(v.p)} · ${esc(EG.depByCode(v.dep).n)} · ${esc(v.d)}${v.j ? ' · ' + esc(v.j) : ''} · ${big(v.m)}</span></li>`).join('')}</ul></div>` : ''}</section>`;
+  }
+  function lancerVie(c) {
+    S = EG.newState({ prenom: c.prenom, dep: c.dep, pcs: c.pcs, rev: c.rev, niv: nivBase(c), passion: c.passion, quartier: c.quartier, fratrie: c.fratrie, mono: c.mono });
+    const dn = EG.depByCode(c.dep).n;
+    EG.log(S, S.perso.prenom + ' a 15 ans et grandit ' + EG.MILIEU_PHRASE[S.perso.quartier] + ' (' + dn + ').');
+    EG.hist(S, 'Fin de troisième', dn, 'ly');
+    U.cr = null; U.bilan = null; U.yKey = ''; U.sel = new Set(); U.grp = null; U.car.act = null; U.ps = { tab: 'local', dom: '', q: '', n: 12, ou: '' };
+  }
   // ---------- Lycée ----------
   function vLyceeChoix() {
     const ops = EG.lyceeOptions(S);
@@ -400,7 +415,7 @@
       ${courbe()}
       ${S.tal ? `<p>${esc(EG.disc(S.tal.d).n)} : meilleur niveau atteint, <b>${esc(EG.disc(S.tal.d).paliers[S.tal.best])}</b>.</p>` : ''}
       <span class="lab">Diplômes</span><ul class="lignes">${S.dipl.map(d => `<li><b>${esc(d.n)}</b> · ${d.an}</li>`).join('') || '<li>Aucun diplôme du supérieur.</li>'}</ul>
-      <button class="go" data-a="nouvelle">Rejouer une autre vie</button></section>`;
+      <div class="nav2"><button class="sec" data-a="nouvelle">Voir le tirage</button><button class="go" data-a="reset">Nouvelle vie au hasard</button></div></section>`;
   }
 
   // ---------- Rendu ----------
@@ -411,6 +426,7 @@
     const ae = document.activeElement, fid = ae && ae.id && ae.type === 'search' ? ae.id : null, pos = fid ? ae.selectionStart : 0;
     sc.innerHTML = !S ? vCreation() : (VUES[S.phase] || vFin)();
     document.body.dataset.phase = S ? S.phase : 'crea';
+    if (S && S.phase === 'fin' && !S.archive) { archiver(); save(); }
     stats(); ligne(); journal();
     if (fid) { const i = document.getElementById(fid); if (i) { i.focus(); i.setSelectionRange(pos, pos); } }
     window.scrollTo(0, keep ? y : 0);
@@ -420,19 +436,8 @@
   // ---------- Actions ----------
   function act(a, d) {
     switch (a) {
-      case 'dep': { const x = EG.depByCode(d.c); U.cr.dep = d.c; U.cr.region = x.r; return render(true); }
-      case 'cr-next': U.cr.step++; return render();
-      case 'cr-prev': U.cr.step--; return render();
-      case 'pcs': U.cr.pcs = d.c; return render(true);
-      case 'passion': { const inp = $('#c-prenom'); if (inp) U.cr.prenom = inp.value; U.cr.passion = d.c || null; return render(true); }
-      case 'talent': U.cr.talent = Math.round(R.n(0, 8)); return render(true);
-      case 'creer': {
-        const c = U.cr, inp = $('#c-prenom'); c.prenom = (inp && inp.value.trim()) || 'Camille';
-        S = EG.newState({ prenom: c.prenom, dep: c.dep, pcs: c.pcs, rev: c.rev, niv: nivBase(c), passion: c.passion });
-        const dn = EG.depByCode(c.dep).n;
-        EG.log(S, S.perso.prenom + ' a 15 ans et grandit ' + EG.MILIEU_PHRASE[S.perso.quartier] + ' (' + dn + ').');
-        EG.hist(S, 'Fin de troisième', dn, 'ly'); return go();
-      }
+      case 'tirer': U.cr = tirerVie(); return render(true);
+      case 'creer': lancerVie(U.cr); return go();
       case 'sta': { const h = S.hist[+d.i], cap = $('.cap'); if (cap) cap.innerHTML = `<small>${esc(PH[h.type] || '')} · ${h.an}</small><b>${esc(h.titre)}</b><span>${esc(h.sous || '')}</span>`; return; }
       case 'lycee': { const o = EG.lyceeOptions(S)[+d.i]; EG.choisirLycee(S, o, d.pro ? U.bacpro : null); return go(); }
       case 'ev': S.ev.choisi = S.ev.o[+d.i]; return go(true);
@@ -500,8 +505,10 @@
       case 'car-suite': { const ft = U.bilan && U.bilan.finTalent; U.bilan = null; if (ft && S.job && S.job.talent) { EG.finTalent(S); U.sel = new Set(); U.grp = null; } return go(); }
       case 'retraite': S.phase = 'fin'; EG.hist(S, 'Retraite', 'À ' + S.age + ' ans', 'fin'); U.bilan = null; return go();
       case 'vers-fin': U.bilan = null; return go();
-      case 'nouvelle': case 'reset': S = null; U.cr = defautCr(); U.bilan = null; U.yKey = ''; try { localStorage.removeItem(KEY); } catch (e) { } $('#sheet').hidden = true; return render();
-      case 'demander-reset': $('#sheet').hidden = false; $('#sheet').dataset.v = 'reset'; return;
+      case 'nouvelle': archiver(); S = null; U.cr = tirerVie(); try { localStorage.removeItem(KEY); } catch (e) { } $('#sheet').hidden = true; return render();
+      case 'reset': $('#sheet').hidden = true; if (S && S.phase === 'fin') archiver(); lancerVie(tirerVie()); return go();
+      case 'menu': $('#sheet').hidden = true; S = null; U.cr = tirerVie(); try { localStorage.removeItem(KEY); } catch (e) { } return render();
+      case 'demander-reset': if (!S) { U.cr = tirerVie(); return render(true); } $('#sheet').hidden = false; $('#sheet').dataset.v = 'reset'; return;
       case 'journal': $('#sheet').hidden = false; $('#sheet').dataset.v = 'journal'; return;
       case 'fermer': $('#sheet').hidden = true; return;
     }
@@ -509,8 +516,6 @@
   function change(el) {
     const c = el.dataset.c, v = el.value;
     switch (c) {
-      case 'region': { U.cr.region = v; U.cr.dep = EG.DEPS.find(x => x.r === v).c; return render(true); }
-      case 'rev': U.cr.rev = +v; return render(true);
       case 'bacpro': U.bacpro = v; return;
       case 'act': U.y.pts.act = v; U.y.preset = 'perso'; return render(true);
       case 'psq': U.ps.q = v; U.ps.n = 12; return render(true);
@@ -544,7 +549,7 @@
     $('#nbf').textContent = EG.CAT.length.toLocaleString('fr-FR');
     S = (data && data.S) || load();
     if (S && S.v !== 2) S = null;
-    if (!S) U.cr = defautCr();
+    if (!S) U.cr = tirerVie();
     render();
     window.claude?.hot?.snapshot?.(() => ({ S }));
   }

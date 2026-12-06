@@ -145,7 +145,7 @@ button.plus { display: block; margin: 18px auto 0; color: var(--ink); }
 .tile { aspect-ratio: 1; min-height: 0; padding: 0; border-radius: 7px; font: 700 11px var(--h); letter-spacing: -0.02em; background: color-mix(in srgb, var(--c) 22%, var(--bg)); color: color-mix(in srgb, var(--c) 55%, var(--ink)); transition: background .15s, transform .12s; }
 .tile.on { background: var(--c); color: #fff; }
 .tile.sel { background: var(--ink); color: var(--bg); transform: scale(1.12); z-index: 1; box-shadow: 0 0 0 3px var(--bg), 0 4px 14px rgb(0 0 0 / .25); }
-.tile:hover:not(.sel) { transform: scale(1.08); }
+
 .doms { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 14px; align-items: center; }
 .doms span { font-size: 13px; color: var(--ink2); margin-right: 4px; }
 .tile.dom { aspect-ratio: auto; min-height: 36px; padding: 6px 12px; border-radius: 999px; font-size: 13px; }
@@ -180,6 +180,25 @@ button.plus { display: block; margin: 18px auto 0; color: var(--ink); }
 .pas.aucune.on { background: var(--ink); color: var(--bg); }
 .pas.aucune.on small { color: var(--ink3); }
 .c3 .pasg:first-of-type { margin-top: 20px; }
+.tile { display: grid; place-items: center; }
+.tir .crea-g { align-items: center; }
+.sur { display: block; font: 700 14px var(--h); color: var(--sup); margin-bottom: 6px; }
+.tir h1 { font-size: clamp(32px, 5vw, 48px); }
+.tir .depcard { margin-top: 16px; }
+.vie-l { margin: 18px 0 0; display: grid; gap: 0; }
+.vie-l > div { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.vie-l dt { font: 700 13px var(--h); color: var(--ink3); padding-top: 2px; }
+.vie-l dd { margin: 0; font-size: 15px; min-width: 0; }
+.or-t { color: var(--star-ink); }
+.tir .note-gde { margin-top: 16px; border-bottom: 0; padding-bottom: 0; }
+.tir .nav2 { margin-top: 18px; }
+.vies { margin-top: 40px; }
+.vies ul { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 250px), 1fr)); gap: 8px; }
+.vies li { padding: 12px 14px; border-radius: var(--r); background: var(--bg2); display: flex; flex-direction: column; gap: 2px; }
+.vies li b { font: 800 16px var(--h); }
+.vies li span { font-size: 13px; color: var(--ink2); }
+.sv-reset .btns button { flex: 1 1 auto; }
+.fin .nav2 { margin-top: 26px; }
 .fin-crea { max-width: 360px; }
 
 /* ---------- Cartes de décision ---------- */
@@ -394,6 +413,7 @@ details[open] > summary::before { transform: rotate(45deg); }
   .g { flex: 1 1 0; min-width: 0; }
   .crea-g, .crea-g2 { grid-template-columns: minmax(0, 1fr); }
   .crea-carte h1 { margin-bottom: 14px; }
+  .tir .crea-carte { order: 2; max-width: 520px; margin: 0 auto; width: 100%; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
