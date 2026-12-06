@@ -313,7 +313,8 @@
   // ---------- Débouchés généraux ----------
   EG.dossierSup = function (S, f) {
     const moy = EG.moyCursus(S), t = EG.tags(S), last = S.dipl[S.dipl.length - 1] || {};
-    let D = moy * 4.5 + ((last.pres || 55) - 60) / 4 + S.st.res / 10;
+    let D = moy * 4.5 + ((last.pres || 55) - 60) / 2.5 + S.st.res / 10;
+    if (f.pres >= 85 && (last.pres || 55) < 75) D -= (75 - (last.pres || 55)) / 2;
     if (f.from) { if (f.from.includes('*')) D += 1; else if (f.from.some(x => t.has(x))) D += 3; }
     if (S.lastF && S.lastF.k === 'licence' && S.cur && S.cur.choix.parcours === 'approfondi') D += 3;
     if (S.flags.stage_sup) D += 2;
@@ -321,7 +322,7 @@
     if (f.k === 'cine' || f.tags.includes('journalisme')) D += S.eng.arts * 0.5 + S.st.cult / 20;
     return D;
   };
-  EG.chanceSup = (S, f) => { const m = EG.dossierSup(S, f) - EG.seuil(f); return cl(1 / (1 + Math.exp(-m / 3.5)), 0.02, 0.98); };
+  EG.chanceSup = (S, f) => { const m = EG.dossierSup(S, f) - EG.seuil(f); return cl(EG.plafond(f) / (1 + Math.exp(-m / 3)), 0.01, 0.97); };
   EG.chanceConcours = function (S, c) {
     const moy = EG.moyCursus(S);
     let b = 0;
@@ -431,7 +432,7 @@
     const out = [];
     for (const it of items) {
       let ok;
-      if (it.type === 'form') ok = R.ch(EG.chanceSup(S, it.f) * 0.9 + 0.05);
+      if (it.type === 'form') ok = R.ch(EG.chanceSup(S, it.f));
       else if (it.type === 'conc') ok = R.ch(it.chance);
       out.push(Object.assign({}, it, { ok }));
     }
@@ -488,15 +489,16 @@
   EG.facteurVille = v => { const vi = EG.villeInfo(v); return vi.n === 'Paris' ? 1.13 : vi.r === 'IDF' ? 1.08 : vi.t === 'M' ? 1.0 : vi.t === 'G' ? 0.97 : 0.94; };
   EG.genOffres = function (S) {
     const E = EG.employabilite(S), h = EG.home(S), out = [];
-    const villesPriv = [...new Set(['Paris', S.lastF ? S.lastF.v : h.v, EG.depByCode(h.dep).v[0].n, 'Lyon', 'Nantes', 'Toulouse', 'Bordeaux', 'Lille'])];
+    const grandes = ['Paris', 'Lyon', 'Nantes', 'Toulouse', 'Bordeaux', 'Lille', 'Marseille', 'Rennes', 'Strasbourg', 'Montpellier', 'Grenoble', 'Nice'];
+    const villesPriv = [...new Set(['Paris', 'Paris', S.lastF && S.lastF.r !== 'ETR' ? S.lastF.v : h.v, EG.depByCode(h.dep).v[0].n, ...grandes])];
     for (const m of EG.METIERS) {
       if (!EG.accessible(S, m)) continue;
       const titre = /^0:[A-Za-z_]+$/.test(m.req.split('|')[0]) && m.req.split('|')[0] !== '0:';
       const Dm = 30 + (m.sal[0] - 22) * 0.9 + m.pmin / 4;
       const chance = titre ? 0.97 : cl(1 / (1 + Math.exp(-(E - Dm) / 7)), 0.05, 0.95);
       let v;
-      if (m.st === 'pub') v = R.ch(['prof_ecoles', 'prof_capes', 'prof_eps', 'gardien_paix', 'officier_police'].includes(m.id) ? 0.6 : 0.3) ? R.pick(['Créteil', 'Versailles', 'Saint-Denis', 'Paris']) : h.v;
-      else if (m.st === 'lib' || m.st === 'ind') v = R.ch(0.6) ? h.v : (S.lastF ? S.lastF.v : 'Paris');
+      if (m.st === 'pub') v = R.ch(['prof_ecoles', 'prof_capes', 'prof_eps', 'gardien_paix', 'officier_police'].includes(m.id) ? 0.6 : 0.3) ? R.pick(['Créteil', 'Versailles', 'Saint-Denis', 'Paris']) : R.ch(0.5) ? h.v : R.pick(grandes);
+      else if (m.st === 'lib' || m.st === 'ind') v = R.ch(0.45) ? h.v : (S.lastF && S.lastF.r !== 'ETR' && R.ch(0.5) ? S.lastF.v : R.pick(grandes));
       else v = R.pick(villesPriv);
       const fac = m.st === 'pub' ? (EG.villeInfo(v).r === 'IDF' ? 1.03 : 1) : EG.facteurVille(v);
       const pm = m.st === 'pub' ? 1 : (0.9 + EG.presMax(S) / 250);

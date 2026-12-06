@@ -201,7 +201,7 @@
     let D = dps0(S, f);
     if (f.r !== 'ETR') return D;
     const P = EG.PAYS[f.pays];
-    if (P.lg === 'en') D += (S.st.ang - 62) / 3; else if (P.lg !== 'fr') D += (S.st.ang - 70) / 5;
+    if (P.lg === 'en') D += (S.st.ang - 65) / 5; else if (P.lg !== 'fr') D += (S.st.ang - 70) / 5;
     const t = S.tal, D2 = t ? EG.disc(t.d) : null;
     if (f.k === 'ncaa') D += t && D2.type === 'sport' ? (t.niv - 50) * 1.1 : -40;
     if (f.k === 'etrart') D += t && D2.type === 'art' ? (t.niv - 45) * 0.7 : (S.eng.arts - 6) * 1.2;
@@ -271,6 +271,17 @@
     }
     const intl = t.has('international') || S.st.ang >= 60, front = EG.FRONTALIER[h.dep];
     const extra = [];
+    // Pays des dernières études : on y a un visa étudiant, un réseau et la langue
+    const etu = [...S.dipl].reverse().find(d => d.etab && EG.CAT && EG.CAT.some(f => f.e === d.etab && f.r === 'ETR')) || null;
+    const lf = S.lastF && S.lastF.r === 'ETR' ? S.lastF : etu ? EG.CAT.find(f => f.e === etu.etab && f.r === 'ETR') : null;
+    if (lf) {
+      const hub = EG.HUB_EMPLOI[lf.v] || lf.v, P = EG.paysDe(hub) || EG.PAYS[lf.pays], v2 = EG.VILLES_ETR[hub] ? hub : lf.v;
+      for (const o of out) {
+        if (o.m.st !== 'priv' || !R.ch(0.55)) continue;
+        const mult = r1(o.mult / EG.facteurVille(o.v) * P.sal * (0.95 + EG.presMax(S) / 400) * 100) / 100;
+        extra.push(Object.assign({}, o, { id: o.m.id + '@' + v2, v: v2, mult, sal: Math.round(o.m.sal[0] * 1000 * mult), chance: cl(o.chance * (P.lg === 'en' && S.st.ang < 50 ? 0.75 : 0.95), 0.03, 0.95), etr: P.n, local: 0 }));
+      }
+    }
     for (const o of out) {
       if (o.m.st !== 'priv') continue;
       let v = null;
@@ -280,7 +291,7 @@
       const P = EG.paysDe(v), mult = r1(o.mult / EG.facteurVille(o.v) * P.sal * 100) / 100;
       extra.push(Object.assign({}, o, { id: o.m.id + '@' + v, v, mult, sal: Math.round(o.m.sal[0] * 1000 * mult), chance: cl(o.chance * (t.has('international') ? 0.9 : 0.7) * (P.lg === 'en' || P.lg === 'de' ? cl((S.st.ang - 40) / 40, 0.3, 1) : 1), 0.03, 0.9), etr: P.n }));
     }
-    return out.concat(extra).sort((a, b) => b.sal - a.sal);
+    const vus = new Set(); return out.concat(extra).filter(o => !vus.has(o.id) && vus.add(o.id)).sort((a, b) => b.sal - a.sal);
   };
   // Offres dans une ville choisie par le joueur (France ou étranger)
   EG.offresVille = function (S, ville) {

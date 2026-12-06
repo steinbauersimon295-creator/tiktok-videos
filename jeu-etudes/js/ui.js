@@ -334,7 +334,7 @@
     return { fr, etr };
   }
   function vEmploi() {
-    if (!S.offres) { S.offres = EG.genOffres(S); U.selJob = new Set(); U.jobVille = ''; save(); }
+    if (!S.offres) { S.offres = EG.genOffres(S); U.selJob = new Set(); U.jobVille = ''; U.jobTab = 'tout'; save(); }
     if (S.candEmploi) {
       const ok = S.candEmploi.filter(o => o.ok);
       return `<section class="carte-p"><h1>Réponses</h1>${ok.length ? `<div class="liste">${ok.map(o => `<div class="item res ok"><div class="it-t"><b>${esc(o.m.n)}</b>${pill(big(o.sal) + ' brut/an', 'ok')}</div><span class="fc-e">${esc(o.emp)} · ${esc(o.v)}${o.etr ? ', ' + esc(o.etr) : ''} · ≈ ${EG.eur(o.sal * EG.NET[o.m.st] / 12)} net/mois</span><div class="btns"><button data-a="job-ok" data-id="${esc(o.id)}">Accepter</button></div></div>`).join('')}</div>` : '<p class="desc">Personne n\'a dit oui. Développe ton réseau, ou reprends une formation.</p>'}
@@ -346,7 +346,7 @@
     const nEtr = S.offres.filter(o => o.etr).length;
     return `<section class="carte-p"><h1>Trouver un emploi</h1><p class="desc">${S.offres.length} offres ouvertes avec ton profil (${esc(EG.NIV_LABEL[EG.nivMax(S)])}). Six candidatures au plus.</p>
       <div class="tabs"><button class="tab ${U.jobTab === 'tout' ? 'on' : ''}" data-a="jtab" data-c="tout">Tout</button><button class="tab ${U.jobTab === 'local' ? 'on' : ''}" data-a="jtab" data-c="local">Dans ma région</button>${nEtr ? `<button class="tab ${U.jobTab === 'etr' ? 'on' : ''}" data-a="jtab" data-c="etr">À l'étranger <small>${nEtr}</small></button>` : ''}</div>
-      <div class="filtre"><select data-c="jville" aria-label="Où chercher"><option value="">Près de chez moi et grandes villes</option><optgroup label="France">${villesJob().fr.map(v => `<option ${U.jobVille === v ? 'selected' : ''}>${esc(v)}</option>`).join('')}</optgroup><optgroup label="Étranger">${villesJob().etr.map(v => `<option ${U.jobVille === v ? 'selected' : ''}>${esc(v)}</option>`).join('')}</optgroup></select><input type="search" id="jf" placeholder="Filtrer les métiers…" value="${esc(U.jf || '')}" data-c="jf"></div>
+      <div class="filtre"><select data-c="jville" aria-label="Où chercher"><option value="">Recommandé pour ton profil</option><optgroup label="France">${villesJob().fr.map(v => `<option ${U.jobVille === v ? 'selected' : ''}>${esc(v)}</option>`).join('')}</optgroup><optgroup label="Étranger">${villesJob().etr.map(v => `<option ${U.jobVille === v ? 'selected' : ''}>${esc(v)}</option>`).join('')}</optgroup></select><input type="search" id="jf" placeholder="Filtrer les métiers…" value="${esc(U.jf || '')}" data-c="jf"></div>
       <div class="liste">${list.map(o => `<label class="item cand ${U.selJob.has(o.id) ? 'on' : ''}"><input type="checkbox" data-c="job" value="${esc(o.id)}" ${U.selJob.has(o.id) ? 'checked' : ''} ${!U.selJob.has(o.id) && U.selJob.size >= 6 ? 'disabled' : ''}><span><span class="it-t"><b>${esc(o.m.n)}</b>${pill(Math.round(o.chance * 100) + ' %', chanceCls(o.chance))}</span><span class="fc-e"><b>${big(o.sal)}</b> brut/an · ${esc(o.v)}${o.etr ? ', ' + esc(o.etr) : ''} · ${esc(o.m.sec)}${o.local ? ' · point fort de ta région' : ''}</span></span></label>`).join('') || '<p class="vide">Rien ici.</p>'}</div>
       <div class="barre"><span class="cpt"><b>${U.selJob.size}</b>/6</span><button class="go" data-a="postuler" ${U.selJob.size ? '' : 'disabled'}>Postuler</button></div></section>`;
   }

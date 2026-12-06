@@ -317,7 +317,7 @@
     IN: { n: 'Inde', a: 'en Inde', lg: 'en', fb: 3000, fm: 6000, vie: 450, sal: 0.4, imp: 0.8, ue: 0 }
   });
   Object.assign(EG.VILLES_ETR, {
-    Durham: ['UK', 900], Leeds: ['UK', 850], Sheffield: ['UK', 800], Birmingham: ['UK', 850], Nottingham: ['UK', 800], Exeter: ['UK', 950], Bath: ['UK', 1000], Southampton: ['UK', 850], York: ['UK', 900], Lancaster: ['UK', 750], Belfast: ['UK', 750], Cardiff: ['UK', 800],
+    'Durham (Royaume-Uni)': ['UK', 900], Leeds: ['UK', 850], Sheffield: ['UK', 800], Birmingham: ['UK', 850], Nottingham: ['UK', 800], Exeter: ['UK', 950], Bath: ['UK', 1000], Southampton: ['UK', 850], York: ['UK', 900], Lancaster: ['UK', 750], Belfast: ['UK', 750], Cardiff: ['UK', 800],
     Providence: ['US', 1700], Evanston: ['US', 1900], Baltimore: ['US', 1500], Washington: ['US', 2300], Pittsburgh: ['US', 1400], Atlanta: ['US', 1700], Pasadena: ['US', 2300], 'Urbana-Champaign': ['US', 1100], Hanover: ['US', 1600], Houston: ['US', 1500], 'La Nouvelle-Orléans': ['US', 1400],
     Waterloo: ['CA', 1100], Edmonton: ['CA', 1000], Moncton: ['CA', 800], 'Trois-Rivières': ['CA', 700], Chicoutimi: ['CA', 650], Rimouski: ['CA', 650], Gatineau: ['CA', 950],
     Neuchâtel: ['CH', 1200], Fribourg: ['CH', 1100], Berne: ['CH', 1300], Lugano: ['CH', 1300], Namur: ['BE', 600], Mons: ['BE', 550],
@@ -328,7 +328,7 @@
     'São Paulo': ['BR', 650], 'Rio de Janeiro': ['BR', 650], Mexico: ['MX', 700], Monterrey: ['MX', 650], 'Buenos Aires': ['AR', 550], Bangalore: ['IN', 400], 'Abou Dabi': ['AE', 1500], Anvers: ['BE', 650], 'Crans-Montana': ['CH', 1300], Montreux: ['CH', 1400], Bombay: ['IN', 550], Osaka: ['JP', 800], Shenzhen: ['CN', 900], Taipei: ['CN', 750]
   });
   EG.UNIS_ETR.push(
-    ['Durham University', 'Durham', 86, 40, 'STEDHL', 0, 0], ['University of Leeds', 'Leeds', 80, 55, 'STEDHLA', 0, 0], ['University of Sheffield', 'Sheffield', 78, 58, 'STEHL', 0, 0], ['University of Birmingham', 'Birmingham', 80, 55, 'STEDHL', 0, 0],
+    ['Durham University', 'Durham (Royaume-Uni)', 86, 40, 'STEDHL', 0, 0], ['University of Leeds', 'Leeds', 80, 55, 'STEDHLA', 0, 0], ['University of Sheffield', 'Sheffield', 78, 58, 'STEHL', 0, 0], ['University of Birmingham', 'Birmingham', 80, 55, 'STEDHL', 0, 0],
     ['University of Nottingham', 'Nottingham', 79, 55, 'STEDHL', 0, 0], ['University of Exeter', 'Exeter', 80, 55, 'SEDHL', 0, 0], ['University of Bath', 'Bath', 82, 45, 'STE', 0, 0], ['University of Southampton', 'Southampton', 80, 55, 'STEHL', 0, 0],
     ['University of York', 'York', 80, 55, 'SHL', 0, 0], ['Lancaster University', 'Lancaster', 78, 60, 'SEHL', 0, 0], ['Queen\'s University Belfast', 'Belfast', 74, 65, 'SDHL', 0, 0], ['Cardiff University', 'Cardiff', 76, 62, 'STEHL', 0, 0],
     ['Queen Mary University of London', 'Londres', 82, 50, 'STEDHL', 0, 0], ['City St George\'s, University of London', 'Londres', 74, 60, 'EDL', 0, 0], ['University of the Arts London (UAL)', 'Londres', 84, 45, 'A', 0, 0], ['Goldsmiths, University of London', 'Londres', 76, 60, 'AHL', 0, 0],
