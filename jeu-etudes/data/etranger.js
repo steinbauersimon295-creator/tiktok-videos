@@ -41,7 +41,7 @@ EG.VILLES_ETR = {
 // Universités étrangères : [nom, ville, prestige, taux d'accès estimé pour un(e) bachelier(e) français(e), domaines, frais/an (0 = barème du pays), aide financière selon revenus]
 // Domaines : S sciences, T ingénierie et informatique, E économie et gestion, D droit, H science politique et sciences humaines, L lettres et langues, A arts
 EG.UNIS_ETR = [
-  ['University of Oxford', 'Oxford', 99, 14, 'STEDHL', 0, 0], ['University of Cambridge', 'Cambridge', 99, 14, 'STEDHL', 0, 0], ['Imperial College London', 'Londres', 96, 18, 'ST', 0, 0],
+  ['University of Oxford', 'Oxford', 99, 11, 'STEDHL', 0, 0], ['University of Cambridge', 'Cambridge', 99, 11, 'STEDHL', 0, 0], ['Imperial College London', 'Londres', 96, 18, 'ST', 0, 0],
   ['London School of Economics (LSE)', 'Londres', 96, 12, 'EDH', 0, 0], ['University College London (UCL)', 'Londres', 94, 30, 'STEDHLA', 0, 0], ["King's College London", 'Londres', 89, 38, 'SEDHL', 0, 0],
   ['University of Edinburgh', 'Édimbourg', 88, 42, 'STEDHLA', 0, 0], ['University of Manchester', 'Manchester', 84, 55, 'STEDHL', 0, 0], ['University of St Andrews', 'Saint Andrews', 87, 35, 'SEHL', 0, 0],
   ['University of Warwick', 'Coventry', 86, 40, 'STEH', 0, 0], ['University of Bristol', 'Bristol', 84, 48, 'STEDHL', 0, 0], ['University of Glasgow', 'Glasgow', 80, 60, 'STEDHL', 0, 0],

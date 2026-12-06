@@ -252,9 +252,11 @@
     if (f.k === 'licence' && f.acc >= 55 && f.r === EG.home(S).r) D += 6;
     return D;
   };
-  EG.seuil = f => 32 + (100 - f.acc) * 0.55 + (f.acc < 15 ? 4 : 0) + (f.acc < 8 ? 3 : 0) + (f.acc < 20 ? (20 - f.acc) * 0.6 : 0);
+  // Les grandes universités étrangères ne sont jamais « larges » : leur taux réel est plafonné selon le prestige
+  EG.accEff = f => f.r === 'ETR' && f.pres >= 90 ? Math.min(f.acc, Math.round(12 + (100 - f.pres) * 1.6)) : f.acc;
+  EG.seuil = f => { const a = EG.accEff(f); return 32 + (100 - a) * 0.55 + (a < 15 ? 4 : 0) + (a < 8 ? 3 : 0) + (a < 30 ? (30 - a) * 0.45 : 0); };
   // Part d'aléa des formations ultra-sélectives : même un dossier parfait n'est pas sûr d'être pris
-  EG.plafond = f => f.acc >= 20 ? 1 : cl(f.acc * (f.k === 'cpge' ? 8 : 5) / 100, 0.15, 1);
+  EG.plafond = f => cl(0.02 + EG.accEff(f) * (f.k === 'cpge' ? 5.5 : ['inge5', 'licsel', 'pass', 'las'].includes(f.k) ? 4.5 : 3.6) / 100, 0.06, 1);
   EG.chanceLabel = function (S, f) {
     const m = EG.dossierPS(S, f) - EG.seuil(f), cap = EG.plafond(f);
     if (f.k === 'licence' && f.acc >= 55) return m > -12 ? ['Très bonnes', 'ok'] : ['Incertaines', 'mid'];
@@ -270,7 +272,7 @@
     const ps = S.ps; ps.res = [];
     for (const id of ps.voeux) {
       const f = EG.CATI[id]; if (!f) continue;
-      let m = EG.dossierPS(S, f) - EG.seuil(f) + R.n(0, 3.5);
+      let m = EG.dossierPS(S, f) - EG.seuil(f) + R.n(0, 4.5);
       if (!R.ch(EG.plafond(f))) m -= 25;
       let st;
       if (f.k === 'licence' && f.acc >= 55) st = m > -4 ? 'oui' : m > -14 ? 'ouisi' : 'attente';
@@ -283,7 +285,7 @@
   EG.tourSuivantPS = function (S) {
     const ps = S.ps; ps.tour++;
     for (const r of ps.res) if (r.st === 'attente') {
-      r.m += 0.7 + R.r() * 1.1;
+      r.m += 0.3 + R.r() * 0.8;
       r.rang = Math.max(1, Math.round(r.rang * (0.55 + R.r() * 0.3)));
       if (r.m > 0) { r.st = 'oui'; r.rang = 0; }
     }

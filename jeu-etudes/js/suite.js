@@ -264,7 +264,8 @@
   EG.concoursPrepa = function (S) {
     const c = S.cur, f = c.f, classe = (c.choix.classe || f.fil).replace('*', ''), star = (c.choix.classe || '').includes('*');
     const moy = c.notes.reduce((a, b) => a + b, 0) / c.notes.length;
-    const sc = r1(moy + 2.5 + (S.st.niv - 70) / 8 + (f.pres - 80) / 20 + (star ? 0.8 : 0) + (c.cube ? 0.7 : 0) + R.n(0, 0.8));
+    // rang aux concours : le niveau de la prépa pèse lourd, et l'écrit garde une vraie part d'aléa
+    const sc = r1(moy + 3.2 + (S.st.niv - 80) / 9 + (f.pres - 99) / 8 + (star ? 0.8 : 0) + (c.cube ? 0.7 : 0) + R.n(0, 1.2));
     const banques = EG.BANQUES[classe] || EG.BANQUES.MP;
     const ecoles = EG.ECOLES_PP.filter(e => banques.includes(e.b)).sort((a, b) => b.pres - a.pres);
     const adm = ecoles.filter(e => sc >= e.seuil + (EG.FILIERES[f.fil].techno ? -0.8 : 0));
@@ -322,7 +323,7 @@
     if (f.k === 'cine' || f.tags.includes('journalisme')) D += S.eng.arts * 0.5 + S.st.cult / 20;
     return D;
   };
-  EG.chanceSup = (S, f) => { const m = EG.dossierSup(S, f) - EG.seuil(f); return cl(EG.plafond(f) / (1 + Math.exp(-m / 3)), 0.01, 0.97); };
+  EG.chanceSup = (S, f) => { const m = EG.dossierSup(S, f) - EG.seuil(f); return cl(EG.plafond(f) / (1 + Math.exp(-m / 4.5)), 0.01, 0.97); };
   EG.chanceConcours = function (S, c) {
     const moy = EG.moyCursus(S);
     let b = 0;
