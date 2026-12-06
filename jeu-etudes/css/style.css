@@ -95,10 +95,10 @@ body[data-phase=crea] .top { justify-content: space-between; }
 .rail { position: relative; height: 26px; margin: 0 6px; }
 .rail::before { content: ''; position: absolute; left: 0; right: 0; top: 11px; height: 4px; border-radius: 4px; background: repeating-linear-gradient(90deg, var(--line) 0 6px, transparent 6px 12px); }
 .seg { position: absolute; top: 9px; height: 8px; border-radius: 8px; background: var(--ink3); }
-.seg.ly { background: var(--ly); } .seg.sup { background: var(--sup); } .seg.pro { background: var(--pro); } .seg.star { background: var(--star); } .seg.fin { background: var(--ink2); }
+.seg.ly { background: var(--ly); } .seg.sup { background: var(--sup); } .seg.pro { background: var(--pro); } .seg.star { background: var(--star); } .seg.pol { background: var(--ly); } .seg.fin { background: var(--ink2); }
 .sta { position: absolute; top: 4px; width: 18px; height: 18px; min-height: 0; padding: 0; margin-left: -9px; border-radius: 50%; background: var(--bg); box-shadow: inset 0 0 0 4px var(--ink3); }
 .sta::after { content: ''; position: absolute; inset: -13px; }
-.sta.ly { box-shadow: inset 0 0 0 4px var(--ly); } .sta.sup { box-shadow: inset 0 0 0 4px var(--sup); } .sta.pro { box-shadow: inset 0 0 0 4px var(--pro); } .sta.star { box-shadow: inset 0 0 0 4px var(--star); } .sta.fin { box-shadow: inset 0 0 0 4px var(--ink2); }
+.sta.ly { box-shadow: inset 0 0 0 4px var(--ly); } .sta.sup { box-shadow: inset 0 0 0 4px var(--sup); } .sta.pro { box-shadow: inset 0 0 0 4px var(--pro); } .sta.star { box-shadow: inset 0 0 0 4px var(--star); } .sta.pol { box-shadow: inset 0 0 0 4px var(--ly); } .sta.fin { box-shadow: inset 0 0 0 4px var(--ink2); }
 .sta:hover { transform: scale(1.25); }
 .moi { position: absolute; top: -10px; transform: translateX(-50%); width: 34px; height: 34px; border-radius: 50%; background: var(--ink); color: var(--bg); display: grid; place-items: center; font: 800 14px var(--h); box-shadow: 0 0 0 4px var(--bg); pointer-events: none; transition: left .6s cubic-bezier(.3, .8, .3, 1); }
 .ticks { position: relative; height: 18px; margin: 6px 6px 0; }
@@ -445,3 +445,8 @@ details[open] > summary::before { transform: rotate(45deg); }
   .star-offer { grid-template-columns: 1fr; }
   .star-offer button { grid-row: auto; grid-column: 1; margin-top: 10px; }
 }
+/* Carrière politique */
+.polb { align-items: center; }
+.polb b { flex: 1 1 100%; font-size: 20px; }
+.polb .jauge { flex: 1 1 120px; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; display: block; }
+.polb .jauge i { display: block; height: 100%; background: var(--ly); border-radius: 99px; }

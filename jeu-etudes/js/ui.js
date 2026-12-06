@@ -30,7 +30,7 @@
     el.innerHTML = h;
   }
   // ---------- Image principale : la ligne de vie ----------
-  const PH = { ly: 'Lycée', sup: 'Études', pro: 'Carrière', star: 'Talent', fin: 'Fin' };
+  const PH = { ly: 'Lycée', sup: 'Études', pro: 'Carrière', star: 'Talent', pol: 'Politique', fin: 'Fin' };
   function ligne() {
     const el = $('#ligne');
     if (!S) { el.hidden = true; return; }
@@ -80,7 +80,7 @@
   const vies = () => { try { return JSON.parse(localStorage.getItem(KEY + '-vies') || '[]'); } catch (e) { return []; } };
   function archiver() {
     if (!S || S.archive) return; S.archive = 1;
-    const l = vies(); l.unshift({ p: S.perso.prenom, dep: S.perso.dep, t: EG.titreVie(S)[0], d: EG.NIV_LABEL[EG.nivMax(S)], m: S.epargne - S.dette, j: (S.hist.filter(h => h.type === 'pro' || h.type === 'star').pop() || {}).titre || '' });
+    const l = vies(); l.unshift({ p: S.perso.prenom, dep: S.perso.dep, t: EG.titreVie(S)[0], d: EG.NIV_LABEL[EG.nivMax(S)], m: S.epargne - S.dette, j: (S.hist.filter(h => h.type === 'pro' || h.type === 'star' || h.type === 'pol').pop() || {}).titre || '' });
     try { localStorage.setItem(KEY + '-vies', JSON.stringify(l.slice(0, 8))); } catch (e) { }
   }
   function vCreation() {
@@ -386,13 +386,15 @@
     const tal = j && j.talent, D = tal ? EG.disc(S.tal.d) : null;
     const pays = j && j.pays ? EG.PAYS[j.pays].n : '';
     const sous = U.car.act === 'cpf' ? `<select data-c="caropt" aria-label="Formation">${EG.CPF.map(c => `<option value="${c[0]}" ${U.car.opt === c[0] ? 'selected' : ''}>${esc(c[1])}</option>`).join('')}</select>` :
-      U.car.act === 'demenager' ? `<select data-c="caropt" aria-label="Ville">${villesDem().map(v => `<option ${U.car.opt === v ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select>` : '';
+      U.car.act === 'demenager' ? `<select data-c="caropt" aria-label="Ville">${villesDem().map(v => `<option ${U.car.opt === v ? 'selected' : ''}>${esc(v)}</option>`).join('')}</select>` :
+      U.car.act === 'pol_adherer' ? `<select data-c="caropt" aria-label="Famille politique">${EG.FAMILLES.map(f => `<option value="${f[0]}" ${U.car.opt === f[0] ? 'selected' : ''}>${esc(f[1])}</option>`).join('')}</select>` : '';
+    const P = S.pol && !S.pol.retire ? S.pol : null, polb = P ? `<div class="boite polb"><span>${esc((EG.FAMILLES.find(f => f[0] === P.fam) || ['', 'Politique'])[1])}</span><b>${esc(EG.polTitre(S))}</b><small>Poids dans le parti</small><i class="jauge"><i style="width:${Math.round(P.poids)}%"></i></i><small>${Math.round(P.poids)}/100</small></div>` : '';
     const prim = acts.slice(0, 4), sec = acts.slice(4);
     const act = a => `<label class="item cand ${U.car.act === a.id ? 'on' : ''} ${a.off ? 'off' : ''}"><input type="radio" name="act" data-c="caract" value="${esc(a.id)}" ${U.car.act === a.id ? 'checked' : ''} ${a.off ? 'disabled' : ''}><span><b>${esc(a.l)}</b><span class="fc-e">${esc(a.d)}</span></span></label>`;
     const hero = j ? `<div class="job ${tal ? 'star' : ''}"><div><small>${esc(j.emp)} · ${esc(j.v)}${pays ? ', ' + esc(pays) : ''}</small><h1>${esc(j.n)}</h1></div><div class="sal"><b>${big(j.sal)}</b><span>brut par an${j.sal ? ' · ≈ ' + EG.eur(j.sal * (tal ? 0.72 : EG.NET[j.st]) / 12) + ' net/mois' : ''}</span></div></div>`
       : `<div class="job"><div><small>${S.annee}</small><h1>Sans emploi</h1></div></div>`;
     return `<section class="carte-p">${hero}
-      ${tal ? echelle(D, S.tal.st) : ''}${S.boite ? `<div class="boite"><span>Valeur de ton entreprise</span><b>${big(S.boite.val)}</b><small>ta part : ${Math.round(S.boite.parts * 100)} %</small></div>` : ''}
+      ${tal ? echelle(D, S.tal.st) : ''}${polb}${S.boite ? `<div class="boite"><span>Valeur de ton entreprise</span><b>${big(S.boite.val)}</b><small>ta part : ${Math.round(S.boite.parts * 100)} %</small></div>` : ''}
       ${courbe()}
       <span class="lab">Cette année</span><div class="liste">${prim.map(act).join('')}</div>${sec.length ? `<details class="plusopt" ${sec.some(a => a.id === U.car.act) ? 'open' : ''}><summary>Autres décisions</summary><div class="liste">${sec.map(act).join('')}</div></details>` : ''}
       ${sous ? `<div class="sous">${sous}</div>` : ''}
@@ -413,6 +415,7 @@
     return `<section class="carte-p fin"><small>La vie de ${esc(S.perso.prenom)}</small><h1 class="titre-vie">${esc(tv[0])}</h1><p class="desc">${esc(tv[1])} ${esc(mob)}</p>
       <div class="kpi4"><div><b>${esc(EG.NIV_LABEL[EG.nivMax(S)])}</b><span>diplôme</span></div><div><b>${big(S.carr.cumul)}</b><span>gagnés en tout</span></div><div><b>${big(S.epargne - S.dette)}</b><span>patrimoine</span></div><div><b>${sat}/100</b><span>satisfaction</span></div></div>
       ${courbe()}
+      ${S.pol ? `<p>Carrière politique : ${esc(S.pol.best >= 7 ? 'président(e) de la République' + (S.pol.termes >= 2 ? ', deux mandats' : '') : S.pol.best >= 6 ? 'Premier(ère) ministre' : S.pol.best >= 5 ? 'ministre' : S.pol.best >= 4 ? 'député(e)' : S.pol.best >= 3 ? 'maire' : S.pol.best >= 2 ? 'conseiller(ère) municipal(e)' : 'militant(e)')}.</p>` : ''}
       ${S.tal ? `<p>${esc(EG.disc(S.tal.d).n)} : meilleur niveau atteint, <b>${esc(EG.disc(S.tal.d).paliers[S.tal.best])}</b>.</p>` : ''}
       <span class="lab">Diplômes</span><ul class="lignes">${S.dipl.map(d => `<li><b>${esc(d.n)}</b> · ${d.an}</li>`).join('') || '<li>Aucun diplôme du supérieur.</li>'}</ul>
       <div class="nav2"><button class="sec" data-a="nouvelle">Voir le tirage</button><button class="go" data-a="reset">Nouvelle vie au hasard</button></div></section>`;
@@ -494,7 +497,7 @@
         const n = a === 'auto5' ? 5 : 1, lignes = []; let r = null;
         for (let i = 0; i < n; i++) {
           const actId = a === 'auto5' ? (S.job && S.job.talent ? 't_normal' : 'normal') : U.car.act;
-          const opt = actId.startsWith('promo:') ? EG.actionsCarriere(S).find(x => x.id === actId) : U.car.opt || (actId === 'cpf' ? EG.CPF[0][0] : actId === 'demenager' ? villesDem()[0] : '');
+          const opt = actId.startsWith('promo:') ? EG.actionsCarriere(S).find(x => x.id === actId) : U.car.opt || (actId === 'cpf' ? EG.CPF[0][0] : actId === 'demenager' ? villesDem()[0] : actId === 'pol_adherer' ? EG.FAMILLES[2][0] : '');
           r = EG.anneeCarriere(S, actId, opt);
           if (r.redirect) { U.bilan = null; U.sel = new Set(); U.grp = null; U.car.act = null; return go(); }
           lignes.push(...r.lignes.map(l => (n > 1 ? (S.annee - 1) + ' · ' : '') + l));
