@@ -1,0 +1,482 @@
+{
+ "title": "Léo et la confiture de mamie",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans ce village, on achète à son ennemi",
+ "legende": "Dans ce village, on doit acheter quelque chose à son pire ennemi… et celui de Léo, c'est le Baron. Histoire touchante, regarde jusqu'à la fin 🫙 Toi, tu achèterais quoi à ton pire ennemi ? #histoire #histoiretouchante #danscevillage #marche #pardon #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, on doit acheter quelque chose à son pire ennemi. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le boulanger achète ses clous au forgeron. Ils se détestent.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": -1.1
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 1.1
+    }
+   ]
+  },
+  {
+   "text": "Voici le classement. Le Baron, tout en haut. Léo, tout en bas.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Le pire ennemi de Léo, c'est le Baron, qui se moque de lui.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.9,
+     "parle": true,
+     "bulle": "Dégage, mendiant !"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Ce matin, c'est le jour du marché. Léo n'a que deux pièces.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Mamie installe son petit stand : douze pots de confiture.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Le Baron lit la liste des ennemis. Son pire ennemi ? La grand-mère de Léo.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque",
+     "parle": true,
+     "bulle": "ELLE ?!"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Il la déteste : elle seule se souvient de lui quand il n'avait rien.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "colere"
+    }
+   ]
+  },
+  {
+   "text": "Léo doit acheter un balai au Baron : cinq cents euros.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.9,
+     "parle": true,
+     "bulle": "Cinq cents euros !"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Léo baisse la tête. Sans balai, il sera chassé du marché.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "De l'autre côté de la place, le Baron s'approche du stand de mamie.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche",
+     "x": -0.9
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Il prend un pot, goûte du bout du doigt, pour en finir vite.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "neutre",
+     "objet": "cadeau"
+    }
+   ]
+  },
+  {
+   "text": "Et il se fige. Sa canne tombe par terre.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "C'est la confiture de sa maman. Exactement la même recette.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Mamie sourit. Elle faisait cette confiture avec sa maman.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Je me souviens."
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Il achète les douze pots, dix fois leur prix.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "sac",
+     "x": -0.9
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Puis il revient vers Léo. Le balai coûte deux pièces, finalement.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.9,
+     "parle": true,
+     "bulle": "Deux pièces. Cadeau."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Léo lui donne ses deux pièces, et ils se serrent la main.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Le soir, un nouveau classement s'affiche sur la place.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ],
+   "classement": {
+    "lignes": [
+     [
+      "1",
+      "LE BARON",
+      "998 M€"
+     ],
+     [
+      "2",
+      "LE NOTAIRE",
+      "14 M€"
+     ],
+     [
+      "3",
+      "MADAME ROSE",
+      "8 M€"
+     ],
+     [
+      "...",
+      "",
+      ""
+     ],
+     [
+      "118",
+      "LÉO",
+      "7 200 €"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Léo passe de deux cent quarante-septième à cent dix-huitième.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Dimanche, le Baron frappe chez eux, un pot vide dans les mains.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "objet": "cadeau",
+     "x": 0.9,
+     "anim": "entre_droite"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Mamie lui murmure quelque chose à l'oreille. Léo n'entend pas.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Mais le Baron éclate de rire, puis de larmes.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Depuis, tous les dimanches, ils font la confiture ensemble.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.0
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Et toi, que tu achèterais à ton pire ennemi ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Que tu achèterais",
+    "à ton pire ennemi ?"
+   ]
+  }
+ ]
+}

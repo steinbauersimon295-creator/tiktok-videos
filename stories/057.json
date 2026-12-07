@@ -1,0 +1,137 @@
+{
+ "title": "Léo et le gant sans paire",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+14%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "format": "court",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, on naît avec un gant",
+ "legende": "Dans cette ville, on naît avec un seul gant, l'autre est dans la poche de celui qu'on aimera. Histoire touchante, regarde jusqu'au bout 🧤 Ton autre gant, c'est qui ? #storytime #histoiretouchante #danscetteville #histoirecourte #mamie #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, on naît avec un seul gant. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "L'autre est dans la poche de celui qu'on aimera.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.0,
+     "objet": "fleurs"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Mon gant n'a pas de paire.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "J'ai tout fouillé. En vain.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "marche"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Ce soir, mamie sort un gant : la paire du mien.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "objet": "cadeau"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Elle le gardait depuis mon arrivée, bébé.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Mamie, c'est mon autre gant. Et le tien ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Ton autre gant,",
+    "c'est qui ?"
+   ]
+  }
+ ]
+}

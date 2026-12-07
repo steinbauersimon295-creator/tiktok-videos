@@ -1,0 +1,128 @@
+{
+ "title": "Léo et la marche en plus",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, les escaliers grandissent la nuit",
+ "legende": "Dans cette ville, les escaliers gagnent une marche chaque nuit. Histoire mystère : Léo monte tout en haut, regarde jusqu'à la fin 🌙 Toi, tu monterais ? #storytime #histoiremystere #danscetteville #histoirecourte #escalier #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, les escaliers gagnent une marche chaque nuit. Histoire mystère.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Hier quatorze marches. Aujourd'hui, quinze.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Cette nuit, je monte jusqu'en haut.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "anim": "avance",
+     "parle": true
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Tout en haut, une porte avec mon nom.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Derrière, mon lit. Dedans, moi, en plus vieux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -0.9
+    },
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.9
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Il murmure : redescends, avant que l'escalier te garde.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "gros_plan",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Redescends. Vite."
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Ce matin, il manque une marche. Je sais où.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu serais",
+    "monté ?"
+   ]
+  }
+ ]
+}

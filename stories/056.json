@@ -1,0 +1,417 @@
+{
+ "title": "Léo et la porte qui s'ouvre",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, laisse la porte ouverte",
+ "legende": "Dans ce village, si ta porte s'ouvre toute seule la nuit, tu dois la laisser ouverte. Histoire qui fait peur, regarde jusqu'à la fin 🚪 Toi, tu la fermerais ? #histoire #histoirequifaitpeur #danscevillage #porte #nuit #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, si ta porte s'ouvre seule, laisse-la ouverte. Histoire qui fait peur.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Chez le Baron, sept verrous. Aucun visiteur, même invisible.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Le Baron est premier du classement. Léo, dernier, n'a qu'une porte qui grince.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Cette nuit, le vent hurle. Léo et mamie mangent leur soupe.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.9
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Soudain, clac. La porte s'ouvre. Toute seule. Personne dehors.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "brouillard",
+    "eclair"
+   ]
+  },
+  {
+   "text": "Léo se lève pour la fermer. Mamie lui attrape le bras.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "LAISSE-LA OUVERTE."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Le froid entre. La bougie vacille. Un pas résonne.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "sombre",
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo se cache sous la table. Il voit deux petits pieds nus, tout pâles.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Les pieds avancent jusqu'au feu. Une petite voix murmure : j'ai froid.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "fantome",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "J'ai froid."
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "C'est une petite fille, transparente comme la brume. Elle tremble.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "fantome",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "fixe"
+  },
+  {
+   "text": "Mamie pose sa couverture sur ses épaules. Léo lui tend un bol de soupe.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.0
+    },
+    {
+     "qui": "fantome",
+     "plan": "milieu",
+     "emotion": "triste"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 1.0,
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Le bol se vide doucement. La petite fille sourit enfin.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "fantome",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Dehors, des dizaines d'autres pas. Mais toutes les portes sont verrouillées.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": -1.4
+    },
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 1.4
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "tension"
+   ]
+  },
+  {
+   "text": "Chez le Baron, ça frappe. Toc. Toc. Toc.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "eclair"
+   ]
+  },
+  {
+   "text": "Il hurle : partez ! Les coups continuent. Son salon se couvre de givre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "PARTEZ !"
+    }
+   ],
+   "effets": [
+    "neige",
+    "sombre"
+   ]
+  },
+  {
+   "text": "À l'aube, Léo trouve le Baron assis devant sa maison, tremblant.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.9,
+     "anim": "entre_gauche"
+    }
+   ]
+  },
+  {
+   "text": "Il a passé la nuit dehors. Ses sept verrous l'ont enfermé dehors.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Léo lui prête son manteau. Pourquoi chez toi, la nuit était douce ?",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Pourquoi chez toi ?"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Ils ne venaient pas nous faire peur. Ils cherchaient juste une porte ouverte.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "neutre",
+     "parle": true
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Depuis ce jour, le Baron laisse sa porte ouverte. Même son portail.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Mais ce soir, sur le seuil de Léo, une nouvelle empreinte. Plus grande. Celle d'un adulte.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Et dans la maison, quelqu'un a mis la table pour quatre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "sombre",
+    "tension"
+   ]
+  },
+  {
+   "text": "Et toi, tu laisserais ta porte ouverte ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu laisserais",
+    "ta porte ouverte ?"
+   ]
+  }
+ ]
+}
