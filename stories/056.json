@@ -1,7 +1,7 @@
 {
  "title": "Léo et la porte qui s'ouvre",
  "voice": "fr-FR-VivienneMultilingualNeural",
- "rate": "+8%",
+ "rate": "+12%",
  "heros": "Léo",
  "emotion": "peur et mystère",
  "format": "long",
@@ -99,7 +99,7 @@
    ]
   },
   {
-   "text": "Soudain, clac. La porte s'ouvre. Toute seule. Personne dehors.",
+   "text": "Soudain, clac : la porte s'ouvre toute seule. Personne dehors.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "text": "Le froid entre. La bougie vacille. Un pas résonne.",
+   "text": "Le froid entre, la bougie vacille, un pas résonne.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -250,7 +250,7 @@
    ]
   },
   {
-   "text": "Chez le Baron, ça frappe. Toc. Toc. Toc.",
+   "text": "Chez le Baron, ça frappe : toc, toc, toc.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -333,7 +333,7 @@
    ]
   },
   {
-   "text": "Ils ne venaient pas nous faire peur. Ils cherchaient juste une porte ouverte.",
+   "text": "Ils ne venaient pas faire peur. Ils cherchaient une porte ouverte.",
    "decor": "village_jour",
    "persos": [
     {
@@ -360,7 +360,7 @@
    ]
   },
   {
-   "text": "Mais ce soir, sur le seuil de Léo, une nouvelle empreinte. Plus grande. Celle d'un adulte.",
+   "text": "Mais ce soir, sur le seuil de Léo, une empreinte plus grande. Celle d'un adulte.",
    "decor": "maison_nuit",
    "persos": [
     {
