@@ -1,0 +1,465 @@
+{
+ "title": "Léo et la voix de mamie",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, on peut vendre sa voix",
+ "legende": "Dans cette ville, on peut vendre sa voix au plus riche. La grand-mère de Léo a fait un choix pour lui… Histoire triste, regarde jusqu'à la fin 🥺 Toi, tu aurais vendu ta voix pour quelqu'un ? #histoire #histoiretriste #danscetteville #grandmere #sacrifice #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, on peut vendre sa voix au plus riche. Histoire triste.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Une belle voix vaut une fortune.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9,
+     "objet": "sac"
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Et chaque soir, le Baron chante avec toutes les voix qu'il a achetées.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Léo est tout en bas. Mais il a un trésor : la voix de sa grand-mère.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true
+    }
+   ],
+   "classement": true,
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Chaque soir, elle lui chante la même berceuse.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "x": 0.6
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Mais cet hiver, Léo tombe malade. Les médicaments coûtent trop cher.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    },
+    {
+     "qui": "medecin",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 1.2
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Un matin, Léo se réveille guéri. Des médicaments sont sur la table.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "anim": "saute"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Il court vers sa grand-mère. Elle sourit. Mais elle ne dit rien.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Mamie, je suis guéri !"
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Elle prend un papier et écrit : je vais bien.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "objet": "lettre"
+    }
+   ],
+   "camera": "fixe"
+  },
+  {
+   "text": "Léo comprend. Elle a vendu sa voix. Pour lui.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Ce soir-là, sur la place, le Baron chante. Avec la berceuse de mamie.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -1.0
+    }
+   ],
+   "camera": "recul"
+  },
+  {
+   "text": "Léo serre les poings. Il veut la racheter. Mais il n'a rien.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Alors il frappe au portail du Baron.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "colere",
+     "anim": "avance"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Je n'ai pas d'argent. Prends ma voix, rends-lui la sienne.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Prends ma voix. Rends-lui sa voix."
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Le Baron sourit. Une voix jeune, ça vaut de l'or.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ]
+  },
+  {
+   "text": "Le soir même, mamie retrouve sa voix. Et Léo perd la sienne.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "eclair"
+   ]
+  },
+  {
+   "text": "Elle pleure. Elle chante la berceuse, plus doucement que jamais.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "x": 0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.7
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Léo ne peut plus chanter avec elle. Alors il écrit, sur un petit papier.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "lettre"
+    }
+   ],
+   "camera": "fixe"
+  },
+  {
+   "text": "Maintenant, c'est toi qui chantes pour nous deux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Au printemps, le Baron montre à Léo sa collection.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.9
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.9,
+     "anim": "marche"
+    }
+   ],
+   "titre": "Au printemps"
+  },
+  {
+   "text": "Des centaines de petits flacons. Dans chacun, une voix qui murmure.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "effets": [
+    "etoile",
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Léo lit les étiquettes, une par une. Puis il s'arrête.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Sur un flacon tout poussiéreux, il y a écrit : la maman de Léo.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo n'a jamais entendu la voix de sa mère. Pas une seule fois.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Doit-il ouvrir ce flacon ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Doit-il ouvrir",
+    "le flacon ?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "title": "Léo et la neige des pauvres",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, il neige chez les pauvres",
+ "legende": "Dans cette ville, la neige ne tombe que sur les maisons des pauvres. Le Baron en riait… jusqu'à l'idée de Léo. Histoire touchante, regarde jusqu'à la fin ❄️ Tu aurais ouvert ta porte au Baron ? #histoire #histoiretouchante #danscetteville #neige #noel #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, la neige ne tombe que sur les maisons des pauvres. Histoire touchante.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Chez les riches, il fait toujours beau. Pas un seul flocon.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.7,
+     "parle": true,
+     "bulle": "Ha ha, la neige des pauvres"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Tout en haut, le Baron se moque des toits blancs.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Tout en bas, il y a Léo. Son toit croule sous la neige.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true,
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Ce matin, sa grand-mère annonce : plus de bois pour l'hiver.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Plus de bois, mon grand."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Un sac de bois coûte cinquante euros. Léo a zéro euro.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Il regarde dehors. La neige tombe, tombe, tombe. Gratuite.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Et soudain, il a une idée.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Les enfants des riches n'ont jamais vu un bonhomme de neige.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    },
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Léo accroche une pancarte devant chez lui : la fête de la neige. Entrée libre.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "bulle": "Fête de la neige !"
+    }
+   ],
+   "effets": [
+    "neige",
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le premier jour, une petite fille arrive. Puis dix enfants. Puis cent.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "court",
+     "x": -1.2
+    },
+    {
+     "qui": "fille",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0,
+     "anim": "saute"
+    },
+    {
+     "qui": "garcon",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.2,
+     "anim": "court"
+    }
+   ],
+   "effets": [
+    "neige",
+    "confettis"
+   ]
+  },
+  {
+   "text": "Les parents suivent, avec du chocolat chaud, du bois et des gâteaux.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9,
+     "objet": "cadeau"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9,
+     "objet": "cadeau"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Les voisins pauvres ouvrent leurs portes. Toute la rue devient une immense fête.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.2
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.2
+    }
+   ],
+   "effets": [
+    "neige",
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Mais le Baron n'aime pas ça. Plus personne ne vient chez lui.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Alors il éteint son chauffage, pour attirer la neige.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "anim": "bras_leves"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "La neige ne vient pas. Le froid, si.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Une nuit, quelqu'un frappe chez Léo. C'est le Baron, gelé, tout seul.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.6,
+     "anim": "tremble"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.7
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Grand-mère regarde Léo. Celui qui s'est moqué d'eux toute sa vie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.8
+    }
+   ],
+   "camera": "fixe"
+  },
+  {
+   "text": "Léo ouvre grand la porte.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Entre, il fait chaud."
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Autour du feu, le Baron boit son chocolat. Et il rit, enfin.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.2
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.2
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Le lendemain, il livre un camion de bois à chaque maison de la rue.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "cadeau",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ],
+   "titre": "Le lendemain",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Et au classement de la fête, Léo est premier.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "saute"
+    }
+   ],
+   "effets": [
+    "confettis"
+   ],
+   "classement": {
+    "titre": "CLASSEMENT DE LA FETE",
+    "lignes": [
+     [
+      "1",
+      "LÉO",
+      "100 bonhommes"
+     ],
+     [
+      "2",
+      "MAMIE",
+      "40 gâteaux"
+     ],
+     [
+      "3",
+      "LE BARON",
+      "1 camion"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Puis, au-dessus du château, un premier flocon tombe. Doucement.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "effets": [
+    "neige",
+    "etoile"
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Le Baron est-il devenu pauvre ? Ou son cœur a-t-il changé ?",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Toi, tu aurais ouvert ta porte au Baron ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "neige",
+    "coeurs"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu lui aurais",
+    "ouvert ?"
+   ]
+  }
+ ]
+}

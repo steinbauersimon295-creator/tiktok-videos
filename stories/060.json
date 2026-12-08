@@ -1,0 +1,480 @@
+{
+ "title": "Léo et les trois coups de minuit",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, n'éteins jamais ta lumière",
+ "legende": "Dans ce village, toutes les fenêtres doivent rester allumées jusqu'à minuit, sinon on frappe trois coups à ta porte. Histoire qui fait peur, regarde jusqu'à la fin 😨 Toi, tu aurais ouvert ? #histoire #histoirequifaitpeur #danscevillage #minuit #lumiere #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, toutes les fenêtres restent allumées jusqu'à minuit. Histoire qui fait peur.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Car celui qui éteint trop tôt entend frapper trois coups à sa porte.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble",
+     "objet": "lampe"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Ici, l'électricité appartient au plus riche.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Tout en bas, il y a Léo. Facture impayée.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Ce soir, le Baron coupe le courant. Une seule maison s'éteint. Celle de Léo.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Pas d'argent, pas de lumière."
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Sa grand-mère lui serre la main. Elle tremble.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Surtout, n'ouvre pas."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Onze heures. Le village entier est silencieux.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "loin",
+     "emotion": "peur"
+    }
+   ],
+   "titre": "23 H 00",
+   "effets": [
+    "brouillard"
+   ],
+   "camera": "recul"
+  },
+  {
+   "text": "Puis, trois coups. Lents. Contre la porte.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "eclair"
+   ]
+  },
+  {
+   "text": "Sous la porte, quelqu'un glisse une lettre. Dessus, quatre mots.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "objet": "lettre"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Tu es le seul.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur",
+     "bulle": "Tu es le seul..."
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo n'ouvre pas. Mais il ne ferme plus les yeux de la nuit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Au matin, devant chez lui, des traces de pas dans la boue.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "anim": "marche"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Elles traversent tout le village, et s'arrêtent devant le grand portail du Baron.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le soir suivant, Léo ne se cache pas. Il attend dehors, sa lampe à la main.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "À onze heures, une silhouette sort du brouillard. Une capuche. Des yeux qui brillent.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.9,
+     "anim": "entre_droite"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Elle lève la main pour frapper. Léo allume sa lampe, droit sur elle.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.8,
+     "objet": "lampe"
+    },
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Les yeux qui brillent ? Deux petites ampoules cousues sur la capuche.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ],
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Et sous la capuche, il y a le Baron.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Depuis des années, il terrorise le village. Pour que chacun paie plus d'électricité.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "C'était toi, depuis le début !"
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le lendemain soir, sur la place, tout le village éteint ses lumières. En riant.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.3
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.3
+    }
+   ],
+   "effets": [
+    "confettis"
+   ],
+   "titre": "Le lendemain"
+  },
+  {
+   "text": "Le Baron, lui, passe la nuit au poste de police.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Enfin, Léo s'endort dans le noir, à côté de sa grand-mère.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "À minuit pile, trois coups frappent à la porte.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Lents. Exactement les mêmes. Mais le Baron est enfermé, à l'autre bout du village.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "sombre"
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Alors, qui frappe ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Alors...",
+    "qui frappe ?"
+   ]
+  }
+ ]
+}

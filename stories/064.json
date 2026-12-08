@@ -1,0 +1,137 @@
+{
+ "title": "Léo et la main de mamie",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "format": "court",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, une main dit tout",
+ "legende": "Dans cette ville, tenir la main de quelqu'un fait entendre ses pensées. Léo prend celle de sa grand-mère… Histoire touchante, regarde jusqu'au bout 🥹 Tu tiendrais la main de qui ? #storytime #histoiretouchante #danscetteville #histoirecourte #mamie #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, tenir une main fait entendre les pensées. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Le maire porte toujours des gants.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Mamie dit que tout va bien.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Tout va bien !"
+    }
+   ]
+  },
+  {
+   "text": "Je prends sa main. Elle pense : pourvu qu'il ne voie pas le frigo vide.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Je vends mon vélo.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "marche",
+     "objet": "sac"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Le soir, frigo plein. Mamie prend ma main.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Et elle entend : tout va bien, mamie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu tiendrais",
+    "la main de qui ?"
+   ]
+  }
+ ]
+}

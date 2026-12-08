@@ -1,0 +1,146 @@
+{
+ "title": "Léo et la marmite de mamie",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "format": "court",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, ton chapeau fait ta fortune",
+ "legende": "Dans cette ville, plus ton chapeau est grand, plus tu es riche… et Léo n'a pas de chapeau. Histoire drôle, regarde jusqu'à la fin 😂 Tu mettrais quoi sur ta tête, toi ? #histoire #histoiredrole #danscetteville #histoirecourte #chapeau #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, plus ton chapeau est grand, plus tu es riche. Histoire drôle.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Mamie porte une tour sur la tête.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "saute"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Zéro chapeau. Alors je mets une marmite.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Ma marmite !"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Un coup de vent. Tous les chapeaux s'envolent.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": -1.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "choque",
+     "x": 1.0
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Sauf ma marmite. Je suis premier !",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "bras_leves"
+    }
+   ],
+   "effets": [
+    "confettis"
+   ],
+   "classement": {
+    "lignes": [
+     [
+      "1",
+      "LÉO",
+      "1 marmite"
+     ],
+     [
+      "2",
+      "LE MAIRE",
+      "0 chapeau"
+     ],
+     [
+      "3",
+      "MAMIE",
+      "0 tour"
+     ]
+    ]
+   }
+  },
+  {
+   "text": "Le lendemain, le maire vend des marmites. Très cher.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Trois mille euros !"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Et toi, tu porterais quoi ?",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "malin"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu porterais",
+    "quoi ?"
+   ]
+  }
+ ]
+}

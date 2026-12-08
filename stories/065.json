@@ -1,0 +1,135 @@
+{
+ "title": "Léo et l'appel de demain",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, tu reçois ton propre appel",
+ "legende": "Dans cette ville, chaque soir, ton téléphone sonne et c'est toi, demain, qui t'appelles. Histoire mystère, regarde jusqu'à la fin 📞 Toi, tu aurais décroché ? #histoire #histoiremystere #danscetteville #histoirecourte #telephone #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, chaque soir, tu reçois un appel de toi-même. Histoire mystère.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "objet": "telephone"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le toi de demain dit quoi éviter. Personne ne rate son bus.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9,
+     "objet": "telephone"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Ce soir, ma voix chuchote : ne décroche plus.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "telephone"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Le lendemain, ça sonne.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Je ne décroche pas.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Depuis, plus personne ne reçoit d'appel. Sauf moi.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "telephone"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Et la voix n'est plus la mienne. Tu décrocherais ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu",
+    "décrocherais ?"
+   ]
+  }
+ ]
+}
