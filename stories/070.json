@@ -1,0 +1,129 @@
+{
+ "title": "Léo et le bébé qui crie plus fort",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "format": "court",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, crier donne toujours raison",
+ "legende": "Dans cette ville, celui qui crie le plus fort a raison. Léo chuchote… mais il a une arme secrète ! Histoire drôle, regarde jusqu'au bout 😂 Tu aurais voté pour lui ? #storytime #histoiredrole #danscetteville #histoirecourte #bebe #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, celui qui crie le plus fort a raison. Histoire drôle.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le boulanger hurle : mon pain est tendre !",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "Mon pain est tendre !"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Je chuchote : j'ai tort.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron hurle : cette maison est à moi !",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "Cette maison est à moi !"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "J'emprunte le bébé de la voisine.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.8
+    },
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Un cri. Les vitres tremblent. Le Baron fuit.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Aaaah !"
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.9,
+     "anim": "court"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Depuis, le maire s'appelle Gaston. Il a six mois.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "confettis",
+    "etoile"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu voterais",
+    "pour Gaston ?"
+   ]
+  }
+ ]
+}

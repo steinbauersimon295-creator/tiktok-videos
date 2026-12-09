@@ -1,0 +1,450 @@
+{
+ "title": "Léo et le maire des besoins",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, le maire devine vos besoins",
+ "legende": "Dans cette ville, le maire doit savoir de quoi chacun a besoin. Le Baron triche, mais Léo, lui, sait regarder… Histoire touchante, regarde jusqu'à la fin 🥹 De quoi as-tu besoin, toi ? #histoire #histoiretouchante #danscetteville #entraide #voisins #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, le maire doit savoir de quoi chacun a besoin. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Cette année, le vieux maire part. Le Baron veut sa chaise.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Tout en haut du classement, le Baron. Tout en bas, Léo.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Le Baron n'écoute personne. Il paie des espions devant chaque porte.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "voleur",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.8,
+     "objet": "lampe"
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo, lui, livre le pain tous les matins, de maison en maison.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "anim": "marche",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Il remarque tout. Madame Rose a mal au dos. Paul n'a plus de lunettes.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -1.3
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 1.3
+    }
+   ]
+  },
+  {
+   "text": "Mamie le pousse : tu les connais mieux que personne.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Inscris-toi, mon grand."
+    }
+   ]
+  },
+  {
+   "text": "Le Baron éclate de rire. Un pauvre, maire ? Jamais !",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Un pauvre maire ?"
+    }
+   ]
+  },
+  {
+   "text": "Le jour de l'épreuve, toute la ville se rassemble autour de la fontaine.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.3
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.3
+    }
+   ],
+   "camera": "recul",
+   "titre": "L'épreuve"
+  },
+  {
+   "text": "Le vieux maire désigne un habitant. Une erreur, et le candidat est éliminé.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "neutre",
+     "parle": true
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le Baron lit en secret. Un coussin ! Des lunettes ! Tout est juste.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "La foule applaudit, mal à l'aise. Le Baron touche déjà la chaise.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "anim": "bras_leves"
+    }
+   ]
+  },
+  {
+   "text": "Puis le vieux maire se montre lui-même. De quoi a-t-il besoin, lui ?",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "gros_plan",
+     "emotion": "neutre",
+     "parle": true
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Le Baron panique. Ses espions n'écoutent pas chez le maire.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Une grande maison !"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Le vieux maire secoue la tête. Il regarde Léo.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo se souvient : chaque jeudi, le maire joue seul aux cartes.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Doucement, Léo répond : d'un ami pour jouer aux cartes.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "parle": true,
+     "bulle": "D'un ami pour jouer aux cartes."
+    }
+   ]
+  },
+  {
+   "text": "Le vieux maire reste muet. Une larme glisse sur sa joue.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Un carnet ne dit pas les besoins des autres. Il faut regarder.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Les espions s'enfuient. Le Baron baisse la tête.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "voleur",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9,
+     "anim": "court"
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo devient maire. Première décision : un grand banc sur la place.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "bras_leves"
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Le soir, le vieux maire s'y assoit. Dix voisins le rejoignent.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.3
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.3
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Et toi, de quoi as-tu besoin ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "De quoi as-tu",
+    "besoin ?"
+   ]
+  }
+ ]
+}

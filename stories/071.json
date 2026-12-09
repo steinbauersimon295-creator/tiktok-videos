@@ -1,0 +1,140 @@
+{
+ "title": "Léo et la treizième statue",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, les statues bougent la nuit",
+ "legende": "Dans cette ville, les statues de la place changent de pose la nuit. Ce soir, il y en a une de trop… Histoire mystère, regarde jusqu'au bout 😨 Tu l'aurais remarqué ? #histoire #histoiremystere #danscetteville #histoirecourte #statue #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, les statues bougent la nuit. Histoire mystère.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le maire en compte douze.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Ce soir, il y en a treize.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "La treizième porte mon pull rouge.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.9
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Le lendemain, elle frappe à ma porte.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Mamie ouvre. Elle serre mon sosie dans ses bras.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Et moi, je suis sur la place. Immobile.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "fixe",
+   "effets": [
+    "brouillard",
+    "sombre"
+   ]
+  },
+  {
+   "text": "Treize statues. Tu l'aurais deviné ?",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu l'aurais",
+    "deviné ?"
+   ]
+  }
+ ]
+}

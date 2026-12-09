@@ -1,0 +1,436 @@
+{
+ "title": "Léo et la voix sans prénom",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, ne dis jamais ton prénom",
+ "legende": "Dans ce village, la nuit, ne dis jamais ton prénom. Léo entend la voix de mamie dans le brouillard… Histoire qui fait peur, regarde jusqu'à la fin 😨 Tu aurais répondu ? #storytime #histoirequifaitpeur #danscevillage #brouillard #nuit #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, la nuit, ne dis jamais ton prénom. Histoire qui fait peur.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Un soir, un homme l'a dit. Le brouillard lui a répondu.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Depuis, tous les volets se ferment à huit heures.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Au classement, le Baron est premier, Léo dernier. Et ce soir, Léo est seul.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Mamie n'est pas rentrée. Léo prend sa lampe et sort dans le brouillard.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "anim": "marche",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Soudain, une voix grave murmure derrière lui : dis-moi ton prénom.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8,
+     "objet": "lampe"
+    },
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Dis-moi ton prénom."
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo serre les lèvres. Il ne dira rien. Même si ses jambes tremblent.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Au loin, la voix de mamie l'appelle : Léo ! Viens par ici !",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "loin",
+     "emotion": "neutre",
+     "x": 1.0,
+     "parle": true,
+     "bulle": "Léo ! Viens !"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Mais Léo s'arrête. Mamie ne dirait jamais un prénom la nuit.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "La voix change. Elle devient celle du boulanger. Puis celle du maire.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8,
+     "parle": true
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Elle vole la voix de tous ceux qui ont dit leur prénom.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Léo recule jusqu'au cimetière. Une vieille tombe, sans aucun nom.",
+   "decor": "cimetiere_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Dans le brouillard, deux yeux brillent. J'ai oublié mon prénom, murmure-t-il.",
+   "decor": "cimetiere_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "J'ai oublié mon prénom."
+    }
+   ]
+  },
+  {
+   "text": "Léo comprend. Ce n'est pas un monstre. Personne ne l'a jamais appelé.",
+   "decor": "cimetiere_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Je ne te donnerai pas le mien. Mais je peux t'en offrir un.",
+   "decor": "cimetiere_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "parle": true
+    },
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Je t'appelle Aube.",
+   "decor": "cimetiere_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Je t'appelle Aube."
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le brouillard se déchire. Les voix volées s'envolent vers leurs maisons.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.8
+    },
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Mamie arrive, sa lanterne à la main. Elle s'était perdue.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "objet": "lampe"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Elle serre Léo très fort. Mon grand, murmure-t-elle.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Depuis, plus un volet ne claque la nuit.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ]
+  },
+  {
+   "text": "Mais ce soir, trois petits coups résonnent à la fenêtre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Une voix toute douce chuchote : j'ai un ami. Lui non plus n'a pas de prénom.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Tu lui en aurais donné un ? Ou tu aurais fermé le volet ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Un prénom",
+    "ou le volet ?"
+   ]
+  }
+ ]
+}

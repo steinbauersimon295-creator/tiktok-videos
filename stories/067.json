@@ -1,0 +1,410 @@
+{
+ "title": "Léo et les cadeaux à rendre",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, tout cadeau doit être rendu",
+ "legende": "Dans cette ville, tout cadeau reçu doit être rendu avant l'hiver. Léo n'a rien à rendre à papi Marcel… Histoire triste, regarde jusqu'à la fin 😢 À qui dois-tu un merci ? #histoire #histoiretriste #danscetteville #cadeau #merci #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, tout cadeau reçu doit être rendu avant l'hiver. Histoire triste.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Chaque automne, le Baron reprend les cadeaux : manteaux, jouets, même les gâteaux.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Tout en haut du classement, le Baron, qui n'a jamais rien reçu. Tout en bas, Léo.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Léo a tant reçu de papi Marcel, son vieux voisin.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Des bottes, quand ses pieds gelaient. Mille leçons pour apprendre à lire.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "lettre"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Tout est écrit dans le livre. Il reste trois jours pour tout rendre.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ],
+   "titre": "Trois jours"
+  },
+  {
+   "text": "Sinon, le Baron prend la maison de mamie.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Léo rapporte les bottes à papi Marcel. Papi les repousse.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Rien à rendre, mon garçon. Je n'ai pas donné pour être payé.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "gros_plan",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Rien à rendre, mon garçon."
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit-là, Léo cherche. Il n'a rien à rendre. Rien du tout.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "sombre",
+    "pluie"
+   ]
+  },
+  {
+   "text": "Le lendemain, papi tousse. Il est malade. Léo reste près de lui.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Il lui lit son livre préféré, toute la journée, à voix haute.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "parle": true
+    },
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Papi sourit : voilà ma monnaie. Quelqu'un qui reste.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "gros_plan",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Quelqu'un qui reste."
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Le dernier matin, l'hiver arrive. Le Baron frappe.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "Rends tout, ou la maison !"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Léo ouvre, les mains vides. Une voisine arrive en courant.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8,
+     "anim": "court"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Papi Marcel s'est endormi cette nuit. Pour toujours. Le Baron se tait.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Sur sa table, une lettre : tout ce que j'ai donné à Léo, je le lui laisse.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Un héritage ne se rend pas. Le Baron referme son livre, très lentement.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ]
+  },
+  {
+   "text": "Papi a ajouté une ligne : rends-le à quelqu'un d'autre.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Rends-le à quelqu'un d'autre.",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Au printemps, Léo apprend à lire à la petite Lina, avec les livres de papi.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "enfant",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Le soir, la fenêtre de papi est sombre. Soudain, une petite lampe s'allume.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Qui l'a allumée ? Et toi, à qui dois-tu un merci ? Dis-le en commentaire, et abonne-toi.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "À qui dois-tu",
+    "un merci ?"
+   ]
+  }
+ ]
+}
