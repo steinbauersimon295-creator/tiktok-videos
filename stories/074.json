@@ -1,0 +1,503 @@
+{
+ "title": "Léo et les traces dans la neige",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, la neige trahit tout",
+ "legende": "Dans ce village, la neige garde toutes les traces de pas. Ce matin, des traces arrivent chez Léo… et aucune ne repart. Histoire qui fait peur, regarde jusqu'à la fin 😨 Qui est entré, d'après toi ? #storytime #histoirequifaitpeur #danscevillage #neige #enigme #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, la neige garde toutes les traces. Histoire qui fait peur.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "neige",
+    "tension"
+   ]
+  },
+  {
+   "text": "Chaque matin, les voisins lisent les pas devant les portes. Rien ne leur échappe.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.8
+    },
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Ici, tout est classé. Le Baron en haut. Léo, tout en bas.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8
+    }
+   ],
+   "classement": true,
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Mais ce matin, devant chez Léo, des traces arrivent jusqu'à la porte.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige",
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Aucune ne repart.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Quelqu'un est entré cette nuit. Et n'est jamais ressorti.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Léo fouille tout. La cave, le grenier, sous les lits. Personne.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "objet": "lampe",
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Mamie ne dit rien. Elle fixe la porte de sa chambre.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "La nuit suivante, de nouvelles traces. Plus grandes. Toujours vers la porte.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "neige",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Au village, on chuchote. Le Baron pointe la maison du doigt.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "parle": true,
+     "bulle": "Cette maison est maudite !"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -1.0
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Il propose de la racheter. Pour presque rien. Mamie refuse.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8,
+     "objet": "sac"
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Jamais !"
+    }
+   ]
+  },
+  {
+   "text": "Alors Léo décide de veiller toute la nuit, derrière la fenêtre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ],
+   "titre": "Minuit",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "La neige crisse. Des pas approchent dans le noir.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "loin",
+     "emotion": "neutre",
+     "anim": "avance"
+    }
+   ],
+   "effets": [
+    "neige",
+    "brouillard",
+    "tension"
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Une silhouette à capuche marche jusqu'à la porte. Elle s'arrête.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Puis elle repart. À reculons. En posant ses pieds dans ses propres traces.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "malin",
+     "anim": "recule"
+    }
+   ],
+   "effets": [
+    "neige",
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Voilà le secret. Les traces arrivent. Aucune ne repart.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Léo suit les pas dans la neige, jusqu'au château.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "objet": "lampe",
+     "anim": "marche"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "La capuche tombe. C'est le Baron, essoufflé.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Il voulait faire peur à mamie, pour voler sa maison.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "C'était vous !"
+    }
+   ]
+  },
+  {
+   "text": "Le lendemain, tout le village lit ses traces à lui. Le Baron part, honteux.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "sort_gauche"
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": 1.0
+    }
+   ],
+   "effets": [
+    "neige"
+   ],
+   "titre": "Le lendemain"
+  },
+  {
+   "text": "Mamie sourit enfin. Léo dort tranquille.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Trois jours plus tard, il neige encore.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ],
+   "effets": [
+    "neige"
+   ],
+   "titre": "Trois jours plus tard"
+  },
+  {
+   "text": "Devant la porte, des traces arrivent. Toutes petites. Des pieds nus.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige",
+    "tension"
+   ]
+  },
+  {
+   "text": "Aucune ne repart. Et le Baron est loin.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Dans la chambre de mamie, quelqu'un fredonne une berceuse.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true
+    }
+   ],
+   "effets": [
+    "brouillard",
+    "sombre"
+   ]
+  },
+  {
+   "text": "Mamie ouvre la porte et sourit. Ne t'inquiète pas. Elle revient chaque hiver.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "parle": true,
+     "bulle": "Elle revient chaque hiver."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Qui est-elle, à ton avis ? Dis-le en commentaire.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "neige",
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Qui est entrée",
+    "chez mamie ?"
+   ]
+  }
+ ]
+}

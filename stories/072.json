@@ -1,0 +1,446 @@
+{
+ "title": "Léo et le seul au revoir",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans ce village, un seul au revoir",
+ "legende": "Dans ce village, on ne peut dire au revoir qu'une seule fois dans sa vie. Léo gardait le sien pour mamie… Histoire triste, regarde jusqu'à la fin 😢 À qui donnerais-tu ton seul au revoir ? #histoire #histoiretriste #danscevillage #grandmere #adieu #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, on ne dit au revoir qu'une fois. Histoire triste.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Après, le mot reste coincé dans la gorge. Pour toujours.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "choque",
+     "parle": true
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Ici, tout le monde est classé. Le Baron en haut. Léo, tout en bas.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Léo n'a rien. Sauf son au revoir, qu'il garde précieusement.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Il le garde pour mamie. Pour le jour où elle partira.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Mais ce soir-là, mamie tousse. Et le médecin baisse les yeux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "medecin",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Il faut l'emmener à l'hôpital de la grande ville. Peut-être pour très longtemps.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Le lendemain, le Baron frappe à la porte, un sac d'or à la main.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "sac",
+     "anim": "entre_droite"
+    }
+   ],
+   "titre": "Le lendemain"
+  },
+  {
+   "text": "Vends-moi ton au revoir. Avec cet or, ta mamie aura le meilleur docteur.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Vends-moi ton au revoir."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Le Baron a gâché le sien il y a cinquante ans. Sa vieille soeur est très malade.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Léo regarde mamie. Elle dort, toute pâle.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Il tend la main. Le mot quitte sa gorge comme un petit oiseau.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le matin du départ, une voiture attend devant la maison.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.9
+    }
+   ],
+   "titre": "Le départ"
+  },
+  {
+   "text": "Mamie ouvre la fenêtre. Léo ouvre la bouche. Rien ne sort.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Il court derrière la voiture. Il crie tout, sauf le seul mot qui compte.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "anim": "court"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "La voiture disparaît sous la pluie.",
+   "decor": "village_coucher",
+   "persos": [],
+   "effets": [
+    "pluie",
+    "sombre"
+   ],
+   "camera": "recul"
+  },
+  {
+   "text": "Le soir, seul, Léo ouvre le tiroir de mamie. Il trouve une vieille lettre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "objet": "lettre"
+    }
+   ]
+  },
+  {
+   "text": "Mon Léo, je n'ai plus d'au revoir à te donner.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Je l'ai dit à tes parents, le jour où ils sont partis.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Depuis, je te dis seulement : à ce soir. Et je reviens toujours.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "À ce soir, mon grand."
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Léo comprend. Chaque matin de sa vie, mamie lui a fait une promesse.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Il sort sous la pluie et crie vers la route.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "À ce soir, mamie !"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Au loin, très loin, un klaxon répond. Deux petits coups.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "effets": [
+    "pluie",
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le Baron, lui, a pu dire au revoir à sa soeur. Il a pleuré comme un enfant.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Trois mois ont passé. Chaque soir, Léo attend devant la porte.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste"
+    }
+   ],
+   "titre": "Trois mois plus tard"
+  },
+  {
+   "text": "Et ce soir, au bout de la route, deux phares s'allument.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Et toi, à qui donnerais-tu ton seul au revoir ? Dis-le en commentaire.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "A qui donnerais-tu",
+    "ton au revoir ?"
+   ]
+  }
+ ]
+}

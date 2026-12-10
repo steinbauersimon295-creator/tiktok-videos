@@ -1,0 +1,129 @@
+{
+ "title": "Léo et la nuit de garde",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, un seul reste éveillé",
+ "legende": "Dans cette ville, chaque nuit, un seul habitant reste éveillé pour garder les autres. Ce soir, c'est Léo… Histoire mystère, regarde jusqu'à la fin 😨 Demain, c'est ton tour. Tu acceptes ? #histoire #histoiremystere #danscetteville #histoirecourte #nuit #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, chaque nuit, un seul habitant reste éveillé. Histoire mystère.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Ce soir, c'est mon tour.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Minuit. Une fenêtre s'allume. Puis une autre. Puis toutes.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "objet": "lampe"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard",
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Derrière chaque vitre, les dormeurs sont debout, yeux ouverts.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": -1.0
+    },
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": 1.0
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Ils murmurent tous mon nom.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Mamie aussi. Mais elle me fait signe de courir.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Cours, Léo !"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Demain, la garde, c'est toi. Tu acceptes ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu acceptes",
+    "la garde ?"
+   ]
+  }
+ ]
+}
