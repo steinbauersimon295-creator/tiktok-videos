@@ -39,7 +39,7 @@
  },
  "segments": [
   {
-   "text": "Dans cette ville, celui qui trouve le trésor caché gagne toute la ville. Histoire touchante.",
+   "text": "Dans cette ville, qui trouve le trésor caché gagne la ville. Histoire touchante.",
    "decor": "place_jour",
    "persos": [
     {
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "text": "Les maisons, la boulangerie, la fontaine. Tout. Et ses habitants paient le loyer.",
+   "text": "Les maisons, la boulangerie, la fontaine. Tout.",
    "decor": "village_jour",
    "persos": [
     {
@@ -91,7 +91,7 @@
    "classement": true
   },
   {
-   "text": "Et ce matin, le Baron annonce qu'il va trouver le trésor. Avant ce soir.",
+   "text": "Ce matin, le Baron le jure : il trouvera le trésor avant ce soir.",
    "decor": "place_jour",
    "persos": [
     {
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "text": "S'il gagne, il doublera les loyers. Mamie devra quitter sa maison.",
+   "text": "S'il gagne, les loyers doubleront. Mamie perdra sa maison.",
    "decor": "maison_jour",
    "persos": [
     {
@@ -121,7 +121,7 @@
    ]
   },
   {
-   "text": "Depuis deux cents ans, personne n'a trouvé. Il n'existe qu'un indice, gravé sur la fontaine.",
+   "text": "Un seul indice existe, gravé sur la fontaine depuis deux cents ans.",
    "decor": "place_jour",
    "persos": [
     {
@@ -154,7 +154,7 @@
    ]
   },
   {
-   "text": "Le Baron fait creuser la forêt. Ses hommes retournent chaque arbre.",
+   "text": "Le Baron fait retourner la forêt, arbre par arbre.",
    "decor": "foret_jour",
    "persos": [
     {
@@ -173,7 +173,7 @@
    ]
   },
   {
-   "text": "Puis le cimetière, à la lampe, en pleine nuit. Rien.",
+   "text": "Puis le cimetière, en pleine nuit, à la lampe. Rien.",
    "decor": "cimetiere_nuit",
    "persos": [
     {
@@ -202,7 +202,7 @@
    ]
   },
   {
-   "text": "Mamie soupire en recousant son pull. Personne ne regarde jamais les pauvres, mon grand.",
+   "text": "Mamie soupire en recousant son pull : personne ne regarde jamais les pauvres.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -220,7 +220,7 @@
    ]
   },
   {
-   "text": "Léo se fige. Il court jusqu'à la place.",
+   "text": "Léo se fige. Il court jusqu'au tableau du classement, sur la place.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -236,7 +236,7 @@
    ]
   },
   {
-   "text": "Devant le grand tableau du classement, il descend tout en bas. Ligne deux cent quarante-sept.",
+   "text": "Il descend tout en bas. Ligne deux cent quarante-sept. Son propre nom.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -249,19 +249,7 @@
    "classement": true
   },
   {
-   "text": "Personne ne lit jamais la dernière ligne. Il appuie sur son propre nom.",
-   "decor": "place_nuit",
-   "persos": [
-    {
-     "qui": "leo",
-     "plan": "gros_plan",
-     "emotion": "surpris"
-    }
-   ],
-   "camera": "zoom_rapide"
-  },
-  {
-   "text": "Clic. Un petit tiroir s'ouvre. Dedans, une clé et un vieux papier.",
+   "text": "Il appuie dessus. Clic. Un tiroir s'ouvre, avec un vieux papier.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -277,7 +265,7 @@
    "camera": "tremble"
   },
   {
-   "text": "Le Baron arrive en courant, couvert de terre.",
+   "text": "Le Baron arrive en courant, couvert de terre. Trop tard.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -286,33 +274,21 @@
      "emotion": "colere",
      "anim": "entre_droite",
      "parle": true,
-     "bulle": "Donne-moi ça, misérable !"
+     "bulle": "Donne-moi ça !"
     }
    ]
   },
   {
-   "text": "Trop tard. Le maire lit le papier devant toute la ville.",
-   "decor": "place_coucher",
-   "persos": [
-    {
-     "qui": "maire",
-     "plan": "proche",
-     "emotion": "surpris",
-     "objet": "lettre",
-     "parle": true
-    }
-   ],
-   "titre": "Le lendemain"
-  },
-  {
-   "text": "La ville revient au dernier. Car lui seul sait ce que vaut un toit.",
+   "text": "Le maire lit le papier : la ville revient au dernier. Car lui seul sait ce que vaut un toit.",
    "decor": "place_coucher",
    "persos": [
     {
      "qui": "maire",
      "plan": "milieu",
      "emotion": "content",
-     "x": -1.3
+     "x": -1.3,
+     "objet": "lettre",
+     "parle": true
     },
     {
      "qui": "leo",
@@ -327,10 +303,11 @@
      "x": 1.3
     }
    ],
-   "camera": "zoom_rapide"
+   "camera": "zoom_rapide",
+   "titre": "Le lendemain"
   },
   {
-   "text": "Léo devient propriétaire de toute la ville. Le Baron s'évanouit presque.",
+   "text": "Léo possède toute la ville. Le Baron manque de s'évanouir.",
    "decor": "place_jour",
    "persos": [
     {
@@ -342,7 +319,7 @@
    "camera": "tremble"
   },
   {
-   "text": "Mais Léo prend un stylo. Et il écrit un nom sur chaque maison.",
+   "text": "Mais Léo prend un stylo et écrit un nom sur chaque maison.",
    "decor": "village_jour",
    "persos": [
     {
@@ -381,29 +358,25 @@
    ]
   },
   {
-   "text": "Mamie pleure de joie sur le pas de sa porte.",
+   "text": "Mamie pleure de joie. Le Baron, lui, paie un loyer pour la première fois.",
    "decor": "maison_jour",
    "persos": [
     {
      "qui": "mamie",
-     "plan": "gros_plan",
-     "emotion": "triste"
-    }
-   ],
-   "effets": [
-    "coeurs"
-   ]
-  },
-  {
-   "text": "Le Baron garde son château. Mais pour la première fois, il paie un loyer.",
-   "decor": "village_coucher",
-   "persos": [
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
     {
      "qui": "baron",
      "plan": "proche",
      "emotion": "triste",
+     "x": 0.8,
      "objet": "sac"
     }
+   ],
+   "effets": [
+    "coeurs"
    ]
   },
   {
@@ -428,7 +401,7 @@
    ]
   },
   {
-   "text": "Mais au fond du tiroir, il restait une deuxième lettre. Adressée à Léo. Écrite il y a deux cents ans.",
+   "text": "Au fond du tiroir, une lettre pour Léo, écrite il y a deux cents ans.",
    "decor": "place_nuit",
    "persos": [
     {

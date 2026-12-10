@@ -40,7 +40,7 @@
    ]
   },
   {
-   "text": "Minuit. Une fenêtre s'allume. Puis une autre. Puis toutes.",
+   "text": "Minuit. Une fenêtre s'allume. Puis toutes.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -57,7 +57,7 @@
    ]
   },
   {
-   "text": "Derrière chaque vitre, les dormeurs sont debout, yeux ouverts.",
+   "text": "Les dormeurs sont debout, les yeux ouverts.",
    "decor": "village_nuit",
    "persos": [
     {

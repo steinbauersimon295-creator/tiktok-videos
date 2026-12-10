@@ -86,18 +86,7 @@
    "classement": true
   },
   {
-   "text": "Léo n'a rien. Sauf son au revoir, qu'il garde précieusement.",
-   "decor": "maison_jour",
-   "persos": [
-    {
-     "qui": "leo",
-     "plan": "proche",
-     "emotion": "neutre"
-    }
-   ]
-  },
-  {
-   "text": "Il le garde pour mamie. Pour le jour où elle partira.",
+   "text": "Léo n'a rien. Sauf son au revoir, qu'il garde pour mamie.",
    "decor": "maison_jour",
    "persos": [
     {
@@ -118,7 +107,7 @@
    ]
   },
   {
-   "text": "Mais ce soir-là, mamie tousse. Et le médecin baisse les yeux.",
+   "text": "Mais un soir, mamie tousse. Le médecin baisse les yeux.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -139,7 +128,7 @@
    ]
   },
   {
-   "text": "Il faut l'emmener à l'hôpital de la grande ville. Peut-être pour très longtemps.",
+   "text": "Elle doit partir à l'hôpital de la grande ville. Peut-être pour longtemps.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -151,7 +140,7 @@
    "camera": "zoom_rapide"
   },
   {
-   "text": "Le lendemain, le Baron frappe à la porte, un sac d'or à la main.",
+   "text": "Le lendemain, le Baron frappe, un sac d'or à la main.",
    "decor": "village_jour",
    "persos": [
     {
@@ -165,7 +154,7 @@
    "titre": "Le lendemain"
   },
   {
-   "text": "Vends-moi ton au revoir. Avec cet or, ta mamie aura le meilleur docteur.",
+   "text": "Vends-moi ton au revoir. Avec cet or, mamie aura le meilleur docteur.",
    "decor": "village_jour",
    "persos": [
     {
@@ -185,7 +174,7 @@
    ]
   },
   {
-   "text": "Le Baron a gâché le sien il y a cinquante ans. Sa vieille soeur est très malade.",
+   "text": "Le Baron a gâché le sien. Sa vieille soeur est très malade.",
    "decor": "village_coucher",
    "persos": [
     {
@@ -196,13 +185,20 @@
    ]
   },
   {
-   "text": "Léo regarde mamie. Elle dort, toute pâle.",
+   "text": "Léo regarde mamie dormir, toute pâle. Il tend la main.",
    "decor": "maison_nuit",
    "persos": [
     {
      "qui": "mamie",
      "plan": "proche",
-     "emotion": "endormi"
+     "emotion": "endormi",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
     }
    ],
    "effets": [
@@ -210,7 +206,7 @@
    ]
   },
   {
-   "text": "Il tend la main. Le mot quitte sa gorge comme un petit oiseau.",
+   "text": "Le mot quitte sa gorge, comme un petit oiseau qui s'envole.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -231,26 +227,19 @@
    ]
   },
   {
-   "text": "Le matin du départ, une voiture attend devant la maison.",
+   "text": "Le matin du départ, mamie ouvre la fenêtre de la voiture.",
    "decor": "village_jour",
    "persos": [
     {
-     "qui": "leo",
-     "plan": "milieu",
-     "emotion": "triste",
-     "x": -0.9
-    },
-    {
      "qui": "mamie",
-     "plan": "milieu",
-     "emotion": "triste",
-     "x": 0.9
+     "plan": "proche",
+     "emotion": "triste"
     }
    ],
    "titre": "Le départ"
   },
   {
-   "text": "Mamie ouvre la fenêtre. Léo ouvre la bouche. Rien ne sort.",
+   "text": "Léo ouvre la bouche. Rien ne sort. Rien.",
    "decor": "village_jour",
    "persos": [
     {
@@ -277,17 +266,7 @@
    ]
   },
   {
-   "text": "La voiture disparaît sous la pluie.",
-   "decor": "village_coucher",
-   "persos": [],
-   "effets": [
-    "pluie",
-    "sombre"
-   ],
-   "camera": "recul"
-  },
-  {
-   "text": "Le soir, seul, Léo ouvre le tiroir de mamie. Il trouve une vieille lettre.",
+   "text": "Le soir, dans le tiroir de mamie, il trouve une vieille lettre.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -299,21 +278,7 @@
    ]
   },
   {
-   "text": "Mon Léo, je n'ai plus d'au revoir à te donner.",
-   "decor": "maison_nuit",
-   "persos": [
-    {
-     "qui": "mamie",
-     "plan": "proche",
-     "emotion": "triste"
-    }
-   ],
-   "effets": [
-    "sombre"
-   ]
-  },
-  {
-   "text": "Je l'ai dit à tes parents, le jour où ils sont partis.",
+   "text": "Mon Léo, je n'ai plus d'au revoir. Je l'ai dit à tes parents, quand ils sont partis.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -322,7 +287,10 @@
      "emotion": "triste"
     }
    ],
-   "camera": "zoom_rapide"
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ]
   },
   {
    "text": "Depuis, je te dis seulement : à ce soir. Et je reviens toujours.",
@@ -341,7 +309,7 @@
    ]
   },
   {
-   "text": "Léo comprend. Chaque matin de sa vie, mamie lui a fait une promesse.",
+   "text": "Chaque matin de sa vie, mamie lui a fait une promesse.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -355,7 +323,7 @@
    ]
   },
   {
-   "text": "Il sort sous la pluie et crie vers la route.",
+   "text": "Léo sort sous la pluie et crie vers la route vide.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -386,20 +354,6 @@
    ]
   },
   {
-   "text": "Le Baron, lui, a pu dire au revoir à sa soeur. Il a pleuré comme un enfant.",
-   "decor": "place_nuit",
-   "persos": [
-    {
-     "qui": "baron",
-     "plan": "proche",
-     "emotion": "triste"
-    }
-   ],
-   "effets": [
-    "pluie"
-   ]
-  },
-  {
    "text": "Trois mois ont passé. Chaque soir, Léo attend devant la porte.",
    "decor": "village_coucher",
    "persos": [
@@ -412,7 +366,7 @@
    "titre": "Trois mois plus tard"
   },
   {
-   "text": "Et ce soir, au bout de la route, deux phares s'allument.",
+   "text": "Et ce soir, tout au bout de la route, deux phares s'allument.",
    "decor": "village_nuit",
    "persos": [
     {

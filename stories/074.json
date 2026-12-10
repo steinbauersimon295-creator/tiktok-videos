@@ -98,23 +98,7 @@
    ]
   },
   {
-   "text": "Mais ce matin, devant chez Léo, des traces arrivent jusqu'à la porte.",
-   "decor": "village_jour",
-   "persos": [
-    {
-     "qui": "leo",
-     "plan": "proche",
-     "emotion": "surpris"
-    }
-   ],
-   "camera": "zoom_rapide",
-   "effets": [
-    "neige",
-    "exclamation"
-   ]
-  },
-  {
-   "text": "Aucune ne repart.",
+   "text": "Mais ce matin, devant chez Léo, des traces arrivent jusqu'à la porte. Aucune ne repart.",
    "decor": "village_jour",
    "persos": [
     {
@@ -123,9 +107,10 @@
      "emotion": "choque"
     }
    ],
-   "camera": "tremble",
+   "camera": "zoom_rapide",
    "effets": [
-    "tension"
+    "neige",
+    "exclamation"
    ]
   },
   {
@@ -138,12 +123,14 @@
      "emotion": "peur"
     }
    ],
+   "camera": "tremble",
    "effets": [
-    "sombre"
+    "sombre",
+    "tension"
    ]
   },
   {
-   "text": "Léo fouille tout. La cave, le grenier, sous les lits. Personne.",
+   "text": "Léo fouille tout. La cave, le grenier, sous les lits. Personne. Rien.",
    "decor": "maison_jour",
    "persos": [
     {
@@ -183,21 +170,22 @@
    ]
   },
   {
-   "text": "Au village, on chuchote. Le Baron pointe la maison du doigt.",
+   "text": "Le Baron chuchote que la maison est maudite. Il veut la racheter pour rien. Mamie refuse.",
    "decor": "place_jour",
    "persos": [
     {
      "qui": "baron",
      "plan": "proche",
      "emotion": "malin",
+     "x": 0.8,
      "parle": true,
      "bulle": "Cette maison est maudite !"
     },
     {
-     "qui": "femme",
-     "plan": "milieu",
-     "emotion": "peur",
-     "x": -1.0
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.8
     }
    ],
    "effets": [
@@ -205,28 +193,7 @@
    ]
   },
   {
-   "text": "Il propose de la racheter. Pour presque rien. Mamie refuse.",
-   "decor": "maison_jour",
-   "persos": [
-    {
-     "qui": "baron",
-     "plan": "proche",
-     "emotion": "malin",
-     "x": 0.8,
-     "objet": "sac"
-    },
-    {
-     "qui": "mamie",
-     "plan": "proche",
-     "emotion": "colere",
-     "x": -0.8,
-     "parle": true,
-     "bulle": "Jamais !"
-    }
-   ]
-  },
-  {
-   "text": "Alors Léo décide de veiller toute la nuit, derrière la fenêtre.",
+   "text": "Alors Léo veille toute la nuit, caché derrière la fenêtre.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -291,19 +258,7 @@
    ]
   },
   {
-   "text": "Voilà le secret. Les traces arrivent. Aucune ne repart.",
-   "decor": "maison_nuit",
-   "persos": [
-    {
-     "qui": "leo",
-     "plan": "gros_plan",
-     "emotion": "malin"
-    }
-   ],
-   "camera": "zoom_rapide"
-  },
-  {
-   "text": "Léo suit les pas dans la neige, jusqu'au château.",
+   "text": "Léo sort et suit les pas dans la neige, jusqu'au château.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -319,28 +274,13 @@
    ]
   },
   {
-   "text": "La capuche tombe. C'est le Baron, essoufflé.",
-   "decor": "village_nuit",
-   "persos": [
-    {
-     "qui": "baron",
-     "plan": "gros_plan",
-     "emotion": "choque"
-    }
-   ],
-   "camera": "tremble",
-   "effets": [
-    "exclamation"
-   ]
-  },
-  {
-   "text": "Il voulait faire peur à mamie, pour voler sa maison.",
+   "text": "La capuche tombe. C'est le Baron. Il voulait faire peur à mamie, pour voler sa maison.",
    "decor": "village_nuit",
    "persos": [
     {
      "qui": "baron",
      "plan": "proche",
-     "emotion": "peur",
+     "emotion": "choque",
      "x": 0.8
     },
     {
@@ -351,10 +291,11 @@
      "parle": true,
      "bulle": "C'était vous !"
     }
-   ]
+   ],
+   "camera": "tremble"
   },
   {
-   "text": "Le lendemain, tout le village lit ses traces à lui. Le Baron part, honteux.",
+   "text": "Le lendemain, tout le village lit ses traces à lui. Le Baron part, honteux. Mamie sourit enfin.",
    "decor": "place_jour",
    "persos": [
     {
@@ -364,9 +305,9 @@
      "anim": "sort_gauche"
     },
     {
-     "qui": "femme",
+     "qui": "mamie",
      "plan": "milieu",
-     "emotion": "colere",
+     "emotion": "content",
      "x": 1.0
     }
    ],
@@ -376,28 +317,7 @@
    "titre": "Le lendemain"
   },
   {
-   "text": "Mamie sourit enfin. Léo dort tranquille.",
-   "decor": "maison_nuit",
-   "persos": [
-    {
-     "qui": "mamie",
-     "plan": "proche",
-     "emotion": "content",
-     "x": -0.8
-    },
-    {
-     "qui": "leo",
-     "plan": "proche",
-     "emotion": "endormi",
-     "x": 0.8
-    }
-   ],
-   "effets": [
-    "zzz"
-   ]
-  },
-  {
-   "text": "Trois jours plus tard, il neige encore.",
+   "text": "Trois jours plus tard, il neige encore. Beaucoup.",
    "decor": "village_coucher",
    "persos": [
     {
@@ -428,7 +348,7 @@
    ]
   },
   {
-   "text": "Aucune ne repart. Et le Baron est loin.",
+   "text": "Aucune ne repart. Et le Baron est loin, très, très loin.",
    "decor": "village_jour",
    "persos": [
     {
@@ -443,7 +363,7 @@
    ]
   },
   {
-   "text": "Dans la chambre de mamie, quelqu'un fredonne une berceuse.",
+   "text": "Et cette nuit, dans la chambre de mamie, quelqu'un fredonne une berceuse.",
    "decor": "maison_nuit",
    "persos": [
     {
@@ -480,7 +400,7 @@
    "camera": "zoom_rapide"
   },
   {
-   "text": "Qui est-elle, à ton avis ? Dis-le en commentaire.",
+   "text": "Qui est-elle, à ton avis ? Dis-le vite en commentaire.",
    "decor": "village_nuit",
    "persos": [
     {
