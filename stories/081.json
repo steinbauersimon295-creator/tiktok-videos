@@ -25,7 +25,7 @@
    ]
   },
   {
-   "text": "Ici, personne ne rentre seul. Même le Baron.",
+   "text": "Personne ne rentre seul. Même le Baron.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -44,7 +44,7 @@
    ]
   },
   {
-   "text": "Moi, c'est Léo. Ce soir, je rentre seul.",
+   "text": "Moi, c'est Léo. Je rentre seul.",
    "decor": "place_nuit",
    "persos": [
     {
@@ -59,7 +59,7 @@
    ]
   },
   {
-   "text": "Un lampadaire s'allume derrière moi. Puis un autre.",
+   "text": "Derrière moi, un lampadaire s'allume. Puis deux.",
    "decor": "village_nuit",
    "persos": [
     {
@@ -88,24 +88,8 @@
    ]
   },
   {
-   "text": "Je cours. Chez moi, la lampe est allumée.",
+   "text": "Je cours. Chez moi, la lampe brille. Pourtant, Mamie dort ailleurs.",
    "decor": "village_nuit",
-   "persos": [
-    {
-     "qui": "leo",
-     "plan": "milieu",
-     "emotion": "peur",
-     "anim": "court"
-    }
-   ],
-   "camera": "tremble",
-   "effets": [
-    "brouillard"
-   ]
-  },
-  {
-   "text": "Pourtant, Mamie dort chez sa soeur.",
-   "decor": "maison_nuit",
    "persos": [
     {
      "qui": "leo",
