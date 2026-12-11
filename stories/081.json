@@ -1,0 +1,141 @@
+{
+ "title": "Léo et les lampadaires qui suivent",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, les lampadaires te suivent",
+ "legende": "Dans cette ville, les lampadaires suivent ceux qui rentrent seuls la nuit. Ce soir, Léo est seul… Histoire mystère, regarde jusqu'à la fin 😨 Qui l'attendait chez lui ? #storytime #histoiremystere #danscetteville #histoirecourte #lampadaire #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, les lampadaires suivent ceux qui rentrent seuls. Histoire mystère.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Ici, personne ne rentre seul. Même le Baron.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.8
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": -0.8,
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Ce soir, je rentre seul.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Un lampadaire s'allume derrière moi. Puis un autre.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard",
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Mamie dit : ne te retourne jamais.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Ne te retourne pas !"
+    }
+   ]
+  },
+  {
+   "text": "Je cours. Chez moi, la lampe est allumée.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "anim": "court"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Pourtant, Mamie dort chez sa soeur.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Tu rentres seul, ce soir ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "neutre"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Qui attendait",
+    "Léo ?"
+   ]
+  }
+ ]
+}

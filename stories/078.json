@@ -1,0 +1,489 @@
+{
+ "title": "Léo et le pont des bonnes actions",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, aider ouvre le pont",
+ "legende": "Dans cette ville, le pont ne s'ouvre que si tu as aidé quelqu'un aujourd'hui. Le Baron triche, Léo non… Histoire touchante, regarde jusqu'à la fin 🌉 Le Baron a-t-il vraiment changé ? #histoire #histoiretouchante #danscetteville #entraide #pont #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans cette ville, le pont s'ouvre seulement si tu as aidé quelqu'un. Histoire touchante.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "L'école, le marché, le médecin : tout est de l'autre côté.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -0.9
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.9,
+     "anim": "marche"
+    }
+   ]
+  },
+  {
+   "text": "Tout en haut du classement, le Baron. Tout en bas, Léo et sa mamie.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Et ce soir, ce pont va décider de la vie de Mamie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Le Baron, lui, triche : il paie un pauvre pour faire semblant de tomber.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "Tombe, je te relève !"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Il le relève, le pont s'ouvre. C'est moins cher que la gentillesse.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "objet": "sac"
+    },
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.9
+    }
+   ]
+  },
+  {
+   "text": "Léo, lui, aide tout le monde gratuitement. Le pont s'ouvre pour lui chaque matin.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Mais aujourd'hui, Léo n'est pas sorti. Mamie tousse depuis l'aube.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le soir, la fièvre monte.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Il faut le médecin.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo court au pont. Sa barrière reste fermée. Il n'a aidé personne aujourd'hui.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "choque",
+     "anim": "court"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Derrière lui, le Baron. Il a passé la journée à compter son or.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.9
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": 0.8,
+     "anim": "entre_droite",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Lui non plus ne peut pas passer. Il crie. Rien.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "parle": true,
+     "bulle": "Ouvre-toi, je suis riche !"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Le vent glacé se lève. Le Baron grelotte dans son beau costume.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Léo regarde le Baron. Puis la fenêtre de Mamie, au loin.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Il enlève son écharpe et la donne au Baron.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "neige",
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Clic. La barrière de Léo s'ouvre. Celle du Baron reste fermée.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": 0.8
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le Baron comprend enfin. Il tend sa lampe à Léo, pour éclairer le chemin.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "objet": "lampe",
+     "parle": true,
+     "bulle": "Prends, pour le chemin."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Clic. Pour la première fois, sa barrière s'ouvre sans payer personne.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8,
+     "objet": "lampe"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Ils traversent en courant. Le Baron réveille le médecin et paie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "medecin",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -1.2
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.0,
+     "objet": "sac"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Au matin, la fièvre est tombée. Mamie sourit et réclame son thé.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ],
+   "titre": "Le lendemain"
+  },
+  {
+   "text": "On frappe à la porte. C'est le Baron, avec un panier de pain chaud.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "objet": "cadeau",
+     "anim": "entre_droite"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Il dit qu'il veut aider. Ou peut-être juste traverser le pont.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Toi, tu crois que le Baron a vraiment changé ?",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Le Baron a-t-il",
+    "vraiment changé ?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "title": "Léo et le rire qui fait voler",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "format": "court",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, rire fait s'envoler",
+ "legende": "Dans cette ville, quand tu ris, tu t'envoles ! Même le Baron, qui ne rit jamais, cache un secret… Histoire drôle, regarde jusqu'au bout 😂 Comment tu les fais redescendre ? #storytime #histoiredrole #danscetteville #histoirecourte #rire #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, quand tu ris, tu t'envoles. Histoire drôle.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "anim": "saute"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le boulanger rit attaché à son four.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "saute"
+    }
+   ]
+  },
+  {
+   "text": "Le Baron, lui, ne rit jamais.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Mon ballon est là-haut.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Je lis les blagues de Mamie. Je monte.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7,
+     "anim": "saute"
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.7,
+     "objet": "lettre"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Sur les toits, le Baron rit en cachette !",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "Ha ha ha !",
+     "anim": "saute"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Il me voit, rit, et s'envole.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "On flotte à deux. Comment on descend ?",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.8
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "interrogation"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Comment on",
+    "redescend ?"
+   ]
+  }
+ ]
+}

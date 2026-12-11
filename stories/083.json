@@ -1,0 +1,144 @@
+{
+ "title": "Léo et le rêve offert",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+15%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "format": "court",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, on offre ses rêves",
+ "legende": "Dans cette ville, chaque soir, on peut offrir un rêve à quelqu'un. Léo découvre enfin qui lui offre le sien… Histoire touchante, regarde jusqu'à la fin 🥹 Et toi, à qui tu offrirais ton rêve ? #histoire #histoiretouchante #danscetteville #histoirecourte #reve #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, chaque soir, on peut offrir un rêve. Histoire touchante.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le Baron, lui, vend les siens.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo. Je rêve toujours d'une maison chaude.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Ce rêve, Mamie me l'offre depuis dix ans.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Elle n'a plus aucun rêve pour elle.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Ce soir, je lui offre le mien.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": -0.7
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Celui où elle rit.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Et toi, tu l'offres à qui ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "etoile"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu offres ton",
+    "rêve à qui ?"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,452 @@
+{
+ "title": "Léo et la voix du puits",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur et mystère",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, le vent répète tes secrets",
+ "legende": "Dans ce village, le vent répète au matin tout ce qu'on chuchote la nuit. Un jour, il répète le prénom de Léo… Histoire qui fait peur, regarde jusqu'à la fin 😨 Qui est au fond du puits ? #histoire #histoirequifaitpeur #danscevillage #secret #puits #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, le vent répète tes secrets. Histoire qui fait peur.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "brouillard",
+    "tension"
+   ]
+  },
+  {
+   "text": "Chaque matin, sur la place, il redit tout ce qu'on chuchote la nuit.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    },
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Le soir, personne ne parle. Le Baron dort avec un foulard sur la bouche.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "endormi"
+    }
+   ],
+   "effets": [
+    "zzz"
+   ]
+  },
+  {
+   "text": "Tout en haut du classement, le Baron. Tout en bas, Léo, qui vit avec sa mamie.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "malin",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Mais ce matin, le vent souffle une voix que personne ne connaît.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": -0.9
+    },
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 0.9
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Une voix faible, qui chuchote un seul mot : Léo.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le lendemain, deux mots. Léo. Froid.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.7
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.7
+    }
+   ],
+   "titre": "Le lendemain",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Le troisième matin : Léo. Froid. Le puits.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Tout le village recule. Le vieux puits de la forêt est fermé depuis toujours.",
+   "decor": "foret_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "N'y va pas, Léo !"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Mamie serre son bras : ce puits mange les curieux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.7,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.7
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Mais la voix est faible. Et elle a froid. Léo prend la lampe.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Minuit. La forêt. Le brouillard. Le couvercle du puits a été déplacé.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "objet": "lampe",
+     "anim": "marche"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "brouillard",
+    "tension"
+   ]
+  },
+  {
+   "text": "Léo se penche. Tout au fond, deux yeux brillent.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "gros_plan",
+     "emotion": "neutre"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Une silhouette à capuche, recroquevillée, lève la tête.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Enfin, Léo..."
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "C'est l'inconnu du marché, à qui Léo donne son goûter chaque mardi.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "objet": "lampe"
+    }
+   ]
+  },
+  {
+   "text": "Tombé depuis trois nuits. Personne ne l'a entendu. Sauf le vent.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Et le seul prénom qu'il connaissait dans ce village, c'était Léo.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ]
+  },
+  {
+   "text": "Léo court au village. Il frappe à toutes les portes, en pleine nuit.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "peur",
+     "anim": "court",
+     "objet": "lampe"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Le boulanger apporte une corde. Le maire, une échelle. Le Baron vient, en pyjama.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -1.2
+    },
+    {
+     "qui": "maire",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "x": 0.0
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "endormi",
+     "x": 1.2
+    }
+   ]
+  },
+  {
+   "text": "Ils tirent ensemble. L'inconnu remonte, gelé mais vivant.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Mais en sortant du puits, l'inconnu attrape la main de Léo.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Il chuchote : je n'étais pas seul, en bas.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "gros_plan",
+     "emotion": "peur",
+     "parle": true,
+     "bulle": "Je n'étais pas seul."
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Et le lendemain matin, le vent répète une nouvelle voix. Elle dit : Baron.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Qui est encore au fond du puits ? Dis-le en commentaire.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Qui est encore",
+    "dans le puits ?"
+   ]
+  }
+ ]
+}

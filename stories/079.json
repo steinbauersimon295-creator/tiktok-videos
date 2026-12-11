@@ -1,0 +1,473 @@
+{
+ "title": "Léo et la mamie qui rapetisse",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans ce village, mentir fait rapetisser",
+ "legende": "Dans ce village, mentir à quelqu'un qu'on aime te fait rapetisser. Et la mamie de Léo devient plus petite chaque jour… Histoire triste, regarde jusqu'au bout 💔 Tu as déjà menti pour protéger quelqu'un ? #histoire #histoiretriste #danscevillage #grandmere #mensonge #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, mentir à quelqu'un qu'on aime fait rapetisser. Histoire triste.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Le boulanger a dit à sa femme que son gâteau était bon. Moins deux centimètres.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8,
+     "anim": "tremble"
+    },
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "objet": "cadeau"
+    }
+   ]
+  },
+  {
+   "text": "Tout en haut du classement, le Baron, immense. Il n'aime personne.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Tout en bas, Léo et sa mamie. Et Mamie rapetisse chaque jour.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "À Noël, elle dépassait Léo d'une tête. Ce soir, elle lui arrive à l'épaule.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.7
+    }
+   ],
+   "camera": "recul"
+  },
+  {
+   "text": "Qui Mamie aime-t-elle assez pour lui mentir ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "malin"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "interrogation"
+   ]
+  },
+  {
+   "text": "Au dîner, un seul bol de soupe. Mamie le pousse vers Léo.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.8
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.8
+    }
+   ]
+  },
+  {
+   "text": "J'ai déjà mangé. Elle n'a rien mangé. Léo la voit rapetisser.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true,
+     "bulle": "J'ai déjà mangé !"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "La nuit, une seule couverture. Elle la pose sur Léo.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "endormi",
+     "x": 0.8
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.8
+    }
+   ],
+   "effets": [
+    "neige",
+    "zzz"
+   ]
+  },
+  {
+   "text": "Je n'ai pas froid, mon chéri. Encore un centimètre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "parle": true,
+     "bulle": "Je n'ai pas froid.",
+     "anim": "tremble"
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Au matin, Léo ouvre la boîte où Mamie cache l'argent. Vide.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Depuis des mois, elle ment pour lui. Et chaque mensonge l'efface un peu.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "loin",
+     "emotion": "triste",
+     "anim": "marche"
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Le médecin est formel : au printemps, elle tiendra dans une main.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "medecin",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.8,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.8
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Léo ne dort pas. Puis il a une idée terrible.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "Le soir, il pose la soupe devant Mamie : j'ai déjà mangé.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.8,
+     "parle": true,
+     "bulle": "J'ai déjà mangé, Mamie."
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.8
+    }
+   ]
+  },
+  {
+   "text": "Il sent le sol se rapprocher. Mamie l'a vu.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Ils se regardent, un peu plus petits tous les deux. Et ils pleurent.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.7
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Mamie prend sa main : à partir de ce soir, on ne se ment plus.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.7,
+     "parle": true,
+     "bulle": "On ne se ment plus."
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Alors ils disent la vérité. J'ai faim. J'ai froid.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.7,
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.7
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "J'ai peur de te perdre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "parle": true
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Mais les voisins entendent tout, par la fenêtre ouverte.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -0.9
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.9
+    }
+   ]
+  },
+  {
+   "text": "Le lendemain, il y a dix bols de soupe sur la table.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.2
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.2
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ],
+   "titre": "Le lendemain"
+  },
+  {
+   "text": "Ils ne regrandiront peut-être jamais. Mais ils n'ont plus faim, ni froid.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.7
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.7
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Et toi, tu as déjà menti à quelqu'un que tu aimes, pour le protéger ?",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu as déjà menti",
+    "pour protéger ?"
+   ]
+  }
+ ]
+}
