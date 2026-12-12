@@ -1,0 +1,458 @@
+{
+ "title": "Léo et la cuillère de minuit",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "peur",
+ "format": "long",
+ "musique": "mystere",
+ "titre_ecran": "Dans ce village, les cuillères tournent seules",
+ "legende": "Dans ce village, les cuillères tournent toutes seules la nuit… et Léo soulève la trappe. Histoire qui fait peur, regarde jusqu'à la fin 😨 Toi, tu descendrais ? #histoire #histoirequifaitpeur #danscevillage #nuit #cave #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, les cuillères tournent seules la nuit. Histoire qui fait peur.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Quand ça arrive, on pose un bol de soupe près de la trappe, pour celui d'en dessous.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": 0.6
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, offre du caviar. Léo, dernier, de la soupe à l'eau.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.62
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Cette nuit, chez Léo, la cuillère tourne si fort que le bol se brise.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Mamie devient toute pâle. Il a faim, Léo. Très faim.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "bulle": "Il a très faim...",
+     "parle": true
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Puis trois coups résonnent sous le plancher.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.62
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": 0.62
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Au matin, le Baron arrive avec un sourire et un gros sac d'or.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "entre_droite",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Cette maison est maudite, dit-il. Vendez-la-moi avant qu'il ne monte.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.62,
+     "bulle": "Vendez, avant qu'il monte !",
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.62
+    }
+   ]
+  },
+  {
+   "text": "Il a déjà racheté toute la rue, pour presque rien.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content",
+     "objet": "sac"
+    }
+   ],
+   "camera": "recul"
+  },
+  {
+   "text": "Mamie prend la plume pour signer. Sa main tremble.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "tremble",
+     "objet": "lettre"
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Léo l'arrête. Laisse-moi une seule nuit.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.62,
+     "bulle": "Une seule nuit !",
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.62
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "À minuit, la cuillère recommence à tourner.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Cette fois, Léo ne pose pas de soupe. Il prend sa lampe et soulève la trappe.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "lampe"
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "En bas, ce n'est pas une cave. C'est un long tunnel tout neuf.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "anim": "marche",
+     "objet": "lampe"
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "sombre",
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Tout au bout, deux yeux brillent dans le noir.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard",
+    "sombre"
+   ]
+  },
+  {
+   "text": "Léo avance, le cœur battant, et lève sa lampe d'un coup.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Devant lui, un homme du Baron, couvert de terre.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": 0.62
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.62,
+     "objet": "lampe"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Chaque nuit, il creuse sous les maisons. Les murs vibrent, et les cuillères tournent.",
+   "decor": "foret_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "triste",
+     "bulle": "Le Baron me paie.",
+     "parle": true
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Léo suit le tunnel. Il mène droit dans le salon du Baron.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": 0.62
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.62,
+     "objet": "lampe"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Au matin, tout le village sait. Le Baron doit rendre les maisons.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "milieu",
+     "emotion": "colere",
+     "x": -1.0
+    },
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.0
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Le maire fait reboucher le tunnel jusqu'au dernier trou. Mamie rit enfin.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.62
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "À minuit, Léo se sert un bol de soupe, tranquille.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "camera": "zoom"
+  },
+  {
+   "text": "Et la cuillère se met à tourner.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension",
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Alors dis-moi : tu poserais le bol, ou tu soulèverais la trappe ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Le bol",
+    "ou la trappe ?"
+   ]
+  }
+ ]
+}

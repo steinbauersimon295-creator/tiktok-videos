@@ -1,0 +1,151 @@
+{
+ "title": "Léo et le cadeau de minuit",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "mystère",
+ "format": "court",
+ "musique": "mystere",
+ "titre_ecran": "Dans cette ville, n'ouvre pas ce cadeau",
+ "legende": "Dans cette ville, il ne faut jamais ouvrir un cadeau trouvé à minuit. Léo ouvre le sien… Histoire mystère, regarde jusqu'à la fin 🎁 Tu garderais le secret ? #histoire #histoiremystere #danscetteville #histoirecourte #cadeau #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, n'ouvre jamais un cadeau trouvé à minuit. Histoire mystère.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "cadeau"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Le Baron, lui, les ramasse tous.",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "cadeau"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Moi, c'est Léo, et j'ouvre le mien.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "peur",
+     "objet": "cadeau"
+    }
+   ],
+   "camera": "tremble",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Dedans, des pièces d'or au nom d'une voisine.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "L'argent que le Baron lui a volé !",
+   "decor": "place_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": 0.62,
+     "objet": "sac"
+    },
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.62
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Chaque nuit, quelqu'un rembourse en secret.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "inconnu",
+     "plan": "milieu",
+     "emotion": "neutre",
+     "anim": "marche",
+     "objet": "cadeau"
+    }
+   ],
+   "effets": [
+    "brouillard"
+   ]
+  },
+  {
+   "text": "Je guette... c'est Mamie !",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "malin",
+     "objet": "cadeau"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "Chut... Tu la dénoncerais, toi ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.62,
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.62
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu la",
+    "dénoncerais ?"
+   ]
+  }
+ ]
+}

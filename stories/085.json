@@ -1,0 +1,497 @@
+{
+ "title": "Léo et la maison la plus chaude",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "positivité",
+ "format": "long",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans ce village, la chaleur rend riche",
+ "legende": "Dans ce village, la maison la plus chaude gagne un trésor. Léo n'a qu'une bûche contre le Baron… Histoire touchante, regarde jusqu'à la fin 🔥 Tu lui ouvrirais ta porte ? #histoire #histoiretouchante #danscevillage #entraide #noel #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, la maison la plus chaude gagne un trésor. Histoire touchante.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "La veille de Noël, le maire passera avec son grand thermomètre.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Le Baron, premier du classement, a douze cheminées. Léo, dernier, n'a qu'une bûche.",
+   "decor": "place_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.62
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62
+    }
+   ],
+   "effets": [
+    "neige"
+   ],
+   "classement": true
+  },
+  {
+   "text": "Et ce matin, le Baron achète tout le bois du village.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "sac"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "À la maison, Mamie grelotte sous sa vieille couverture.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Tu ne gagneras jamais, ricane le Baron. Reste donc geler.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": 0.62,
+     "bulle": "Reste donc geler !",
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "colere",
+     "x": -0.62
+    }
+   ],
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Léo met sa bûche au feu et prépare une soupe pour Mamie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.62
+    }
+   ]
+  },
+  {
+   "text": "Toc, toc. C'est le boulanger. Sans bois, son four est éteint.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "triste",
+     "bulle": "J'ai si froid...",
+     "parle": true,
+     "anim": "entre_droite"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Une seule bûche, une petite soupe. Léo hésite, puis ouvre en grand.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "neutre"
+    }
+   ]
+  },
+  {
+   "text": "Puis arrivent papi Jules, la voisine et sa petite fille, bleue de froid.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -1.0
+    },
+    {
+     "qui": "femme",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.0
+    },
+    {
+     "qui": "fille",
+     "plan": "milieu",
+     "emotion": "peur",
+     "x": 1.0,
+     "anim": "tremble"
+    }
+   ]
+  },
+  {
+   "text": "Bientôt, vingt voisins se serrent dans la minuscule cuisine.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": -1.0
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "surpris",
+     "x": 0.0
+    },
+    {
+     "qui": "maman",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0
+    }
+   ],
+   "camera": "recul"
+  },
+  {
+   "text": "La soupe diminue. La bûche aussi. Et soudain, le feu s'éteint.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Tout le monde se tait. Léo baisse la tête. Pardon, Mamie.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62,
+     "bulle": "Pardon, Mamie.",
+     "parle": true
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.62
+    }
+   ],
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Alors la petite fille se met à chanter, tout doucement.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "fille",
+     "plan": "proche",
+     "emotion": "content",
+     "parle": true
+    }
+   ]
+  },
+  {
+   "text": "Papi Jules invite Mamie, et les voilà qui dansent.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "papi",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62,
+     "anim": "saute"
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.62,
+     "anim": "saute"
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "On rit, on chante, les vitres se couvrent de buée.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.0,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0,
+     "anim": "saute"
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0,
+     "anim": "bras_leves"
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Chez le Baron, douze feux brûlent pour lui tout seul.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "milieu",
+     "emotion": "content"
+    }
+   ],
+   "camera": "recul",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Mais son château est vide. Il a même brûlé ses chaises.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "peur",
+     "anim": "tremble"
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "neige",
+    "sombre"
+   ]
+  },
+  {
+   "text": "Minuit. Le maire plante son thermomètre chez le Baron : huit degrés.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": -0.62,
+     "bulle": "Huit degrés !",
+     "parle": true
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": 0.62
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Puis il entre chez Léo, sans feu, sans bûche : vingt-six degrés !",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.62,
+     "bulle": "Vingt-six degrés !",
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.62
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Personne n'y croit. Mamie sourit : ici, ce sont les gens qui chauffent.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "content"
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Léo gagne le trésor, et achète du bois pour toute la rue.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62,
+     "objet": "sac"
+    },
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.62,
+     "anim": "bras_leves"
+    }
+   ],
+   "effets": [
+    "confettis"
+   ],
+   "titre": "Le lendemain"
+  },
+  {
+   "text": "Le soir, on frappe encore. C'est le Baron, tout seul, qui tremble.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "anim": "tremble"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "neige"
+   ]
+  },
+  {
+   "text": "Toi, à la place de Léo, tu lui ouvres la porte ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.62
+    },
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.62
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu lui ouvres",
+    "la porte ?"
+   ]
+  }
+ ]
+}

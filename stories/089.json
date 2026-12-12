@@ -1,0 +1,149 @@
+{
+ "title": "Léo et le dernier biscuit",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "touchant",
+ "format": "court",
+ "musique": "triste",
+ "titre_ecran": "Dans cette ville, un gâteau se partage",
+ "legende": "Dans cette ville, un gâteau mangé seul n'a aucun goût. Léo n'a qu'un biscuit, et le Baron pleure… Histoire touchante, regarde jusqu'à la fin 🍪 Tu partagerais avec lui ? #histoire #histoiretouchante #danscetteville #histoirecourte #partage #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, un gâteau mangé seul n'a aucun goût. Histoire touchante.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": []
+  },
+  {
+   "text": "Le Baron en a cent, tous fades.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "colere",
+     "bulle": "Aucun goût !",
+     "parle": true
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Moi, c'est Léo. J'ai un seul biscuit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.62
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Ce soir, le Baron pleure à notre fenêtre.",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Mamie le casse en trois.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "objet": "cadeau"
+    }
+   ]
+  },
+  {
+   "text": "Il goûte... enfin, c'est bon !",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.62
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Depuis, il revient avec des gâteaux.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.62,
+     "anim": "entre_droite",
+     "objet": "cadeau"
+    },
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Toi, tu l'aurais laissé entrer ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu l'aurais",
+    "laissé entrer ?"
+   ]
+  }
+ ]
+}

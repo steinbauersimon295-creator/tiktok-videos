@@ -1,0 +1,492 @@
+{
+ "title": "Léo et la médaille de Biscuit",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+8%",
+ "heros": "Léo",
+ "emotion": "tristesse",
+ "format": "long",
+ "musique": "triste",
+ "titre_ecran": "Dans ce village, sans or, ton chien part",
+ "legende": "Dans ce village, un chien sans médaille en or doit partir. Léo n'a que Biscuit et six jours… Histoire triste, regarde jusqu'à la fin 🥺 Toi, qu'aurais-tu donné pour le garder ? #histoire #histoiretriste #danscevillage #chien #grandmere #fiction",
+ "classement": {
+  "lignes": [
+   [
+    "1",
+    "LE BARON",
+    "999 M€"
+   ],
+   [
+    "2",
+    "LE NOTAIRE",
+    "14 M€"
+   ],
+   [
+    "3",
+    "MADAME ROSE",
+    "8 M€"
+   ],
+   [
+    "...",
+    "",
+    ""
+   ],
+   [
+    "247",
+    "LÉO",
+    "0 €"
+   ]
+  ]
+ },
+ "segments": [
+  {
+   "text": "Dans ce village, un chien sans médaille en or doit partir. Histoire triste.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.48
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Les chiens du Baron, premier du classement, en portent trois chacun.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "baron",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.62,
+     "objet": "sac"
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.48
+    }
+   ],
+   "classement": true
+  },
+  {
+   "text": "Léo, dernier, n'a que Biscuit, un vieux chien trouvé sous la pluie.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.48
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "La nuit, Biscuit dort sur les pieds de Mamie. C'est sa seule chaleur.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.48
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Ce matin, le policier cloue une affiche : départ dimanche.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "proche",
+     "emotion": "neutre",
+     "bulle": "Dimanche, il part.",
+     "parle": true,
+     "objet": "lettre"
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Il reste six jours à Léo. Une médaille coûte cent euros.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Alors Léo porte le pain, balaie la place et lave les vitres.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "neutre",
+     "x": -0.62
+    },
+    {
+     "qui": "boulanger",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.62
+    }
+   ]
+  },
+  {
+   "text": "Chaque soir, il compte ses pièces, et Biscuit remue la queue.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62,
+     "objet": "sac"
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.48
+    }
+   ],
+   "titre": "Jour 3"
+  },
+  {
+   "text": "Samedi, il a enfin cent euros. Il rentre en courant pour l'annoncer.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "anim": "court",
+     "objet": "sac"
+    }
+   ]
+  },
+  {
+   "text": "Mais il trouve Mamie allongée, brûlante de fièvre.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "sombre"
+   ]
+  },
+  {
+   "text": "Le médecin est clair : ses remèdes coûtent cent euros. Exactement.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "medecin",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.62,
+     "bulle": "Cent euros.",
+     "parle": true
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque",
+     "x": -0.62
+    }
+   ]
+  },
+  {
+   "text": "Léo serre ses pièces. Il regarde Mamie. Puis il regarde Biscuit.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste",
+     "objet": "sac"
+    }
+   ],
+   "effets": [
+    "tension"
+   ]
+  },
+  {
+   "text": "Et il pose tout son argent dans la main du médecin, sans un mot.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "medecin",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.62,
+     "objet": "sac"
+    },
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit-là, il serre son chien contre lui et demande pardon.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62,
+     "bulle": "Pardon, Biscuit.",
+     "parle": true
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.48
+    }
+   ],
+   "camera": "zoom",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Biscuit lui lèche les larmes, comme s'il avait tout compris.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.48
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "À l'aube, le policier frappe. Biscuit refuse de bouger, caché sous le lit.",
+   "decor": "maison_jour",
+   "persos": [
+    {
+     "qui": "policier",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.62
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "peur",
+     "x": -0.55
+    }
+   ],
+   "camera": "tremble"
+  },
+  {
+   "text": "Léo doit le conduire lui-même jusqu'à la sortie du village.",
+   "decor": "foret_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": -0.6,
+     "anim": "marche"
+    },
+    {
+     "qui": "chien",
+     "plan": "milieu",
+     "emotion": "triste",
+     "x": 0.7
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Va, murmure-t-il. Mais le chien s'assoit et le regarde.",
+   "decor": "foret_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62,
+     "bulle": "Va, mon vieux.",
+     "parle": true
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": 0.48
+    }
+   ],
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Léo lui tourne le dos pour ne pas craquer, et il s'éloigne.",
+   "decor": "foret_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "gros_plan",
+     "emotion": "triste"
+    }
+   ],
+   "camera": "recul",
+   "effets": [
+    "pluie"
+   ]
+  },
+  {
+   "text": "Soudain, une petite voix essoufflée crie derrière lui : attendez !",
+   "decor": "foret_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "surpris"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "exclamation"
+   ]
+  },
+  {
+   "text": "C'est Mamie, encore tremblante. Dans sa main, une médaille en or.",
+   "decor": "foret_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62,
+     "bulle": "Attendez !",
+     "parle": true,
+     "anim": "entre_gauche"
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.48
+    }
+   ],
+   "effets": [
+    "etoile"
+   ]
+  },
+  {
+   "text": "Le policier hoche la tête. Biscuit peut rester. Léo le serre très fort.",
+   "decor": "village_coucher",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "content",
+     "x": -0.62
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.48
+    }
+   ],
+   "effets": [
+    "coeurs"
+   ]
+  },
+  {
+   "text": "Au dîner, Léo regarde la main de Mamie. L'alliance de Papi n'y est plus.",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "gros_plan",
+     "emotion": "content"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Toi, pour garder ton chien, tu aurais donné quoi ?",
+   "decor": "maison_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "triste",
+     "x": -0.62
+    },
+    {
+     "qui": "chien",
+     "plan": "proche",
+     "emotion": "content",
+     "x": 0.48
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Toi, tu aurais",
+    "donné quoi ?"
+   ]
+  }
+ ]
+}

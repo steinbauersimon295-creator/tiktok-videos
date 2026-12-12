@@ -1,0 +1,147 @@
+{
+ "title": "Léo et le bonjour à un euro",
+ "voice": "fr-FR-VivienneMultilingualNeural",
+ "rate": "+13%",
+ "heros": "Léo",
+ "emotion": "drôle",
+ "format": "court",
+ "musique": "joyeuse",
+ "titre_ecran": "Dans cette ville, bonjour coûte un euro",
+ "legende": "Dans cette ville, dire bonjour coûte un euro. Léo trouve l'astuce, et le maire panique… Histoire drôle, regarde jusqu'à la fin 😂 Toi, tu dirais quoi à la place ? #storytime #histoiredrole #danscetteville #histoirecourte #argent #fiction",
+ "segments": [
+  {
+   "text": "Dans cette ville, dire bonjour coûte un euro. Histoire drôle.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "choque"
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": []
+  },
+  {
+   "text": "Les voisins se saluent avec les sourcils.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "homme",
+     "plan": "proche",
+     "emotion": "malin",
+     "x": -0.62
+    },
+    {
+     "qui": "femme",
+     "plan": "proche",
+     "emotion": "surpris",
+     "x": 0.62
+    }
+   ]
+  },
+  {
+   "text": "Mais si le maire te salue, tu dois répondre.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "content",
+     "bulle": "Bonjour !",
+     "parle": true,
+     "anim": "avance"
+    }
+   ]
+  },
+  {
+   "text": "Mamie fait la statue.",
+   "decor": "village_jour",
+   "persos": [
+    {
+     "qui": "mamie",
+     "plan": "proche",
+     "emotion": "peur"
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Moi, c'est Léo, zéro euro. Alors je réponds... saucisse.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin",
+     "bulle": "Saucisse !",
+     "parle": true
+    }
+   ],
+   "camera": "zoom_rapide",
+   "effets": [
+    "ampoule"
+   ]
+  },
+  {
+   "text": "C'est gratuit. Toute la ville m'imite.",
+   "decor": "place_jour",
+   "persos": [
+    {
+     "qui": "boulanger",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": -1.0,
+     "anim": "bras_leves"
+    },
+    {
+     "qui": "mamie",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 0.0,
+     "anim": "saute"
+    },
+    {
+     "qui": "enfant",
+     "plan": "milieu",
+     "emotion": "content",
+     "x": 1.0,
+     "anim": "bras_leves"
+    }
+   ],
+   "effets": [
+    "confettis"
+   ]
+  },
+  {
+   "text": "Le maire, ruiné, chuchote à ma porte : bonjour...",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "maire",
+     "plan": "proche",
+     "emotion": "triste",
+     "bulle": "Bonjour...",
+     "parle": true
+    }
+   ],
+   "camera": "zoom_rapide"
+  },
+  {
+   "text": "Toi, tu lui réponds quoi ?",
+   "decor": "village_nuit",
+   "persos": [
+    {
+     "qui": "leo",
+     "plan": "proche",
+     "emotion": "malin"
+    }
+   ],
+   "fin": [
+    "ABONNE-TOI !",
+    "Tu réponds",
+    "quoi au maire ?"
+   ]
+  }
+ ]
+}
